@@ -237,7 +237,7 @@ Run `make package` to create:
 | `dist/Xen-Yakuake.tar.xz` | Both Yakuake skins | Yakuake Skins |
 | `dist/SHA256SUMS` | Release checksums | — |
 
-Each archive matches the format of the corresponding System Settings **Get New…** installer, so every component can be published and installed separately. A Global Theme installed from the KDE Store only installs the look-and-feel package (including the Splash Screen); add `X-KPackage-Dependencies` entries (`kns://...`) in `plasma/look-and-feel/*/metadata.json` once the sub-components have KDE Store content IDs so Plasma can pull them automatically. Kvantum and Plymouth still require separate installation (or the quick installer / complete bundle). Wallpapers are included only in the complete bundle.
+Each archive matches the format of the corresponding System Settings **Get New…** installer, so every component can be published and installed separately. Both Global Theme packages declare `X-KPackage-Dependencies` (`kns://...`) for the matching Plasma Style, Color Schemes, Aurorae window decorations, Icon Theme and `Modern Clock` widget so KDE Store installs pull them automatically. Kvantum and Plymouth still require separate installation (or the quick installer / complete bundle). Wallpapers are included only in the complete bundle.
 
 For a separate local import of a Global Theme, use KDE's package tool (`--upgrade` if already present):
 

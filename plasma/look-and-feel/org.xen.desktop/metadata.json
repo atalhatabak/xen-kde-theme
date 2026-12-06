@@ -16,6 +16,10 @@
         ]
     },
     "X-KPackage-Dependencies": [
+        "kns://plasma-themes.knsrc/api.kde-look.org/2383677",
+        "kns://colorschemes.knsrc/api.kde-look.org/2383679",
+        "kns://aurorae.knsrc/api.kde-look.org/2383680",
+        "kns://icons.knsrc/api.kde-look.org/2383681",
         "kns://plasmoids.knsrc/api.kde-look.org/1779868"
     ],
     "X-Plasma-APIVersion": "2"
