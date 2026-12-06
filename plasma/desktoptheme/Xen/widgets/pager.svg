@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="42"
+   height="42"
+   version="1"
+   id="svg31"
+   sodipodi:docname="pager.svgz"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs35">
+    <style
+       id="current-color-scheme">.ColorScheme-Text {
+        color:#31363b;
+        stop-color:#31363b;
+      }
+      .ColorScheme-Background {
+        color:#eff0f1;
+        stop-color:#eff0f1;
+      }
+      .ColorScheme-Highlight {
+        color:#3daee9;
+        stop-color:#3daee9;
+      }
+      .ColorScheme-ViewText {
+        color:#31363b;
+        stop-color:#31363b;
+      }
+      .ColorScheme-ViewBackground {
+        color:#fcfcfc;
+        stop-color:#fcfcfc;
+      }
+      .ColorScheme-ViewHover {
+        color:#93cee9;
+        stop-color:#93cee9;
+      }
+      .ColorScheme-ViewFocus{
+        color:#3daee9;
+        stop-color:#3daee9;
+      }
+      .ColorScheme-ButtonText {
+        color:#31363b;
+        stop-color:#31363b;
+      }
+      .ColorScheme-ButtonBackground {
+        color:#eff0f1;
+        stop-color:#eff0f1;
+      }
+      .ColorScheme-ButtonHover {
+        color:#93cee9;
+        stop-color:#93cee9;
+      }
+      .ColorScheme-ButtonFocus{
+        color:#3daee9;
+        stop-color:#3daee9;
+      }</style>
+  </defs>
+  <sodipodi:namedview
+     id="namedview33"
+     pagecolor="#a2a2a2"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     showgrid="true"
+     inkscape:zoom="4.3579299"
+     inkscape:cx="20.193074"
+     inkscape:cy="51.515285"
+     inkscape:window-width="1366"
+     inkscape:window-height="736"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg31"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="false">
+    <inkscape:grid
+       type="xygrid"
+       id="grid481"
+       snapvisiblegridlinesonly="false"
+       originx="0"
+       originy="0" />
+  </sodipodi:namedview>
+  <g
+     id="g431"
+     style="opacity:0.6;fill:currentColor"
+     class="ColorScheme-ButtonHover"
+     transform="translate(0,20)">
+    <path
+       id="hover-left"
+       d="M 9.5e-6,9.000001 V 14 h 8 V 9.000001 Z"
+ />
+    <path
+       id="hover-right"
+       d="M 21.000009,9.000001 V 14 h -8 V 9.000001 Z"
+ />
+    <path
+       id="hover-top"
+       d="M 8.0000043,1 V 8.990016 H 12.999995 V 1 Z"
+ />
+    <rect
+       id="hover-center"
+       width="5"
+       height="5"
+       x="8"
+       y="-14"
+       transform="scale(1,-1)"
+ />
+    <g
+       id="hover-bottom"
+       transform="matrix(0.99999805,0,0,7.9721016,7.0000063,-117.28058)">
+      <rect
+         width="5"
+         height="1.001"
+         x="1"
+         y="16.469999"
+         id="rect16" />
+    </g>
+    <path
+       id="hover-bottomleft"
+       d="m 9.5e-6,14 c 0,4.408376 3.5817224,7.982067 8,7.982067 V 14 Z"
+ />
+    <path
+       id="hover-topleft"
+       d="m 9.5e-6,9 c 0,-4.41828 3.5817224,-8 8,-8 v 8 z"
+ />
+    <path
+       id="hover-topright"
+       d="m 21.000009,9 c 0,-4.41828 -3.58172,-8 -8,-8 v 8 z"
+ />
+    <path
+       id="hover-bottomright"
+       d="m 21.000009,14 c 0,4.408376 -3.58172,7.982067 -8,7.982067 V 14 Z"
+ />
+  </g>
+  <g
+     id="g419"
+     style="opacity:0.4;fill:currentColor"
+     class="ColorScheme-ButtonBackground">
+    <path
+       id="normal-left"
+       d="m 9.5e-6,8 v 4.999999 h 8 V 8 Z"
+ />
+    <path
+       id="normal-right"
+       d="m 21.000009,8 v 4.999999 h -8 V 8 Z"
+ />
+    <rect
+       id="normal-bottom"
+       width="5"
+       height="8"
+       x="8"
+       y="13"
+ />
+    <path
+       id="normal-top"
+       d="M 8.0000043,0 V 8 H 12.999992 V 0 Z"
+ />
+    <rect
+       id="normal-center"
+       width="5"
+       height="5"
+       x="8"
+       y="-13"
+       transform="scale(1,-1)"
+ />
+    <path
+       id="normal-bottomleft"
+       d="m 9.5e-6,13 c 0,4.41828 3.5817224,8 8,8 v -8 z"
+ />
+    <path
+       id="normal-topleft"
+       d="m 9.5e-6,8 c 0,-4.41828 3.5817224,-8 8,-8 v 8 z"
+ />
+    <path
+       id="normal-topright"
+       d="m 21.000009,8 c 0,-4.41828 -3.58172,-8 -8,-8 v 8 z"
+ />
+    <path
+       id="normal-bottomright"
+       d="m 21.000009,13 c 0,4.41828 -3.58172,8 -8,8 v -8 z"
+ />
+  </g>
+  <g
+     id="g442"
+     style="opacity:0.4;fill:currentColor"
+     class="ColorScheme-Highlight"
+     transform="translate(21,-17)">
+    <path
+       id="active-left"
+       d="m 0,25 v 4.999999 H 7.999924 V 25 Z"
+ />
+    <path
+       id="active-right"
+       d="m 20.999919,25 v 4.999999 h -7.99992 V 25 Z"
+ />
+    <rect
+       id="active-bottom"
+       width="5"
+       height="8"
+       x="7.9999237"
+       y="30"
+ />
+    <path
+       id="active-top"
+       d="m 8.0000115,17 v 8 H 13.00002 v -8 z"
+ />
+    <rect
+       id="active-center"
+       width="5"
+       height="5"
+       x="8"
+       y="-30"
+       transform="scale(1,-1)"
+ />
+    <path
+       id="active-bottomleft"
+       d="m 0,30 c 0,4.413866 3.5816884,7.992008 7.999924,7.992008 V 30 Z"
+ />
+    <path
+       id="active-topleft"
+       d="m 7.5999278e-5,25 c 0,-4.41828 3.581702200722,-8 7.999954800722,-8 v 8 z"
+ />
+    <path
+       id="active-topright"
+       d="m 21.000076,25 c 0,-4.41828 -3.581698,-8 -7.999951,-8 v 8 z"
+ />
+    <path
+       id="active-bottomright"
+       d="m 20.999923,30 c 0,4.413866 -3.581684,7.992008 -7.99992,7.992008 V 30 Z"
+ />
+  </g>
+  <rect
+     style="fill:#41cc4e"
+     id="hover-hint-left-margin"
+     width="4"
+     height="2"
+     x="0"
+     y="30" />
+  <rect
+     style="fill:#41cc4e"
+     id="hover-hint-right-margin"
+     width="4"
+     height="2"
+     x="17"
+     y="31" />
+  <rect
+     style="fill:#41cc4e"
+     id="hover-hint-top-margin"
+     width="4"
+     height="2"
+     x="-25"
+     y="10"
+     transform="rotate(-90)" />
+  <rect
+     style="fill:#41cc4e"
+     id="hover-hint-bottom-margin"
+     width="4"
+     height="2"
+     x="-42"
+     y="10"
+     transform="rotate(-90)" />
+  <rect
+     style="fill:#41cc4e"
+     id="active-hint-left-margin"
+     width="4"
+     height="2"
+     x="21"
+     y="10" />
+  <rect
+     style="fill:#41cc4e"
+     id="active-hint-right-margin"
+     width="4"
+     height="2"
+     x="38"
+     y="10" />
+  <rect
+     style="fill:#41cc4e"
+     id="active-hint-top-margin"
+     width="4"
+     height="2"
+     x="-4"
+     y="31"
+     transform="rotate(-90)" />
+  <rect
+     style="fill:#41cc4e"
+     id="active-hint-bottom-margin"
+     width="4"
+     height="2"
+     x="-21"
+     y="31"
+     transform="rotate(-90)" />
+  <rect
+     style="fill:#41cc4e"
+     id="normal-hint-left-margin"
+     width="4"
+     height="2"
+     x="0"
+     y="9" />
+  <rect
+     style="fill:#41cc4e"
+     id="normal-hint-right-margin"
+     width="4"
+     height="2"
+     x="17"
+     y="10" />
+  <rect
+     style="fill:#41cc4e"
+     id="normal-hint-top-margin"
+     width="4"
+     height="2"
+     x="-4"
+     y="10"
+     transform="rotate(-90)" />
+  <rect
+     style="fill:#41cc4e"
+     id="normal-hint-bottom-margin"
+     width="4"
+     height="2"
+     x="-21"
+     y="10"
+     transform="rotate(-90)" />
+</svg>

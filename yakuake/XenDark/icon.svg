@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+<!-- SPDX-FileCopyrightText: 2026 atalhatabak -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<rect x="2" y="2" width="28" height="28" rx="7" fill="#15191f" stroke="#36414f" stroke-width="1.5"/>
+<path d="M9 11L15 16L9 21" fill="none" stroke="#536578" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 21H23" fill="none" stroke="#e7ebf0" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

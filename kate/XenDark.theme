@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "name": "Xen Dark",
+    "revision": 1,
+    "license": "SPDX-License-Identifier: GPL-3.0-or-later",
+    "copyright": [
+      "SPDX-FileCopyrightText: 2026 atalhatabak"
+    ]
+  },
+  "editor-colors": {
+    "BackgroundColor": "#15191f",
+    "CodeFolding": "#232a33",
+    "BracketMatching": "#354150",
+    "CurrentLine": "#1d232b",
+    "IconBorder": "#15191f",
+    "IndentationLine": "#27303b",
+    "LineNumbers": "#5b6573",
+    "CurrentLineNumber": "#e7ebf0",
+    "MarkBookmark": "#94a6b8",
+    "MarkBreakpointActive": "#d4878b",
+    "MarkBreakpointReached": "#c4ab7c",
+    "MarkBreakpointDisabled": "#5b6573",
+    "MarkExecution": "#92ad96",
+    "MarkWarning": "#c4ab7c",
+    "MarkError": "#d4878b",
+    "ModifiedLines": "#c4ab7c",
+    "ReplaceHighlight": "#2b3e30",
+    "SavedLines": "#92ad96",
+    "SearchHighlight": "#433c2b",
+    "TextSelection": "#334150",
+    "Separator": "#232a33",
+    "SpellChecking": "#d4878b",
+    "TabMarker": "#384352",
+    "TemplateBackground": "#1d232b",
+    "TemplatePlaceholder": "#2b3e30",
+    "TemplateFocusedPlaceholder": "#334150",
+    "TemplateReadOnlyPlaceholder": "#442a2e",
+    "WordWrapMarker": "#232a33"
+  },
+  "text-styles": {
+    "Normal": {
+      "text-color": "#e7ebf0",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Keyword": {
+      "text-color": "#94a6b8",
+      "selected-text-color": "#e7ebf0",
+      "bold": true
+    },
+    "Function": {
+      "text-color": "#a7b7c7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Variable": {
+      "text-color": "#e7ebf0",
+      "selected-text-color": "#e7ebf0"
+    },
+    "ControlFlow": {
+      "text-color": "#94a6b8",
+      "selected-text-color": "#e7ebf0",
+      "bold": true
+    },
+    "Operator": {
+      "text-color": "#a6afb9",
+      "selected-text-color": "#e7ebf0"
+    },
+    "BuiltIn": {
+      "text-color": "#a7b7c7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Extension": {
+      "text-color": "#94a6b8",
+      "selected-text-color": "#e7ebf0",
+      "bold": true
+    },
+    "Preprocessor": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Attribute": {
+      "text-color": "#a7b7c7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Char": {
+      "text-color": "#92ad96",
+      "selected-text-color": "#e7ebf0"
+    },
+    "SpecialChar": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "String": {
+      "text-color": "#92ad96",
+      "selected-text-color": "#e7ebf0"
+    },
+    "VerbatimString": {
+      "text-color": "#92ad96",
+      "selected-text-color": "#e7ebf0"
+    },
+    "SpecialString": {
+      "text-color": "#c4ab7c",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Import": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "DataType": {
+      "text-color": "#c4ab7c",
+      "selected-text-color": "#e7ebf0"
+    },
+    "DecVal": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "BaseN": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Float": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Constant": {
+      "text-color": "#a99bb7",
+      "selected-text-color": "#e7ebf0",
+      "bold": true
+    },
+    "Comment": {
+      "text-color": "#737e8c",
+      "selected-text-color": "#a6afb9",
+      "italic": true
+    },
+    "Documentation": {
+      "text-color": "#8894a3",
+      "selected-text-color": "#a6afb9",
+      "italic": true
+    },
+    "Annotation": {
+      "text-color": "#94a6b8",
+      "selected-text-color": "#e7ebf0"
+    },
+    "CommentVar": {
+      "text-color": "#94a6b8",
+      "selected-text-color": "#e7ebf0",
+      "italic": true
+    },
+    "RegionMarker": {
+      "text-color": "#a7b7c7",
+      "selected-text-color": "#e7ebf0",
+      "background-color": "#232a33"
+    },
+    "Information": {
+      "text-color": "#94a6b8",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Warning": {
+      "text-color": "#c4ab7c",
+      "selected-text-color": "#e7ebf0"
+    },
+    "Alert": {
+      "text-color": "#d4878b",
+      "selected-text-color": "#e7ebf0",
+      "background-color": "#442a2e",
+      "bold": true
+    },
+    "Error": {
+      "text-color": "#d4878b",
+      "selected-text-color": "#e7ebf0",
+      "underline": true
+    },
+    "Others": {
+      "text-color": "#a6afb9",
+      "selected-text-color": "#e7ebf0"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "org.xen.desktop",
+        "Name": "Xen",
+        "Description": "A translucent light theme for KDE Plasma 6 with neutral slate tones",
+        "Category": "Global Themes",
+        "Version": "1.0",
+        "License": "GPL-3.0-or-later",
+        "Website": "https://github.com/atalhatabak/xen-kde-theme",
+        "BugReportUrl": "https://github.com/atalhatabak/xen-kde-theme/issues",
+        "Authors": [
+            {
+                "Name": "atalhatabak"
+            }
+        ]
+    },
+    "X-KPackage-Dependencies": [
+        "kns://plasmoids.knsrc/api.kde-look.org/1779868"
+    ],
+    "X-Plasma-APIVersion": "2"
+}

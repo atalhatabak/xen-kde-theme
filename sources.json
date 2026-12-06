@@ -1,0 +1,36 @@
+{
+  "retrieved": "2026-09-19",
+  "components": [
+    {
+      "name": "Utterly Nord (Kvantum)",
+      "url": "https://github.com/HimDek/Utterly-Nord-Plasma",
+      "revision": "repository input d947e153aca6beb3f84269662f3c2db7b7120de0",
+      "license": "GPL-2.0-or-later",
+      "changes": "Renamed Kvantum theme; adapted SVG and kvconfig to the Xen neutral charcoal/light palette, opacity and animation; added paired XenDark variant."
+    },
+    {
+      "name": "Utterly Round (Plasma Style)",
+      "url": "https://github.com/HimDek/Utterly-Round-Plasma-Style",
+      "revision": "7e011c19382f8afa99daac3226828ce82eaf4f13",
+      "license": "GPL-2.0-or-later",
+      "changes": "Bundled Plasma SVG sources, repaired SVGZ/tabbar files, changed metadata, colors and surface opacity."
+    },
+    {
+      "name": "Breeze icons",
+      "url": "https://invent.kde.org/frameworks/breeze-icons",
+      "revision": "v6.30.0 (CachyOS breeze-icons 6.30.0-1.1 installed SVG sources)",
+      "license": "LGPL-3.0-or-later",
+      "changes": "Mapped blue accents to muted slate shades and dark neutral colors to the Xen palette; renamed theme metadata, retained SVG collections and aliases."
+    },
+    {
+      "name": "Manjaro Breath artwork",
+      "url": "https://gitlab.manjaro.org/artwork/themes/breath",
+      "revision": "Bamboo and North wallpaper packages",
+      "license": "CC-BY-SA-4.0",
+      "changes": "Included unmodified as optional wallpapers; original author Andrey Koshelev and CC-BY-SA-4.0 license texts are retained in each wallpaper directory."
+    }
+  ],
+  "archives": {
+    "icons/Xen-Icons.tar.xz": "9a84acf237eb96278154f2e2c9d180a3e8f18adef99123e49a7bd21811be0e8a"
+  }
+}

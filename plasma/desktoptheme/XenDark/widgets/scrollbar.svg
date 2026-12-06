@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   id="svg3642"
+   height="26"
+   width="26"
+   sodipodi:version="0.32"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   sodipodi:docname="scrollbar.svgz"
+   inkscape:output_extension="org.inkscape.output.svgz.inkscape"
+   version="1.1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs165" />
+  <sodipodi:namedview
+     id="namedview163"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:blackoutopacity="0.0"
+     showgrid="false"
+     inkscape:current-layer="layer1"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="16"
+     inkscape:cx="-1.3125"
+     inkscape:cy="11.90625"
+     inkscape:window-width="1366"
+     inkscape:window-height="736"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <style
+     id="current-color-scheme"
+     type="text/css">
+        .ColorScheme-Text {
+            color:#232629;
+            stop-color:#232629;
+        }
+        .ColorScheme-Background {
+            color:#eff0f1;
+            stop-color:#eff0f1;
+        }
+        .ColorScheme-Highlight {
+            color:#3daee9;
+            stop-color:#3daee9;
+        }
+        .ColorScheme-ViewText {
+            color:#232629;
+            stop-color:#232629;
+        }
+        .ColorScheme-ViewBackground {
+            color:#fcfcfc;
+            stop-color:#fcfcfc;
+        }
+        .ColorScheme-ViewHover {
+            color:#3daee9;
+            stop-color:#3daee9;
+        }
+        .ColorScheme-ViewFocus{
+            color:#3daee9;
+            stop-color:#3daee9;
+        }
+        .ColorScheme-ButtonText {
+            color:#232629;
+            stop-color:#232629;
+        }
+        .ColorScheme-ButtonBackground {
+            color:#eff0f1;
+            stop-color:#eff0f1;
+        }
+        .ColorScheme-ButtonHover {
+            color:#3daee9;
+            stop-color:#3daee9;
+        }
+        .ColorScheme-ButtonFocus{
+            color:#3daee9;
+            stop-color:#3daee9;
+        }
+    </style>
+  <g
+     id="layer1"
+     transform="translate(-19,1)"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+    <g
+       id="g15550"
+       transform="translate(-4,-14)"
+       fill="currentColor"
+       class="ColorScheme-Highlight"
+       opacity="0.2">
+      <g
+         id="slider-top"
+         transform="matrix(0.33333333,0,0,1.3333333,19.666667,5.6666667)">
+        <path
+           id="path1636-7"
+           d="m 28,7 v 3 h 3 V 7 Z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="slider-topleft"
+         transform="matrix(1.3333333,0,0,1.3333333,-6.9999992,5.6666667)">
+        <path
+           id="path1626-3"
+           d="m 24,10 h 3 V 7 c -1.662,0 -3,1.338 -3,3 z" />
+      </g>
+      <g
+         id="slider-topright"
+         transform="matrix(1.3333333,0,0,1.3333333,-12.666668,5.6666669)">
+        <path
+           id="path1634-2"
+           d="m 32,10 h 3 C 35,8.338 33.662,7 32,7 Z" />
+      </g>
+      <g
+         id="slider-bottom"
+         transform="matrix(0.33333333,0,0,1.3333333,19.666667,5e-7)">
+        <path
+           id="path1636-2"
+           d="m 28,15 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="slider-bottomleft"
+         transform="matrix(1.3333333,0,0,1.3333333,-7,0)">
+        <path
+           id="rect1353-6"
+           d="m 27,18 v -3 h -3 c 0,1.662 1.338,3 3,3 z" />
+      </g>
+      <g
+         id="slider-bottomright"
+         transform="matrix(1.3333333,0,0,1.3333333,-12.666667,5e-7)">
+        <path
+           id="path1638-6"
+           d="m 35,15 h -3 v 3 c 1.662,0 3,-1.338 3,-3 z" />
+      </g>
+      <g
+         id="slider-center"
+         transform="matrix(0.33333333,0,0,0.33333323,19.333333,16)">
+        <path
+           id="path1636-0"
+           d="m 29,9 v 3 h 3 V 9 Z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="slider-left"
+         transform="matrix(1.3333333,0,0,0.33333323,-7,15.333334)">
+        <path
+           id="path1636-8"
+           d="m 24,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="slider-right"
+         transform="matrix(1.3333333,0,0,0.33333323,-12.666667,15.333334)">
+        <path
+           id="path1636-9"
+           d="m 32,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+    </g>
+    <g
+       id="g15512"
+       opacity="0.2"
+       transform="translate(-14,-13)"
+       class="ColorScheme-Highlight"
+       fill="currentColor">
+      <g
+         id="background-vertical-top"
+         transform="matrix(0.33333333,0,0,1,42.666667,8.0000019)">
+        <path
+           id="path1636-23"
+           d="m 28,7 v 3 h 3 V 7 Z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-vertical-topleft"
+         transform="translate(25,8.0000019)">
+        <path
+           id="path1626-5"
+           d="m 24,10 h 3 V 7 c -1.662,0 -3,1.338 -3,3 z" />
+      </g>
+      <g
+         id="background-vertical-topright"
+         transform="translate(21,8)">
+        <path
+           id="path1634-7"
+           d="m 32,10 h 3 C 35,8.338 33.662,7 32,7 Z" />
+      </g>
+      <g
+         id="background-vertical-bottom"
+         transform="matrix(0.33333333,0,0,1,42.666667,4.0000019)">
+        <path
+           id="path1636-28"
+           d="m 28,15 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-vertical-bottomleft"
+         transform="translate(25,4.0000019)">
+        <path
+           id="rect1353-2"
+           d="m 27,18 v -3 h -3 c 0,1.662 1.338,3 3,3 z" />
+      </g>
+      <g
+         id="background-vertical-bottomright"
+         transform="translate(21,4)">
+        <path
+           id="path1638-0"
+           d="m 35,15 h -3 v 3 c 1.662,0 3,-1.338 3,-3 z" />
+      </g>
+      <g
+         id="background-vertical-center"
+         transform="matrix(0.33333333,0,0,0.33333323,34,15.000002)">
+        <path
+           id="path1636-92"
+           d="m 54,9 v 3 h 3 V 9 Z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-vertical-left"
+         transform="matrix(1,0,0,0.33333323,25,14.333336)">
+        <path
+           id="path1636-97"
+           d="m 24,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-vertical-right"
+         transform="matrix(1,0,0,0.33333323,21,14.333334)">
+        <path
+           id="path1636-75"
+           d="m 32,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-horizontal-top"
+         transform="matrix(0.33333333,0,0,1,42.666667,21)">
+        <path
+           id="path1636-3"
+           d="m 28,7 v 3 h 3 V 7 Z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-horizontal-topleft"
+         transform="translate(25,21)">
+        <path
+           id="path1626-1"
+           d="m 24,10 h 3 V 7 c -1.662,0 -3,1.338 -3,3 z" />
+      </g>
+      <g
+         id="background-horizontal-topright"
+         transform="translate(21,21)">
+        <path
+           id="path1634-0"
+           d="m 32,10 h 3 C 35,8.338 33.662,7 32,7 Z" />
+      </g>
+      <g
+         id="background-horizontal-bottom"
+         transform="translate(26,21)">
+        <path
+           id="path1636-94"
+           d="m 26,11 v 3 h 1 v -3 z"
+           sodipodi:nodetypes="ccccc"
+ />
+      </g>
+      <g
+         id="background-horizontal-bottomleft"
+         transform="translate(25,17)">
+        <path
+           id="rect1353-61"
+           d="m 27,18 v -3 h -3 c 0,1.662 1.338,3 3,3 z" />
+      </g>
+      <g
+         id="background-horizontal-bottomright"
+         transform="translate(21,17)">
+        <path
+           id="path1638-3"
+           d="m 35,15 h -3 v 3 c 1.662,0 3,-1.338 3,-3 z" />
+      </g>
+      <g
+         id="background-horizontal-center"
+         transform="matrix(0.33333333,0,0,0.33333333,34,19.666667)">
+        <path
+           id="path1636-31"
+           d="m 54,34 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-horizontal-left"
+         transform="matrix(1,0,0,0.33333333,25,27.333333)">
+        <path
+           id="path1636-29"
+           d="m 24,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="background-horizontal-right"
+         transform="matrix(1,0,0,0.33333333,21,27.333333)">
+        <path
+           id="path1636-6"
+           d="m 32,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+    </g>
+    <rect
+       id="hint-scrollbar-size"
+       x="45"
+       y="-1"
+       width="3"
+       height="3"
+       style="fill:#ff0000;fill-rule:evenodd" />
+    <rect
+       id="background-horizontal-hint-right-inset"
+       height="1"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="3"
+       x="42"
+       y="18" />
+    <rect
+       id="background-horizontal-hint-top-inset"
+       height="3"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="38"
+       y="12" />
+    <rect
+       id="background-horizontal-hint-left-inset"
+       height="1"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="3"
+       x="32"
+       y="18" />
+    <rect
+       id="background-horizontal-hint-bottom-inset"
+       height="3"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="38"
+       y="22" />
+    <rect
+       id="background-vertical-hint-right-inset"
+       height="0.9999997"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="3"
+       x="42"
+       y="4.999999" />
+    <rect
+       id="background-vertical-hint-top-inset"
+       height="3"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="38"
+       y="-0.99999809" />
+    <rect
+       id="background-vertical-hint-left-inset"
+       height="0.9999997"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="3"
+       x="32"
+       y="4.999999" />
+    <rect
+       id="background-vertical-hint-bottom-inset"
+       height="3"
+       style="opacity:0.5;fill:#00ffff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="38"
+       y="9" />
+    <rect
+       id="slider-hint-right-inset"
+       height="0.9999997"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="2"
+       x="30"
+       y="4.999999" />
+    <rect
+       id="slider-hint-top-inset"
+       height="2"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="25"
+       y="-1" />
+    <rect
+       id="slider-hint-left-inset"
+       height="0.9999997"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="2"
+       x="19"
+       y="4.999999" />
+    <rect
+       id="slider-hint-bottom-inset"
+       height="2"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="25"
+       y="9.9999981" />
+    <rect
+       id="mouseover-slider-hint-right-inset"
+       height="1"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="2"
+       x="30"
+       y="18" />
+    <g
+       id="g1162"
+       class="ColorScheme-Highlight"
+       fill="currentColor">
+      <g
+         id="mouseover-slider-top"
+         transform="matrix(0.33333333,0,0,1.3333333,15.666667,4.666667)">
+        <path
+           id="path1632-6"
+           d="m 28,7 v 3 h 3 V 7 Z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="mouseover-slider-topleft"
+         transform="translate(-3,7)">
+        <path
+           id="path1626-12"
+           d="m 24,11 h 4 V 7 c -2.216,0 -4,1.784 -4,4 z"
+ />
+      </g>
+      <g
+         id="mouseover-slider-topright"
+         transform="matrix(1.3333333,0,0,1.3333333,-16.666667,4.666667)">
+        <path
+           id="path1634-9"
+           d="m 32,10 h 3 C 35,8.338 33.662,7 32,7 Z" />
+      </g>
+      <g
+         id="mouseover-slider-bottom"
+         transform="matrix(0.33333333,0,0,1.3333333,15.666667,-1)">
+        <path
+           id="path1632-5"
+           d="m 28,15 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="mouseover-slider-bottomleft"
+         transform="matrix(1.3333333,0,0,1.3333333,-11,-1)">
+        <path
+           id="rect1353-7"
+           d="m 27,18 v -3 h -3 c 0,1.662 1.338,3 3,3 z" />
+      </g>
+      <g
+         id="mouseover-slider-bottomright"
+         transform="matrix(1.3333333,0,0,1.3333333,-16.666668,-1)">
+        <path
+           id="path1638-62"
+           d="m 35,15 h -3 v 3 c 1.662,0 3,-1.338 3,-3 z" />
+      </g>
+      <g
+         id="mouseover-slider-center"
+         transform="matrix(0.33333333,0,0,0.33333333,15.333333,6.666667)">
+        <path
+           id="path1632-3"
+           d="m 29,34 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="mouseover-slider-left"
+         transform="matrix(1.3333333,0,0,0.33333333,-11,14.333333)">
+        <path
+           id="path1632-35"
+           d="m 24,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         id="mouseover-slider-right"
+         transform="matrix(1.3333333,0,0,0.33333333,-16.666667,14.333333)">
+        <path
+           id="path1632-7"
+           d="m 32,11 v 3 h 3 v -3 z"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+    </g>
+    <rect
+       id="mouseover-slider-hint-left-inset"
+       height="1"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="2"
+       x="19"
+       y="18" />
+    <rect
+       id="mouseover-slider-hint-bottom-inset"
+       height="2"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="25"
+       y="23" />
+    <rect
+       id="mouseover-slider-hint-top-inset"
+       height="2"
+       style="opacity:0.5;fill:#ff00ff;fill-opacity:1;fill-rule:evenodd"
+       width="1"
+       x="25"
+       y="11.999998" />
+  </g>
+</svg>

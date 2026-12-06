@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Xen
+Comment=Minimalist geometric controls with a matching translucent Xen titlebar
+X-KDE-PluginInfo-Name=Xen
+X-KDE-PluginInfo-Author=atalhatabak
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Website=https://github.com/atalhatabak/xen-kde-theme
+X-KDE-PluginInfo-License=GPL-3.0-or-later
+X-KDE-PluginInfo-EnabledByDefault=true

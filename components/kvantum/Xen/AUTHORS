@@ -1,0 +1,10 @@
+Xen and Xen Dark Kvantum themes
+
+Copyright 2026 atalhatabak.
+
+Based on the Utterly Nord Kvantum theme by Himprakash Deka <info@himdek.com>,
+https://github.com/HimDek/Utterly-Nord-Plasma, licensed GPL-2.0-or-later.
+
+Changes by atalhatabak (2026): renamed the themes, adapted the colors to the
+Xen palette, adjusted contrast, opacity and animation, and added the paired
+XenDark variant. Distributed under GPL-3.0-or-later; see LICENSE.md and COPYING.

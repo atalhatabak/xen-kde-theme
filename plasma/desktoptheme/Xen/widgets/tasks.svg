@@ -1,0 +1,3605 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg2"
+   version="1.1"
+   viewBox="0 0 136 120"
+   sodipodi:docname="tasks.svgz"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   width="136"
+   height="120"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs15169" />
+  <sodipodi:namedview
+     id="namedview15167"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="true"
+     showguides="true"
+     inkscape:zoom="8"
+     inkscape:cx="46.9375"
+     inkscape:cy="13.9375"
+     inkscape:window-width="1366"
+     inkscape:window-height="726"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g22864">
+    <inkscape:grid
+       type="xygrid"
+       id="grid9321"
+       empspacing="2"
+       originx="0"
+       originy="0" />
+  </sodipodi:namedview>
+  <style
+     id="current-color-scheme"
+     type="text/css">.ColorScheme-Text {
+            color:#232629;
+        }
+        .ColorScheme-PositiveText {
+            color:#27ae60;
+        }
+        .ColorScheme-NeutralText {
+            color:#f67400;
+        }
+        .ColorScheme-Highlight {
+            color:#3daee9;
+        }</style>
+  <g
+     id="g34131"
+     class="ColorScheme-Text"
+     fill="currentColor"
+     opacity="0.4"
+     transform="translate(28,1)"
+     style="color:#232629">
+    <g
+       id="group-expander-bottom"
+       transform="matrix(1.2222222,0,0,1.2222222,-304.00001,-19.777778)">
+      <path
+         id="path4927"
+         d="m 211.90911,89.818184 a 4.090909,4.0909093 0 0 0 -4.09092,4.090909 4.090909,4.0909093 0 0 0 4.09092,4.090909 4.090909,4.0909093 0 0 0 4.0909,-4.090909 4.090909,4.0909093 0 0 0 -4.0909,-4.090909 z"
+         opacity="0" />
+      <path
+         id="path4931"
+         d="m 211.9091,91.454548 a 2.4545431,2.4545456 0 0 0 -2.45455,2.454545 2.4545431,2.4545456 0 0 0 2.45455,2.454546 2.4545431,2.4545456 0 0 0 2.45454,-2.454546 2.4545431,2.4545456 0 0 0 -2.45454,-2.454545 z" />
+    </g>
+    <g
+       id="group-expander-left"
+       transform="matrix(1.2222222,0,0,1.2222222,-292,-17.777778)">
+      <path
+         id="path4934"
+         d="m 210.27273,88.18182 a 4.0909052,4.0909096 0 0 0 -4.09091,4.090909 4.0909052,4.0909096 0 0 0 4.09091,4.090909 4.0909052,4.0909096 0 0 0 4.09091,-4.090909 4.0909052,4.0909096 0 0 0 -4.09091,-4.090909 z"
+         opacity="0" />
+      <path
+         id="path4938"
+         d="m 210.27274,89.818184 a 2.4545431,2.4545456 0 0 0 -2.45455,2.454545 2.4545431,2.4545456 0 0 0 2.45455,2.454546 2.4545431,2.4545456 0 0 0 2.45454,-2.454546 2.4545431,2.4545456 0 0 0 -2.45454,-2.454545 z" />
+    </g>
+    <g
+       id="group-expander-top"
+       transform="matrix(1.1111111,0,0,1.1111111,-279,2.111111)">
+      <path
+         id="path4946"
+         d="m 210.6,88.100001 a 4.4999957,4.5000003 0 0 0 -4.5,4.5 4.4999957,4.5000003 0 0 0 4.5,4.5 4.4999957,4.5000003 0 0 0 4.5,-4.5 4.4999957,4.5000003 0 0 0 -4.5,-4.5 z"
+         opacity="0" />
+      <path
+         id="path4950"
+         d="m 210.51819,89.818184 a 2.6999974,2.7000002 0 0 0 -2.7,2.7 2.6999974,2.7000002 0 0 0 2.7,2.7 2.6999974,2.7000002 0 0 0 2.7,-2.7 2.6999974,2.7000002 0 0 0 -2.7,-2.7 z" />
+    </g>
+    <g
+       id="group-expander-right"
+       transform="matrix(1.2222222,0,0,1.2222222,-292,-7.777778)">
+      <path
+         id="path4958"
+         d="m 210.27273,88.18182 a 4.0909044,4.0909094 0 0 0 -4.09091,4.090909 4.0909044,4.0909094 0 0 0 4.09091,4.090909 4.0909044,4.0909094 0 0 0 4.09091,-4.090909 4.0909044,4.0909094 0 0 0 -4.09091,-4.090909 z"
+         opacity="0" />
+      <path
+         id="path4962"
+         d="m 210.27274,89.818184 a 2.4545431,2.4545456 0 0 0 -2.45455,2.454545 2.4545431,2.4545456 0 0 0 2.45455,2.454546 2.4545431,2.4545456 0 0 0 2.45454,-2.454546 2.4545431,2.4545456 0 0 0 -2.45454,-2.454545 z" />
+    </g>
+  </g>
+  <rect
+     id="thick-hint-top-margin"
+     x="-14"
+     y="40"
+     width="4"
+     height="3"
+     fill="#ff00ff" />
+  <rect
+     id="thick-hint-bottom-margin"
+     x="-24"
+     y="50"
+     width="1"
+     height="4"
+     fill="#ff00ff" />
+  <rect
+     id="thick-hint-right-margin"
+     x="-2"
+     y="50"
+     width="1"
+     height="4"
+     fill="#ff00ff" />
+  <rect
+     id="thick-hint-left-margin"
+     x="-14"
+     y="61"
+     width="4"
+     height="3"
+     fill="#ff00ff" />
+  <g
+     id="g22864"
+     class="ColorScheme-Highlight"
+     fill="currentColor">
+    <g
+       id="g21842"
+       transform="translate(0,6)">
+      <g
+         id="focus-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,37.99999)">
+        <path
+           id="active-top-2"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="focus-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-17.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="focus-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,37.99999)">
+        <path
+           id="active-right-7"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="focus-left"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-left-2"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="focus-topleft"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-topleft-2"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="focus-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,-3.999999)">
+        <path
+           id="path20640-7"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="focus-bottom"
+         transform="matrix(0.49999999,0,0,1,3.9999999,-16)">
+        <rect
+           id="active-bottom-1"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="focus-bottomright"
+         transform="matrix(-1.9999972,0,0,-1.9999992,29.999997,-11.99999)">
+        <rect
+           id="rect983"
+           width="2.0000029"
+           height="2.0000007"
+           x="-6.0000072"
+           y="15.500001"
+           transform="scale(-1)" />
+        <path
+           id="path21360"
+           sodipodi:type="arc"
+           sodipodi:cx="4.0000043"
+           sodipodi:cy="-16.500002"
+           sodipodi:rx="1.0000014"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 4.0000043,-15.500002 a 1.0000014,1.0000004 0 0 1 -0.8660266,-0.5 1.0000014,1.0000004 0 0 1 0,-1 1.0000014,1.0000004 0 0 1 0.8660266,-0.5 v 1 z"
+ />
+        <path
+           id="path20646-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="focus-bottomleft"
+         transform="matrix(0,-1.9999992,1.9999976,0,37.999958,29.999999)">
+        <path
+           id="path21358"
+           sodipodi:type="arc"
+           sodipodi:cx="-17"
+           sodipodi:cy="-4.5000014"
+           sodipodi:rx="1.0000012"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -17,-3.5000011 a 1.0000012,1.0000004 0 0 1 -0.866026,-0.5000001 1.0000012,1.0000004 0 0 1 0,-1.0000004 A 1.0000012,1.0000004 0 0 1 -17,-5.5000018 v 1.0000004 z"
+           transform="rotate(90)"
+ />
+        <path
+           id="path20652-2"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+        <rect
+           id="rect985"
+           width="2.0000024"
+           height="2.0000007"
+           x="-17"
+           y="-5.5000019"
+           transform="rotate(90)" />
+      </g>
+    </g>
+    <g
+       id="g21269"
+       opacity="0.4"
+       transform="matrix(0.87500001,0,0,0.87500001,-0.75000088,-3.4999999)">
+      <g
+         id="north-focus-top"
+         transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+        <path
+           id="active-top-2-9"
+           d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+        <rect
+           id="rect20223-6-7"
+           width="10.243904"
+           height="1.5000006"
+           x="6.1219525"
+           y="-19.5"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="north-focus-center"
+         width="3.9999936"
+         height="3.999999"
+         x="49.999992"
+         y="-25.999985"
+         transform="scale(1,-1)" />
+      <g
+         id="north-focus-bottom"
+         transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)">
+        <rect
+           id="active-bottom-1-3"
+           width="11"
+           height="4.0000014"
+           x="6"
+           y="-10.000002" />
+        <rect
+           id="rect20231-8-6"
+           width="11"
+           height="1.5000006"
+           x="6"
+           y="-7"
+           rx="1.6710846"
+           opacity="0" />
+      </g>
+      <g
+         id="north-focus-right"
+         transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+        <path
+           id="active-right-7-1"
+           d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+      </g>
+      <g
+         id="north-focus-left"
+         transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+        <path
+           id="active-left-2-9"
+           d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+      </g>
+      <g
+         id="north-focus-topleft"
+         transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)">
+        <path
+           id="active-topleft-2-1"
+           d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+        <rect
+           id="rect20264-3-9"
+           width="4.0000048"
+           height="4.5000019"
+           x="2.0000012"
+           y="-19.5"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="north-focus-topright"
+         transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)">
+        <path
+           id="path20640-7-4"
+           d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+        <rect
+           id="rect20642-5-7"
+           width="4.5000019"
+           height="4.0000057"
+           x="1.5000004"
+           y="-19.000006"
+           rx="1.7598289"
+           opacity="0" />
+      </g>
+      <g
+         id="north-focus-bottomright"
+         transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)">
+        <path
+           id="path20646-9-8"
+           d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+        <rect
+           id="rect20648-2-4"
+           width="4.0000057"
+           height="4.5000019"
+           x="1.9999945"
+           y="-19.500002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="north-focus-bottomleft"
+         transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+        <path
+           id="path20652-2-5"
+           d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+        <rect
+           id="rect20654-8-0"
+           width="4.5000019"
+           height="4.0000048"
+           x="1.4999981"
+           y="-18.999998"
+           rx="1.7598289"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21634"
+       transform="translate(68.000012,-10)">
+      <g
+         id="west-focus-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="west-focus-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="west-focus-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,53.99999)">
+        <path
+           id="active-right-7-0"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="west-focus-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="west-focus-bottomright"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-topleft-2-0"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="west-focus-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,12.000001)">
+        <path
+           id="path20640-7-1"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="west-focus-left"
+         transform="matrix(0,0.49999999,-1,0,42.000003,19.999993)">
+        <rect
+           id="active-bottom-1-5"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="west-focus-bottomleft"
+         transform="matrix(0,-1.9999972,1.9999992,0,37.999994,45.99999)">
+        <path
+           id="path21360-6"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="west-focus-topleft"
+         transform="matrix(1.9999992,0,0,1.9999976,-4.000007,53.999951)">
+        <path
+           id="path21358-9"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21920"
+       transform="translate(98.000012,-10)">
+      <g
+         id="east-focus-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-4"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-9"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="east-focus-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="east-focus-left"
+         transform="matrix(1.9999972,0,0,1.9999992,-33.999951,53.99999)">
+        <path
+           id="active-right-7-0-5"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-0"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="east-focus-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-4"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-8"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="east-focus-bottomleft"
+         transform="matrix(0,1.9999976,-1.9999992,0,-29.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-7"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-1"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="east-focus-topleft"
+         transform="matrix(0,1.9999992,-1.9999972,0,-29.99995,12.000001)">
+        <path
+           id="path20640-7-1-7"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-2"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="east-focus-right"
+         transform="matrix(0,-0.49999999,1,0,-16.000004,38.000014)">
+        <rect
+           id="active-bottom-1-5-7"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-2"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-2"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="east-focus-topright"
+         transform="matrix(0,1.9999972,-1.9999992,0,-11.999995,12.000017)">
+        <path
+           id="path21360-6-6"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-1"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-0"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="east-focus-bottomright"
+         transform="matrix(-1.9999992,0,0,-1.9999976,30.000006,4.0000562)">
+        <path
+           id="path21358-9-6"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-1"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-5"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+  </g>
+  <g
+     id="g23760"
+     transform="translate(1.581707e-8,127)"
+     fill="currentColor"
+     opacity="0.4"
+     class="ColorScheme-Text">
+    <g
+       id="g21842-9">
+      <g
+         id="normal-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,37.99999)">
+        <path
+           id="active-top-2-4"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-9"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="normal-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-17.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="normal-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,37.99999)">
+        <path
+           id="active-right-7-09"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-1"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="normal-left"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-left-2-7"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-7"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="normal-topleft"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-topleft-2-11"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-5"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="normal-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,-3.999999)">
+        <path
+           id="path20640-7-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-77"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="normal-bottom"
+         transform="matrix(0.49999999,0,0,1,3.9999999,-16)">
+        <rect
+           id="active-bottom-1-6"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-7"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-3"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="normal-bottomright"
+         transform="matrix(-1.9999972,0,0,-1.9999992,29.999997,-11.99999)">
+        <path
+           id="path21360-65"
+           sodipodi:type="arc"
+           sodipodi:cx="4.0000043"
+           sodipodi:cy="-16.500002"
+           sodipodi:rx="1.0000014"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 4.0000043,-15.500002 a 1.0000014,1.0000004 0 0 1 -0.8660266,-0.5 1.0000014,1.0000004 0 0 1 0,-1 1.0000014,1.0000004 0 0 1 0.8660266,-0.5 v 1 z"
+ />
+        <path
+           id="path20646-9-6"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-3"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+        <rect
+           id="rect995"
+           width="2.0000029"
+           height="2.0000007"
+           x="-6.0000076"
+           y="15.500001"
+           transform="scale(-1)" />
+      </g>
+      <g
+         id="normal-bottomleft"
+         transform="matrix(0,-1.9999992,1.9999976,0,37.999958,29.999999)">
+        <path
+           id="path21358-94"
+           sodipodi:type="arc"
+           sodipodi:cx="-17"
+           sodipodi:cy="-4.5000014"
+           sodipodi:rx="1.0000012"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -17,-3.5000011 a 1.0000012,1.0000004 0 0 1 -0.866026,-0.5000001 1.0000012,1.0000004 0 0 1 0,-1.0000004 A 1.0000012,1.0000004 0 0 1 -17,-5.5000018 v 1.0000004 z"
+           transform="rotate(90)"
+ />
+        <path
+           id="path20652-2-8"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-1"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+        <rect
+           id="rect997"
+           width="2.0000024"
+           height="2.0000007"
+           x="-17"
+           y="-5.5000019"
+           transform="rotate(90)" />
+      </g>
+    </g>
+    <g
+       id="g21634-5"
+       transform="translate(68.000012,-16)">
+      <g
+         id="west-normal-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-9"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-8"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="west-normal-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="west-normal-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,53.99999)">
+        <path
+           id="active-right-7-0-4"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-8"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="west-normal-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-1"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-0"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="west-normal-bottomright"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-0"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="west-normal-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,12.000001)">
+        <path
+           id="path20640-7-1-4"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-4"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="west-normal-left"
+         transform="matrix(0,0.49999999,-1,0,42.000003,19.999993)">
+        <rect
+           id="active-bottom-1-5-4"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-4"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-7"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="west-normal-bottomleft"
+         transform="matrix(0,-1.9999972,1.9999992,0,37.999994,45.99999)">
+        <path
+           id="path21360-6-63"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-17"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-5"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="west-normal-topleft"
+         transform="matrix(1.9999992,0,0,1.9999976,-4.000007,53.999951)">
+        <path
+           id="path21358-9-9"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-6"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-2"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21920-1"
+       transform="translate(98.00001,-16)">
+      <g
+         id="east-normal-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-4-7"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-9-8"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="east-normal-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="east-normal-left"
+         transform="matrix(1.9999972,0,0,1.9999992,-33.999951,53.99999)">
+        <path
+           id="active-right-7-0-5-5"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-0-7"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="east-normal-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-4-4"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-8-1"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="east-normal-bottomleft"
+         transform="matrix(0,1.9999976,-1.9999992,0,-29.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-7-8"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-1-5"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="east-normal-topleft"
+         transform="matrix(0,1.9999992,-1.9999972,0,-29.99995,12.000001)">
+        <path
+           id="path20640-7-1-7-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-2-7"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="east-normal-right"
+         transform="matrix(0,-0.49999999,1,0,-16.000004,38.000014)">
+        <rect
+           id="active-bottom-1-5-7-5"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-2-3"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-2-8"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="east-normal-topright"
+         transform="matrix(0,1.9999972,-1.9999992,0,-11.999995,12.000017)">
+        <path
+           id="path21360-6-6-8"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-1-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-0-1"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="east-normal-bottomright"
+         transform="matrix(-1.9999992,0,0,-1.9999976,30.000006,4.0000562)">
+        <path
+           id="path21358-9-6-8"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-1-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-5-6"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21269-3-5"
+       opacity="0.6"
+       transform="matrix(0.87500001,0,0,0.87500001,-0.74999956,-8.5000001)">
+      <g
+         id="north-normal-top"
+         transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+        <path
+           id="active-top-2-9-6-4"
+           d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+        <rect
+           id="rect20223-6-7-7-7"
+           width="10.243904"
+           height="1.5000006"
+           x="6.1219525"
+           y="-19.5"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="north-normal-center"
+         width="3.9999936"
+         height="3.999999"
+         x="49.999992"
+         y="-25.999985"
+         transform="scale(1,-1)" />
+      <g
+         id="north-normal-bottom"
+         transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)"><rect
+   id="active-bottom-1-3-5-4"
+   width="11"
+   height="4.0000014"
+   x="6"
+   y="-10.000002" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20231-8-6-3-4"
+   width="11"
+   height="1.5000006"
+   x="6"
+   y="-7"
+   rx="1.6710846"
+   opacity="0" />
+</g>
+      <g
+         id="north-normal-right"
+         transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+        <path
+           id="active-right-7-1-5-3"
+           d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+      </g>
+      <g
+         id="north-normal-left"
+         transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+        <path
+           id="active-left-2-9-6-0"
+           d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+      </g>
+      <g
+         id="north-normal-topleft"
+         transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)"><path
+   id="active-topleft-2-1-2-78"
+   d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20264-3-9-9-68"
+   width="4.0000048"
+   height="4.5000019"
+   x="2.0000012"
+   y="-19.5"
+   rx="1.5642935"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+      <g
+         id="north-normal-topright"
+         transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)"><path
+   id="path20640-7-4-1-8"
+   d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20642-5-7-2-4"
+   width="4.5000019"
+   height="4.0000057"
+   x="1.5000004"
+   y="-19.000006"
+   rx="1.7598289"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+      <g
+         id="north-normal-bottomright"
+         transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)"><path
+   id="path20646-9-8-7-3"
+   d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20648-2-4-0-1"
+   width="4.0000057"
+   height="4.5000019"
+   x="1.9999945"
+   y="-19.500002"
+   rx="1.5642939"
+   opacity="0" />
+</g>
+      <g
+         id="north-normal-bottomleft"
+         transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+        <path
+           id="path20652-2-5-9-4"
+           d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+        <rect
+           id="rect20654-8-0-3-9"
+           width="4.5000019"
+           height="4.0000048"
+           x="1.4999981"
+           y="-18.999998"
+           rx="1.7598289"
+           opacity="0" />
+      </g>
+    </g>
+  </g>
+  <g
+     id="g25448"
+     transform="translate(1.581707e-8,87.000001)"
+     class="ColorScheme-NeutralText"
+     fill="currentColor">
+    <g
+       id="g21842-9-4-3">
+      <g
+         id="attention-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,37.99999)">
+        <path
+           id="active-top-2-4-3-1"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-9-3-1"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="attention-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-17.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="attention-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,37.99999)">
+        <path
+           id="active-right-7-09-3-0"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-1-8-3"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="attention-left"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-left-2-7-6-4"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-7-0-0"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="attention-topleft"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-topleft-2-11-4-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-5-8-9"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="attention-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,-3.999999)">
+        <path
+           id="path20640-7-9-8-1"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-77-8-9"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="attention-bottom"
+         transform="matrix(0.49999999,0,0,1,3.9999999,-16)">
+        <rect
+           id="active-bottom-1-6-9-6"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-7-7-9"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-3-7-3"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="attention-bottomright"
+         transform="matrix(-1.9999972,0,0,-1.9999992,29.999997,-11.99999)">
+        <path
+           id="path21360-65-6-3"
+           sodipodi:type="arc"
+           sodipodi:cx="4.0000043"
+           sodipodi:cy="-16.500002"
+           sodipodi:rx="1.0000014"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 4.0000043,-15.500002 a 1.0000014,1.0000004 0 0 1 -0.8660266,-0.5 1.0000014,1.0000004 0 0 1 0,-1 1.0000014,1.0000004 0 0 1 0.8660266,-0.5 v 1 z"
+ />
+        <path
+           id="path20646-9-6-4-8"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-3-3-0"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+        <rect
+           id="rect991"
+           width="2.0000029"
+           height="2.0000007"
+           x="-6.0000076"
+           y="15.5"
+           transform="scale(-1)" />
+      </g>
+      <g
+         id="attention-bottomleft"
+         transform="matrix(0,-1.9999992,1.9999976,0,37.999958,29.999999)">
+        <path
+           id="path21358-94-0-5"
+           sodipodi:type="arc"
+           sodipodi:cx="-17"
+           sodipodi:cy="-4.5000019"
+           sodipodi:rx="1.0000012"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -17,-3.5000015 a 1.0000012,1.0000004 0 0 1 -0.866026,-0.5000002 1.0000012,1.0000004 0 0 1 0,-1.0000004 A 1.0000012,1.0000004 0 0 1 -17,-5.5000023 v 1.0000004 z"
+           transform="rotate(90)"
+ />
+        <path
+           id="path20652-2-8-3-6"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-1-0-6"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+        <rect
+           id="rect993"
+           width="2.0000024"
+           height="2.0000007"
+           x="-17"
+           y="-5.5000019"
+           transform="rotate(90)" />
+      </g>
+    </g>
+    <g
+       id="g21634-5-8-9"
+       transform="translate(68.000012,-16)">
+      <g
+         id="west-attention-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-9-1-6"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-8-2-0"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="west-attention-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="west-attention-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,53.99999)">
+        <path
+           id="active-right-7-0-4-8-2"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-8-9-7"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="west-attention-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-1-3-6"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-0-6-1"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="west-attention-bottomright"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-3-8-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-0-0-2"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="west-attention-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,12.000001)">
+        <path
+           id="path20640-7-1-4-2-1"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-4-1-5"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="west-attention-left"
+         transform="matrix(0,0.49999999,-1,0,42.000003,19.999993)">
+        <rect
+           id="active-bottom-1-5-4-0-9"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-4-5-9"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-7-1-1"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="west-attention-bottomleft"
+         transform="matrix(0,-1.9999972,1.9999992,0,37.999994,45.99999)">
+        <path
+           id="path21360-6-63-1-4"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-17-0-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-5-8-1"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="west-attention-topleft"
+         transform="matrix(1.9999992,0,0,1.9999976,-4.000007,53.999951)">
+        <path
+           id="path21358-9-9-5-0"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-6-0-7"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-2-6-5"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21920-1-4-8"
+       transform="translate(98.000012,-16)">
+      <g
+         id="east-attention-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-4-7-6-7"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-9-8-2-0"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="east-attention-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="east-attention-left"
+         transform="matrix(1.9999972,0,0,1.9999992,-33.999951,53.99999)">
+        <path
+           id="active-right-7-0-5-5-5-4"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-0-7-8-8"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="east-attention-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-4-4-6-0"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-8-1-2-4"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="east-attention-bottomleft"
+         transform="matrix(0,1.9999976,-1.9999992,0,-29.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-7-8-8-2"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-1-5-4-9"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="east-attention-topleft"
+         transform="matrix(0,1.9999992,-1.9999972,0,-29.99995,12.000001)">
+        <path
+           id="path20640-7-1-7-9-7-6"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-2-7-2-1"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="east-attention-right"
+         transform="matrix(0,-0.49999999,1,0,-16.000004,38.000014)">
+        <rect
+           id="active-bottom-1-5-7-5-4-0"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-2-3-0-4"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-2-8-6-2"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="east-attention-topright"
+         transform="matrix(0,1.9999972,-1.9999992,0,-11.999995,12.000017)">
+        <path
+           id="path21360-6-6-8-2-2"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-1-3-9-2"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-0-1-9-0"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="east-attention-bottomright"
+         transform="matrix(-1.9999992,0,0,-1.9999976,30.000006,4.0000562)">
+        <path
+           id="path21358-9-6-8-0-5"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-1-9-8-5"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-5-6-1-2"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g9548"
+       transform="matrix(0.87500001,0,0,0.87500001,4.4999998,1.25)">
+      <g
+         id="g9329-63"
+         transform="translate(4e-7,-6.0000004)">
+        <g
+           id="g21269-3-2"
+           opacity="0.4"
+           transform="translate(-5.9999996,-4)">
+          <g
+             id="north-attention-top"
+             transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+            <path
+               id="active-top-2-9-6-0"
+               d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+            <rect
+               id="rect20223-6-7-7-6"
+               width="10.243904"
+               height="1.5000006"
+               x="6.1219525"
+               y="-19.5"
+               rx="1.556221"
+               opacity="0" />
+          </g>
+          <rect
+             id="north-attention-center"
+             width="3.9999936"
+             height="3.999999"
+             x="49.999992"
+             y="-25.999985"
+             transform="scale(1,-1)" />
+          <g
+             id="north-attention-bottom"
+             transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)"><rect
+   id="active-bottom-1-3-5-1"
+   width="11"
+   height="4.0000014"
+   x="6"
+   y="-10.000002" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20231-8-6-3-5"
+   width="11"
+   height="1.5000006"
+   x="6"
+   y="-7"
+   rx="1.6710846"
+   opacity="0" />
+</g>
+          <g
+             id="north-attention-right"
+             transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+            <path
+               id="active-right-7-1-5-5"
+               d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+          </g>
+          <g
+             id="north-attention-left"
+             transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+            <path
+               id="active-left-2-9-6-4"
+               d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+          </g>
+          <g
+             id="north-attention-topleft"
+             transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)"><path
+   id="active-topleft-2-1-2-7"
+   d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20264-3-9-9-6"
+   width="4.0000048"
+   height="4.5000019"
+   x="2.0000012"
+   y="-19.5"
+   rx="1.5642935"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+          <g
+             id="north-attention-topright"
+             transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)"><path
+   id="path20640-7-4-1-5"
+   d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20642-5-7-2-6"
+   width="4.5000019"
+   height="4.0000057"
+   x="1.5000004"
+   y="-19.000006"
+   rx="1.7598289"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+          <g
+             id="north-attention-bottomright"
+             transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)"><path
+   id="path20646-9-8-7-9"
+   d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20648-2-4-0-3"
+   width="4.0000057"
+   height="4.5000019"
+   x="1.9999945"
+   y="-19.500002"
+   rx="1.5642939"
+   opacity="0" />
+</g>
+          <g
+             id="north-attention-bottomleft"
+             transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+            <path
+               id="path20652-2-5-9-7"
+               d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+            <rect
+               id="rect20654-8-0-3-4"
+               width="4.5000019"
+               height="4.0000048"
+               x="1.4999981"
+               y="-18.999998"
+               rx="1.7598289"
+               opacity="0" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g
+     id="g25448-9"
+     transform="translate(1.581707e-8,166)"
+     class="ColorScheme-Text"
+     fill="currentColor"
+     opacity="0.2">
+    <g
+       id="g21842-9-4-0"
+       transform="translate(0,1)">
+      <g
+         id="minimized-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,37.99999)">
+        <path
+           id="active-top-2-4-3-2"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-9-3-8"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="minimized-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-17.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="minimized-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,37.99999)">
+        <path
+           id="active-right-7-09-3-3"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-1-8-8"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="minimized-left"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-left-2-7-6-0"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-7-0-4"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="minimized-topleft"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-topleft-2-11-4-0"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-5-8-91"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="minimized-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,-3.999999)">
+        <path
+           id="path20640-7-9-8-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-77-8-6"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="minimized-bottom"
+         transform="matrix(0.49999999,0,0,1,3.9999999,-16)">
+        <rect
+           id="active-bottom-1-6-9-2"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-7-7-5"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-3-7-4"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="minimized-bottomright"
+         transform="matrix(-1.9999972,0,0,-1.9999992,29.999997,-11.99999)">
+        <path
+           id="path21360-65-6-4"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-6-4-9"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-3-3-9"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="minimized-bottomleft"
+         transform="matrix(0,-1.9999992,1.9999976,0,37.999958,29.999999)">
+        <path
+           id="path21358-94-0-3"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-8-3-60"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-1-0-5"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21634-5-8-1"
+       transform="translate(68.000012,-15)">
+      <g
+         id="west-minimized-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-9-1-2"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-8-2-8"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="west-minimized-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="west-minimized-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,53.99999)">
+        <path
+           id="active-right-7-0-4-8-8"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-8-9-9"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="west-minimized-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-1-3-2"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-0-6-8"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="west-minimized-bottomright"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-3-8-8"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-0-0-8"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="west-minimized-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,12.000001)">
+        <path
+           id="path20640-7-1-4-2-6"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-4-1-8"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="west-minimized-left"
+         transform="matrix(0,0.49999999,-1,0,42.000003,19.999993)">
+        <rect
+           id="active-bottom-1-5-4-0-3"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-4-5-8"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-7-1-3"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="west-minimized-bottomleft"
+         transform="matrix(0,-1.9999972,1.9999992,0,37.999994,45.99999)">
+        <path
+           id="path21360-6-63-1-3"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-17-0-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-5-8-8"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="west-minimized-topleft"
+         transform="matrix(1.9999992,0,0,1.9999976,-4.000007,53.999951)">
+        <path
+           id="path21358-9-9-5-04"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-6-0-76"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-2-6-8"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21920-1-4-9"
+       transform="translate(98.000012,-15)">
+      <g
+         id="east-minimized-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,53.99999)">
+        <path
+           id="active-top-2-6-4-7-6-0"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-1-9-8-2-6"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="east-minimized-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-33.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="east-minimized-left"
+         transform="matrix(1.9999972,0,0,1.9999992,-33.999951,53.99999)">
+        <path
+           id="active-right-7-0-5-5-5-8"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-6-0-7-8-7"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="east-minimized-bottom"
+         transform="matrix(0,1.9999976,-1.9999992,0,-11.999981,30.000002)">
+        <path
+           id="active-left-2-3-4-4-6-9"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-2-8-1-2-0"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="east-minimized-bottomleft"
+         transform="matrix(0,1.9999976,-1.9999992,0,-29.999981,30.000002)">
+        <path
+           id="active-topleft-2-0-7-8-8-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-6-1-5-4-3"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="east-minimized-topleft"
+         transform="matrix(0,1.9999992,-1.9999972,0,-29.99995,12.000001)">
+        <path
+           id="path20640-7-1-7-9-7-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-5-2-7-2-7"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="east-minimized-right"
+         transform="matrix(0,-0.49999999,1,0,-16.000004,38.000014)">
+        <rect
+           id="active-bottom-1-5-7-5-4-3"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-4-2-3-0-2"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-7-2-8-6-6"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="east-minimized-topright"
+         transform="matrix(0,1.9999972,-1.9999992,0,-11.999995,12.000017)">
+        <path
+           id="path21360-6-6-8-2-5"
+           sodipodi:type="arc"
+           sodipodi:cx="-28"
+           sodipodi:cy="-37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -28,-35 a 2,2 0 0 1 -1.732051,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 -28,-39 v 2 z"
+           transform="matrix(0.5000007,0,0,0.5000002,20.000027,2.0000056)" />
+        <path
+           id="path20646-9-5-1-3-9-26"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-6-0-1-9-5"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+      </g>
+      <g
+         id="east-minimized-bottomright"
+         transform="matrix(-1.9999992,0,0,-1.9999976,30.000006,4.0000562)">
+        <path
+           id="path21358-9-6-8-0-8"
+           sodipodi:type="arc"
+           sodipodi:cx="8"
+           sodipodi:cy="37"
+           sodipodi:rx="2"
+           sodipodi:ry="2"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 8,39 a 2,2 0 0 1 -1.7320508,-1 2,2 0 0 1 0,-2 A 2,2 0 0 1 8,35 v 2 z"
+           transform="matrix(0,0.5000006,-0.5000002,0,23.000009,-19.000002)" />
+        <path
+           id="path20652-2-3-1-9-8-7"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-7-5-6-1-9"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+    </g>
+    <g
+       id="g21269-3-6"
+       opacity="0.6"
+       transform="matrix(0.87500001,0,0,0.87500001,-0.74999951,-7.5000004)">
+      <g
+         id="north-minimized-top"
+         transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+        <path
+           id="active-top-2-9-6-8"
+           d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+        <rect
+           id="rect20223-6-7-7-9"
+           width="10.243904"
+           height="1.5000006"
+           x="6.1219525"
+           y="-19.5"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="north-minimized-center"
+         width="3.9999936"
+         height="3.999999"
+         x="49.999992"
+         y="-25.999985"
+         transform="scale(1,-1)" />
+      <g
+         id="north-minimized-bottom"
+         transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)"><rect
+   id="active-bottom-1-3-5-2"
+   width="11"
+   height="4.0000014"
+   x="6"
+   y="-10.000002" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20231-8-6-3-6"
+   width="11"
+   height="1.5000006"
+   x="6"
+   y="-7"
+   rx="1.6710846"
+   opacity="0" />
+</g>
+      <g
+         id="north-minimized-right"
+         transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+        <path
+           id="active-right-7-1-5-6"
+           d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+      </g>
+      <g
+         id="north-minimized-left"
+         transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+        <path
+           id="active-left-2-9-6-49"
+           d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+      </g>
+      <g
+         id="north-minimized-topleft"
+         transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)"><path
+   id="active-topleft-2-1-2-5"
+   d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20264-3-9-9-0"
+   width="4.0000048"
+   height="4.5000019"
+   x="2.0000012"
+   y="-19.5"
+   rx="1.5642935"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+      <g
+         id="north-minimized-topright"
+         transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)"><path
+   id="path20640-7-4-1-4"
+   d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20642-5-7-2-8"
+   width="4.5000019"
+   height="4.0000057"
+   x="1.5000004"
+   y="-19.000006"
+   rx="1.7598289"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+      <g
+         id="north-minimized-bottomright"
+         transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)"><path
+   id="path20646-9-8-7-7"
+   d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20648-2-4-0-17"
+   width="4.0000057"
+   height="4.5000019"
+   x="1.9999945"
+   y="-19.500002"
+   rx="1.5642939"
+   opacity="0" />
+</g>
+      <g
+         id="north-minimized-bottomleft"
+         transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+        <path
+           id="path20652-2-5-9-2"
+           d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+        <rect
+           id="rect20654-8-0-3-7"
+           width="4.5000019"
+           height="4.0000048"
+           x="1.4999981"
+           y="-18.999998"
+           rx="1.7598289"
+           opacity="0" />
+      </g>
+    </g>
+  </g>
+  <g
+     id="g25448-6"
+     transform="translate(1.581707e-8,51)"
+     class="ColorScheme-PositiveText"
+     fill="currentColor">
+    <g
+       id="g21842-9-4"
+       transform="translate(0,-4)">
+      <g
+         id="progress-top"
+         transform="matrix(0.97619018,0,0,1.9999992,2.0238097,37.99999)">
+        <path
+           id="active-top-2-4-3"
+           d="m 6.1219544,-18 v 3 H 16.365857 v -3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20223-6-9-3"
+           width="10.243904"
+           height="1.0000004"
+           x="6.1219525"
+           y="-19"
+           rx="1.556221"
+           opacity="0" />
+      </g>
+      <rect
+         id="progress-center"
+         width="9.999999"
+         height="9.9999962"
+         x="7.9999995"
+         y="-17.999996"
+         transform="scale(1,-1)"
+         style="opacity:0" />
+      <g
+         id="progress-right"
+         transform="matrix(1.9999972,0,0,1.9999992,-15.999951,37.99999)">
+        <path
+           id="active-right-7-09-3"
+           d="m 19.999969,-15 v 4.999999 h -2.99997 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20250-9-1-8"
+           width="1.0000014"
+           height="5"
+           x="20"
+           y="-15"
+           rx="1.0971783"
+           opacity="0" />
+      </g>
+      <g
+         id="progress-left"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-left-2-7-6"
+           d="m 3,-15 v 4.999999 H 5.9999714 V -15 Z"
+           style="opacity:0" />
+        <rect
+           id="rect20252-0-7-0"
+           width="1.0000012"
+           height="5"
+           x="2.0000012"
+           y="-15"
+           rx="1.0971781"
+           opacity="0" />
+      </g>
+      <g
+         id="progress-topleft"
+         transform="matrix(1.9999976,0,0,1.9999992,-3.9999976,37.99999)">
+        <path
+           id="active-topleft-2-11-4"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20264-3-5-8"
+           width="4.0000048"
+           height="4.0000014"
+           x="2.0000012"
+           y="-19"
+           rx="1.5642935"
+           opacity="0" />
+      </g>
+      <g
+         id="progress-topright"
+         transform="matrix(0,1.9999992,-1.9999972,0,-11.99995,-3.999999)">
+        <path
+           id="path20640-7-9-8"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20642-5-77-8"
+           width="4.0000014"
+           height="4.0000057"
+           x="2.0000005"
+           y="-19.000006"
+           rx="1.5642923"
+           opacity="0" />
+      </g>
+      <g
+         id="progress-bottom"
+         transform="matrix(0.49999999,0,0,1,3.9999999,-16)">
+        <rect
+           id="active-bottom-1-6-9"
+           width="19.999998"
+           height="5.9999976"
+           x="8"
+           y="33.999992"
+           style="opacity:0" />
+        <rect
+           id="rect20231-8-7-7"
+           width="19.999998"
+           height="1.9999999"
+           x="8"
+           y="39.999996"
+           rx="3.0383356"
+           opacity="0" />
+        <rect
+           id="rect21271-3-7"
+           width="20"
+           height="4"
+           x="8"
+           y="35"
+           rx="0" />
+      </g>
+      <g
+         id="progress-bottomright"
+         transform="matrix(-1.9999972,0,0,-1.9999992,29.999997,-11.99999)">
+        <path
+           id="path21360-65-6"
+           sodipodi:type="arc"
+           sodipodi:cx="4.0000043"
+           sodipodi:cy="-16.500002"
+           sodipodi:rx="1.0000014"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m 4.0000043,-15.500002 a 1.0000014,1.0000004 0 0 1 -0.8660266,-0.5 1.0000014,1.0000004 0 0 1 0,-1 1.0000014,1.0000004 0 0 1 0.8660266,-0.5 v 1 z"
+ />
+        <path
+           id="path20646-9-6-4"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20648-2-3-3"
+           width="4.0000057"
+           height="4.0000014"
+           x="1.9999944"
+           y="-19.000002"
+           rx="1.5642939"
+           opacity="0" />
+        <rect
+           id="rect989"
+           width="2.0000029"
+           height="2.0000007"
+           x="-6.0000076"
+           y="15.500001"
+           transform="scale(-1)" />
+      </g>
+      <g
+         id="progress-bottomleft"
+         transform="matrix(0,-1.9999992,1.9999976,0,37.999958,29.999999)">
+        <path
+           id="path21358-94-0"
+           sodipodi:type="arc"
+           sodipodi:cx="-17"
+           sodipodi:cy="-4.5000014"
+           sodipodi:rx="1.0000012"
+           sodipodi:ry="1.0000004"
+           sodipodi:start="1.5707963"
+           sodipodi:end="4.712389"
+           sodipodi:arc-type="slice"
+           d="m -17,-3.5000011 a 1.0000012,1.0000004 0 0 1 -0.866026,-0.5000001 1.0000012,1.0000004 0 0 1 0,-1.0000004 A 1.0000012,1.0000004 0 0 1 -17,-5.5000018 v 1.0000004 z"
+           transform="rotate(90)"
+ />
+        <path
+           id="path20652-2-8-3"
+           d="m 3.0000286,-15 c 0,-1.656855 1.3431357,-3 2.9999775,-3 v 3 z"
+           style="opacity:0" />
+        <rect
+           id="rect20654-8-1-0"
+           width="4.0000014"
+           height="4.0000048"
+           x="1.9999985"
+           y="-18.999998"
+           rx="1.5642923"
+           opacity="0" />
+        <rect
+           id="rect987"
+           width="2.0000024"
+           height="2.0000007"
+           x="-17"
+           y="-5.5000019"
+           transform="rotate(90)" />
+      </g>
+    </g>
+    <g
+       id="g9329"
+       transform="matrix(0.875,0,0,0.87500001,4.5000001,-11)">
+      <g
+         id="g21269-3"
+         opacity="0.4"
+         transform="translate(-5.9999996,-4)">
+        <g
+           id="north-progress-top"
+           transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+          <path
+             id="active-top-2-9-6"
+             d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+          <rect
+             id="rect20223-6-7-7"
+             width="10.243904"
+             height="1.5000006"
+             x="6.1219525"
+             y="-19.5"
+             rx="1.556221"
+             opacity="0" />
+        </g>
+        <rect
+           id="north-progress-center"
+           width="3.9999936"
+           height="3.999999"
+           x="49.999992"
+           y="-25.999985"
+           transform="scale(1,-1)" />
+        <g
+           id="north-progress-bottom"
+           transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)"><rect
+   id="active-bottom-1-3-5"
+   width="11"
+   height="4.0000014"
+   x="6"
+   y="-10.000002" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20231-8-6-3"
+   width="11"
+   height="1.5000006"
+   x="6"
+   y="-7"
+   rx="1.6710846"
+   opacity="0" />
+</g>
+        <g
+           id="north-progress-right"
+           transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+          <path
+             id="active-right-7-1-5"
+             d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+        </g>
+        <g
+           id="north-progress-left"
+           transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+          <path
+             id="active-left-2-9-6"
+             d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+        </g>
+        <g
+           id="north-progress-topleft"
+           transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)"><path
+   id="active-topleft-2-1-2"
+   d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20264-3-9-9"
+   width="4.0000048"
+   height="4.5000019"
+   x="2.0000012"
+   y="-19.5"
+   rx="1.5642935"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+        <g
+           id="north-progress-topright"
+           transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)"><path
+   id="path20640-7-4-1"
+   d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20642-5-7-2"
+   width="4.5000019"
+   height="4.0000057"
+   x="1.5000004"
+   y="-19.000006"
+   rx="1.7598289"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+        <g
+           id="north-progress-bottomright"
+           transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)"><path
+   id="path20646-9-8-7"
+   d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20648-2-4-0"
+   width="4.0000057"
+   height="4.5000019"
+   x="1.9999945"
+   y="-19.500002"
+   rx="1.5642939"
+   opacity="0" />
+</g>
+        <g
+           id="north-progress-bottomleft"
+           transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+          <path
+             id="path20652-2-5-9"
+             d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+          <rect
+             id="rect20654-8-0-3"
+             width="4.5000019"
+             height="4.0000048"
+             x="1.4999981"
+             y="-18.999998"
+             rx="1.7598289"
+             opacity="0" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g9329-6"
+       transform="matrix(0.875,0,0,0.87500001,43.5,-11)">
+      <g
+         id="g21269-0"
+         opacity="0.4"
+         transform="translate(-10.571428,-4)">
+        <g
+           id="west-progress-top"
+           transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+          <path
+             id="active-top-2-9-62"
+             d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+          <rect
+             id="rect20223-6-7-6"
+             width="10.243904"
+             height="1.5000006"
+             x="6.1219525"
+             y="-19.5"
+             rx="1.556221"
+             opacity="0" />
+        </g>
+        <rect
+           id="west-progress-center"
+           width="3.9999936"
+           height="3.999999"
+           x="49.999992"
+           y="-25.999985"
+           transform="scale(1,-1)" />
+        <g
+           id="west-progress-bottom"
+           transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)"><rect
+   id="active-bottom-1-3-1"
+   width="11"
+   height="4.0000014"
+   x="6"
+   y="-10.000002" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20231-8-6-8"
+   width="11"
+   height="1.5000006"
+   x="6"
+   y="-7"
+   rx="1.6710846"
+   opacity="0" />
+</g>
+        <g
+           id="west-progress-right"
+           transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+          <path
+             id="active-right-7-1-7"
+             d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+        </g>
+        <g
+           id="west-progress-left"
+           transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+          <path
+             id="active-left-2-9-9"
+             d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+        </g>
+        <g
+           id="west-progress-topleft"
+           transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)"><path
+   id="active-topleft-2-1-20"
+   d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20264-3-9-2"
+   width="4.0000048"
+   height="4.5000019"
+   x="2.0000012"
+   y="-19.5"
+   rx="1.5642935"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+        <g
+           id="west-progress-topright"
+           transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)"><path
+   id="path20640-7-4-37"
+   d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20642-5-7-5"
+   width="4.5000019"
+   height="4.0000057"
+   x="1.5000004"
+   y="-19.000006"
+   rx="1.7598289"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+        <g
+           id="west-progress-bottomright"
+           transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)"><path
+   id="path20646-9-8-9"
+   d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20648-2-4-2"
+   width="4.0000057"
+   height="4.5000019"
+   x="1.9999945"
+   y="-19.500002"
+   rx="1.5642939"
+   opacity="0" />
+</g>
+        <g
+           id="west-progress-bottomleft"
+           transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+          <path
+             id="path20652-2-5-2"
+             d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+          <rect
+             id="rect20654-8-0-8"
+             width="4.5000019"
+             height="4.0000048"
+             x="1.4999981"
+             y="-18.999998"
+             rx="1.7598289"
+             opacity="0" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g9329-9"
+       transform="matrix(0.875,0,0,0.87500001,73.500001,-11)">
+      <g
+         id="g21269-7"
+         opacity="0.4"
+         transform="translate(-5.9999996,-4)">
+        <g
+           id="east-progress-top"
+           transform="matrix(0.39047547,0,0,3.9999975,47.609521,81.999951)">
+          <path
+             id="active-top-2-9-3"
+             d="m 6.1219544,-19 v 4.000002 H 16.365857 V -19 Z" />
+          <rect
+             id="rect20223-6-7-61"
+             width="10.243904"
+             height="1.5000006"
+             x="6.1219525"
+             y="-19.5"
+             rx="1.556221"
+             opacity="0" />
+        </g>
+        <rect
+           id="east-progress-center"
+           width="3.9999936"
+           height="3.999999"
+           x="49.999992"
+           y="-25.999985"
+           transform="scale(1,-1)" />
+        <g
+           id="east-progress-bottom"
+           transform="matrix(0.36363578,0,0,3.9999975,47.818181,65.999955)"><rect
+   id="active-bottom-1-3-2"
+   width="11"
+   height="4.0000014"
+   x="6"
+   y="-10.000002" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20231-8-6-9"
+   width="11"
+   height="1.5000006"
+   x="6"
+   y="-7"
+   rx="1.6710846"
+   opacity="0" />
+</g>
+        <g
+           id="east-progress-right"
+           transform="matrix(3.9999902,0,0,0.7999998,-13.999843,33.999994)">
+          <path
+             id="active-right-7-1-3"
+             d="m 21.000005,-15 v 4.999999 H 16.999999 V -15 Z" />
+        </g>
+        <g
+           id="east-progress-left"
+           transform="matrix(3.999991,0,0,0.7999998,26.000022,33.999994)">
+          <path
+             id="active-left-2-9-1"
+             d="m 1.9999988,-15 v 4.999999 H 6.0000036 V -15 Z" />
+        </g>
+        <g
+           id="east-progress-topleft"
+           transform="matrix(3.999991,0,0,3.9999975,26.000022,81.999963)"><path
+   id="active-topleft-2-1-94"
+   d="M 2.0000274,-14.999998 C 2.0000274,-17.209139 3.7908906,-19 6.0000322,-19 v 4.000002 z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20264-3-9-7"
+   width="4.0000048"
+   height="4.5000019"
+   x="2.0000012"
+   y="-19.5"
+   rx="1.5642935"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+        <g
+           id="east-progress-topright"
+           transform="matrix(0,3.9999975,-3.9999902,0,-5.999849,-1.9999963)"><path
+   id="path20640-7-4-8"
+   d="m 2.0000282,-15 c 0,-2.209143 1.7908617,-4.000006 4.0000016,-4.000006 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20642-5-7-4"
+   width="4.5000019"
+   height="4.0000057"
+   x="1.5000004"
+   y="-19.000006"
+   rx="1.7598289"
+   opacity="0" />
+
+
+
+
+
+
+
+
+&quot; /&gt;</g>
+        <g
+           id="east-progress-bottomright"
+           transform="matrix(-3.9999902,0,0,-3.9999975,77.999957,-33.999973)"><path
+   id="path20646-9-8-50"
+   d="m 2.0000005,-15 c 0,-2.209141 1.7908635,-4.000002 4.0000056,-4.000002 V -15 Z" />
+
+
+
+
+
+
+
+
+&quot; /&gt;<rect
+   id="rect20648-2-4-3"
+   width="4.0000057"
+   height="4.5000019"
+   x="1.9999945"
+   y="-19.500002"
+   rx="1.5642939"
+   opacity="0" />
+</g>
+        <g
+           id="east-progress-bottomleft"
+           transform="matrix(0,-3.9999975,3.999991,0,109.99985,49.999988)">
+          <path
+             id="path20652-2-5-6"
+             d="m 2.0000045,-14.999996 c 0,-2.209143 1.7908617,-4.000005 4.0000016,-4.000005 v 4.000005 z" />
+          <rect
+             id="rect20654-8-0-10"
+             width="4.5000019"
+             height="4.0000048"
+             x="1.4999981"
+             y="-18.999998"
+             rx="1.7598289"
+             opacity="0" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

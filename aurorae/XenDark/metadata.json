@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "KWin/Aurorae",
+    "KPlugin": {
+        "Id": "XenDark",
+        "Name": "Xen Dark",
+        "Description": "Minimalist geometric controls with a matching translucent Xen titlebar",
+        "Version": "1.0",
+        "License": "GPL-3.0-or-later",
+        "Authors": [
+            {
+                "Name": "atalhatabak"
+            }
+        ],
+        "Website": "https://github.com/atalhatabak/xen-kde-theme"
+    }
+}

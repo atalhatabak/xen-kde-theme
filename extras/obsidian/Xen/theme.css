@@ -1,0 +1,179 @@
+/*
+ * Xen Theme for Obsidian (Light & Dark)
+ * SPDX-FileCopyrightText: 2026 atalhatabak
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
+ * Matches the Xen KDE Plasma 6 Global Theme palette and translucent surfaces.
+ */
+
+body {
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+  --radius-xl: 18px;
+  --tab-radius-active: 8px;
+  --input-radius: 8px;
+  --button-radius: 8px;
+}
+
+.theme-light {
+  --color-red: #9f3e4c;
+  --color-orange: #a86b3a;
+  --color-yellow: #805d20;
+  --color-green: #46633b;
+  --color-cyan: #536578;
+  --color-blue: #536578;
+  --color-purple: #745479;
+  --color-pink: #9f3e4c;
+
+  --accent-h: 211;
+  --accent-s: 18%;
+  --accent-l: 40%;
+
+  --background-primary: #eceff4;
+  --background-primary-alt: #e5e9f0;
+  --background-secondary: #eceff4;
+  --background-secondary-alt: #eceff4;
+  --background-modifier-hover: rgba(83, 101, 120, 0.12);
+  --background-modifier-active-hover: rgba(83, 101, 120, 0.2);
+  --background-modifier-border: rgba(86, 96, 109, 0.2);
+  --background-modifier-border-hover: rgba(83, 101, 120, 0.35);
+  --background-modifier-border-focus: #536578;
+  --background-modifier-form-field: #e5e9f0;
+  --background-modifier-error: #9f3e4c;
+
+  --interactive-normal: #d8dee9;
+  --interactive-hover: #cdd5e3;
+  --interactive-accent: #536578;
+  --interactive-accent-hover: #687c91;
+
+  --text-normal: #252b33;
+  --text-muted: #56606d;
+  --text-faint: #788494;
+  --text-on-accent: #eceff4;
+  --text-accent: #536578;
+  --text-accent-hover: #687c91;
+  --text-selection: rgba(83, 101, 120, 0.24);
+
+  --titlebar-background: #eceff4;
+  --titlebar-background-focused: #eceff4;
+  --tab-container-background: #eceff4;
+  --ribbon-background: #eceff4;
+  --ribbon-background-collapsed: #eceff4;
+  --code-background: #e2e7ef;
+  --blockquote-border-color: #536578;
+  --tag-background: rgba(83, 101, 120, 0.12);
+  --tag-color: #536578;
+}
+
+.theme-dark {
+  --color-red: #d4878b;
+  --color-orange: #d08770;
+  --color-yellow: #c4ab7c;
+  --color-green: #92ad96;
+  --color-cyan: #94a6b8;
+  --color-blue: #94a6b8;
+  --color-purple: #a99bb7;
+  --color-pink: #d4878b;
+
+  --accent-h: 210;
+  --accent-s: 18%;
+  --accent-l: 40%;
+
+  --background-primary: #15191f;
+  --background-primary-alt: #1d232b;
+  --background-secondary: #15191f;
+  --background-secondary-alt: #15191f;
+  --background-modifier-hover: rgba(148, 166, 184, 0.12);
+  --background-modifier-active-hover: rgba(148, 166, 184, 0.2);
+  --background-modifier-border: rgba(148, 166, 184, 0.16);
+  --background-modifier-border-hover: rgba(148, 166, 184, 0.3);
+  --background-modifier-border-focus: #94a6b8;
+  --background-modifier-form-field: #1d232b;
+  --background-modifier-error: #d4878b;
+
+  --interactive-normal: #2b323c;
+  --interactive-hover: #353e4b;
+  --interactive-accent: #536578;
+  --interactive-accent-hover: #687c91;
+
+  --text-normal: #e7ebf0;
+  --text-muted: #a6afb9;
+  --text-faint: #737e8c;
+  --text-on-accent: #e7ebf0;
+  --text-accent: #94a6b8;
+  --text-accent-hover: #a7b7c7;
+  --text-selection: rgba(83, 101, 120, 0.45);
+
+  --titlebar-background: #15191f;
+  --titlebar-background-focused: #15191f;
+  --tab-container-background: #15191f;
+  --ribbon-background: #15191f;
+  --ribbon-background-collapsed: #15191f;
+  --code-background: #1d232b;
+  --blockquote-border-color: #536578;
+  --tag-background: rgba(148, 166, 184, 0.14);
+  --tag-color: #a7b7c7;
+}
+
+/* Native translucency support when Settings -> Appearance -> Translucent window is enabled */
+body.is-translucent,
+body.is-translucent .app-container,
+body.is-translucent .horizontal-main-container,
+body.is-translucent .workspace,
+body.is-translucent .workspace-split.mod-root,
+body.is-translucent .workspace-leaf {
+  background-color: transparent !important;
+}
+
+body.is-translucent.theme-light {
+  --background-primary: rgba(236, 239, 244, 0.68);
+  --background-primary-alt: rgba(229, 233, 240, 0.76);
+  --background-secondary: rgba(236, 239, 244, 0.68);
+  --background-secondary-alt: rgba(236, 239, 244, 0.68);
+  --titlebar-background: rgba(236, 239, 244, 0.68);
+  --titlebar-background-focused: rgba(236, 239, 244, 0.68);
+  --tab-container-background: rgba(236, 239, 244, 0.68);
+  --ribbon-background: rgba(236, 239, 244, 0.68);
+  --ribbon-background-collapsed: rgba(236, 239, 244, 0.68);
+}
+
+body.is-translucent.theme-dark {
+  --background-primary: rgba(21, 25, 31, 0.76);
+  --background-primary-alt: rgba(29, 35, 43, 0.82);
+  --background-secondary: rgba(21, 25, 31, 0.76);
+  --background-secondary-alt: rgba(21, 25, 31, 0.76);
+  --titlebar-background: rgba(21, 25, 31, 0.76);
+  --titlebar-background-focused: rgba(21, 25, 31, 0.76);
+  --tab-container-background: rgba(21, 25, 31, 0.76);
+  --ribbon-background: rgba(21, 25, 31, 0.76);
+  --ribbon-background-collapsed: rgba(21, 25, 31, 0.76);
+}
+
+/* Unified window surface (matching Dolphin: same background across sidebar & editor, hairline dividers kept) */
+.workspace-split.mod-left-split,
+.workspace-split.mod-right-split,
+.workspace-sidedock-vault-profile,
+.workspace-ribbon,
+.workspace-tab-header-container,
+.nav-header {
+  background-color: var(--background-primary);
+}
+
+/* Clean rounded tabs & status bar polish */
+.workspace-tab-header.is-active {
+  background-color: var(--background-primary-alt);
+}
+
+.status-bar {
+  background-color: var(--background-primary);
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.modal,
+.prompt,
+.menu,
+.suggestion-container {
+  border-radius: var(--radius-l);
+  border: 1px solid var(--background-modifier-border);
+}

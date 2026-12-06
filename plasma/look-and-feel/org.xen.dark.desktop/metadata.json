@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "org.xen.dark.desktop",
+        "Name": "Xen Dark",
+        "Description": "A translucent dark theme for KDE Plasma 6 with charcoal and slate tones",
+        "Category": "Global Themes",
+        "Version": "1.0",
+        "License": "GPL-3.0-or-later",
+        "Website": "https://github.com/atalhatabak/xen-kde-theme",
+        "BugReportUrl": "https://github.com/atalhatabak/xen-kde-theme/issues",
+        "Authors": [
+            {
+                "Name": "atalhatabak"
+            }
+        ]
+    },
+    "X-KPackage-Dependencies": [
+        "kns://plasmoids.knsrc/api.kde-look.org/1779868"
+    ],
+    "X-Plasma-APIVersion": "2"
+}

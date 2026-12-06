@@ -1,0 +1,32 @@
+{
+  "name": "xen-theme",
+  "displayName": "Xen Theme",
+  "description": "Coordinated light and dark color themes matching the Xen KDE Plasma 6 desktop theme.",
+  "version": "1.0.0",
+  "publisher": "atalhatabak",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/atalhatabak/xen-kde-theme"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Xen Light",
+        "uiTheme": "vs",
+        "path": "./themes/xen-light-color-theme.json"
+      },
+      {
+        "label": "Xen Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/xen-dark-color-theme.json"
+      }
+    ]
+  }
+}

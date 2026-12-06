@@ -1,0 +1,18 @@
+{
+  "Xen": {
+    "name": "Xen",
+    "window": "#eceff4",
+    "text": "#252b33",
+    "muted": "#56606d",
+    "accent": "#536578",
+    "opacity": 0.68
+  },
+  "XenDark": {
+    "name": "Xen Dark",
+    "window": "#15191f",
+    "text": "#e7ebf0",
+    "muted": "#a6afb9",
+    "accent": "#536578",
+    "opacity": 0.76
+  }
+}
