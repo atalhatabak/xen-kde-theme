@@ -1,0 +1,126 @@
+{
+  "2383687": {
+    "registry": "lookandfeel",
+    "files": [
+      "plasma/look-and-feel/org.xen.dark.desktop"
+    ],
+    "name": "Xen Dark",
+    "author": "atalhatabak",
+    "category": "722",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383687/preview.png"
+  },
+  "2383688": {
+    "registry": "lookandfeel",
+    "files": [
+      "plasma/look-and-feel/org.xen.desktop"
+    ],
+    "name": "Xen Light",
+    "author": "atalhatabak",
+    "category": "722",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383688/preview.png"
+  },
+  "2383678": {
+    "registry": "plasma-themes",
+    "files": [
+      "plasma/desktoptheme/XenDark"
+    ],
+    "name": "Xen Dark",
+    "author": "atalhatabak",
+    "category": "104",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383678/xendark.png"
+  },
+  "2383677": {
+    "registry": "plasma-themes",
+    "files": [
+      "plasma/desktoptheme/Xen"
+    ],
+    "name": "Xen Light",
+    "author": "atalhatabak",
+    "category": "104",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383677/xen.png"
+  },
+  "2383679": {
+    "registry": "colorschemes",
+    "files": [
+      "color-schemes/Xen.colors",
+      "color-schemes/XenDark.colors"
+    ],
+    "name": "Xen Color Schemes",
+    "author": "atalhatabak",
+    "category": "112",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383679/xen.png"
+  },
+  "2383680": {
+    "registry": "window-decorations",
+    "files": [
+      "aurorae/themes/Xen",
+      "aurorae/themes/XenDark"
+    ],
+    "name": "Xen Aurorae",
+    "author": "atalhatabak",
+    "category": "717",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383680/xen.png"
+  },
+  "2383681": {
+    "registry": "icons",
+    "files": [
+      "icons/Xen",
+      "icons/XenDark"
+    ],
+    "name": "Xen Icons",
+    "author": "atalhatabak",
+    "category": "132",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383681/xen.png"
+  },
+  "2383685": {
+    "registry": "yakuake",
+    "files": [
+      "yakuake/skins/Xen",
+      "yakuake/skins/XenDark"
+    ],
+    "name": "Xen Yakuake",
+    "author": "atalhatabak",
+    "category": "184",
+    "version": "1.0",
+    "date": "2026-12-06",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383685/xendark.png"
+  },
+  "2135653": {
+    "registry": "plasmoids",
+    "files": [
+      "plasma/plasmoids/com.github.prayag2.modernclock"
+    ],
+    "name": "KDE Modern Clock",
+    "author": "prayagjain",
+    "category": "708",
+    "version": "v1.0.0",
+    "date": "2024-03-07",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/60/43/39/2135653/logo.jpg"
+  },
+  "2136505": {
+    "registry": "plasmoids",
+    "files": [
+      "plasma/plasmoids/org.kde.netspeedWidget"
+    ],
+    "name": "Netspeed Widget",
+    "author": "HessiJames",
+    "category": "706",
+    "version": "3.1",
+    "date": "2024-03-10",
+    "preview": "https://images.pling.com/cache/770x540-4/img/00/00/03/18/67/2136505/logo.png"
+  }
+}

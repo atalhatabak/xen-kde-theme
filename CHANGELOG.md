@@ -1,0 +1,29 @@
+# Changelog
+
+## 1.1 — 2026-12-23
+
+### Added
+- `./install.sh --full` sets up the whole desktop with one command and skips what your computer does not have.
+- Network speed widget on the panel, and CPU and GPU temperatures in the system monitor.
+- Xen look for the Plasma Login Manager screen and the Limine boot menu (optional).
+- KWin script for a Yakuake bug that left an empty area after full screen (optional).
+- NumLock is turned on at startup if you have not chosen a setting.
+
+### Changed
+- New Xen logo as the application launcher icon, sharp at every size.
+- New animated boot splash and login splash.
+- Modern Clock and Netspeed Widget are now required and installed automatically.
+- Syncthing Tray and Cachy-Update stay in the system tray popup.
+
+### Fixed
+- The clock and the system monitor appear on every screen and in every activity.
+- A clean install showed the default clock instead of Modern Clock.
+- The panel only shows launchers for installed applications.
+- Parts installed with `install.sh` now appear as installed in the KDE Store windows.
+- Windows are no longer blurred twice with Better Blur DX.
+
+Only the Global Themes, Icons and boot splash changed in the KDE Store. All other parts remain at 1.0.
+
+## 1.0 — 2026-12-06
+
+- First release.

@@ -11,6 +11,9 @@ import tarfile
 import tempfile
 import xml.etree.ElementTree as ET
 
+import boot_menu
+from manage import VERSION
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -22,6 +25,9 @@ def read_ini(path):
 
 
 AUTHOR = "atalhatabak"
+# Widgets required by the desktop layout: ID -> KDE Store entry of the Plasma 6 build.
+# Modern Clock has a second entry, 1779868, for Plasma 5; Plasma 6 cannot load that one.
+WIDGETS = {"com.github.prayag2.modernclock": "2135653", "org.kde.netspeedWidget": "2136505"}
 
 
 def authors(metadata):
@@ -36,6 +42,7 @@ def require(condition, message):
 def check():
     for name in ["GPL-3.0.txt", "Utterly-GPL-2.0.md", "Breeze-Icons-LGPL-3.0.txt", "CC-BY-SA-4.0.txt"]:
         require((ROOT / "licenses" / name).is_file(), f"Missing license: {name}")
+    store = json.loads((ROOT / "store.json").read_text())
     for dark in (False, True):
         name = "XenDark" if dark else "Xen"
         title = "Xen Dark" if dark else "Xen"
@@ -46,6 +53,7 @@ def check():
         require(metadata["KPlugin"]["Id"] == global_id, "Incorrect global theme ID")
         require(metadata["KPackageStructure"] == "Plasma/LookAndFeel", "Wrong package structure")
         require(authors(metadata) == [AUTHOR], "The Global Theme author must be " + AUTHOR)
+        require(metadata["KPlugin"]["Version"] == VERSION, f"Global Theme version differs from {VERSION}: {global_id}")
         defaults = read_ini(package / "contents/defaults")
         allowed = {"kdeglobals][General", "kdeglobals][KDE", "kdeglobals][Icons",
                    "plasmarc][Theme", "Wallpaper", "kwinrc][org.kde.kdecoration2", "ksplashrc][KSplash"}
@@ -59,9 +67,17 @@ def check():
         require(defaults["kdeglobals][KDE"]["widgetStyle"] == ("kvantum-dark" if dark else "kvantum"), "Unpaired Kvantum style")
         require(defaults["ksplashrc][KSplash"]["Theme"] == global_id, "Broken splash screen reference")
         require((package / "contents/splash/Splash.qml").is_file(), f"Missing splash QML: {global_id}")
-        require((package / "contents/splash/images/xen-wordmark.svg").is_file(), f"Missing splash wordmark: {global_id}")
-        require((package / "contents/splash/images/spinner.svg").is_file(), f"Missing splash spinner: {global_id}")
-        require((package / "contents/splash/images/backdrop.jpg").is_file(), f"Missing splash backdrop: {global_id}")
+        layout = (package / "contents/layouts/org.kde.plasma.desktop-layout.js").read_text()
+        for widget, entry in WIDGETS.items():
+            require("kns://plasmoids.knsrc/api.kde-look.org/" + entry in metadata["X-KPackage-Dependencies"],
+                    f"Missing store dependency: {global_id}/{widget}")
+            require(f'.addWidget("{widget}"' in layout, f"The layout does not add {widget}: {global_id}")
+        for dependency in metadata["X-KPackage-Dependencies"]:
+            require(dependency.rsplit("/", 1)[1] in store, f"Store entry missing from store.json: {dependency}")
+        require(any(item["files"] == [f"plasma/look-and-feel/{global_id}"] for item in store.values()),
+                f"Global Theme missing from store.json: {global_id}")
+        for splash_file in ("backdrop.jpg", "LICENSE.md"):
+            require((package / "contents/splash/images" / splash_file).is_file(), f"Missing splash {splash_file}: {global_id}")
         require((package / "contents/layouts/org.kde.plasma.desktop-layout.js").is_file(), f"Missing desktop layout: {global_id}")
         require(not any(p.name in {"plasmoids", "plasmoidsetupscripts"} for p in package.rglob("*")), "Unexpected bundled plasmoids")
 
@@ -118,6 +134,14 @@ def check():
             contrast = contrast_ratio(group["ForegroundNormal"], group["BackgroundNormal"])
             require(contrast >= 4.5, f"Insufficient text contrast: {name}/{category}: {contrast:.2f}")
 
+    require(f"## {VERSION} " in (ROOT / "CHANGELOG.md").read_text(), f"CHANGELOG.md has no entry for {VERSION}")
+    for widget in WIDGETS:
+        wdir = ROOT / "plasma/plasmoids" / widget
+        wmeta = json.loads((wdir / "metadata.json").read_text())
+        require(wmeta["KPlugin"]["Id"] == widget and wmeta["X-Plasma-API-Minimum-Version"].startswith("6"),
+                f"Not a Plasma 6 widget: {widget}")
+        require((wdir / "contents/ui/main.qml").is_file() and (wdir / "LICENSE").is_file(), f"Incomplete widget: {widget}")
+
     for notice in ["AUTHORS", "LICENSE.md", "COPYING"]:
         require((ROOT / "components/kvantum/Xen" / notice).is_file(), f"Missing Kvantum notice: {notice}")
 
@@ -133,7 +157,17 @@ def check():
     require(ply_cfg["Plymouth Theme"]["ModuleName"] == "two-step", "Unexpected Plymouth module")
     require((plymouth / "watermark.png").is_file() and (plymouth / "preview.png").is_file() and (plymouth / "LICENSE.md").is_file(),
             "Incomplete Plymouth theme")
-    require(len(list(plymouth.glob("throbber-*.png"))) >= 12, "Missing Plymouth spinner frames")
+    require(len(list(plymouth.glob("throbber-*.png"))) == 60, "Plymouth needs 60 frames to play its 2-second loop smoothly")
+
+    for variant in ["dark", "light"]:
+        options = dict(line.split(": ", 1) for line in (ROOT / f"limine/xen-{variant}.conf").read_text().splitlines()
+                       if ": " in line and not line.startswith("#"))
+        require(options["wallpaper"] == "boot():/" + boot_menu.IMAGE and (ROOT / f"limine/xen-{variant}.jpg").is_file(),
+                f"Incomplete Limine look: {variant}")
+        colors = [",".join(str(int(options[name][-6:][i:i + 2], 16)) for i in (0, 2, 4))
+                  for name in ("term_foreground", "term_background")]
+        require(contrast_ratio(*colors) >= 7, f"Insufficient Limine text contrast: {variant}")
+    require((ROOT / "limine/LICENSE.md").is_file(), "Missing limine/LICENSE.md")
 
     for name in ["Xen", "XenDark"]:
         yakuake = ROOT / "yakuake" / name
@@ -157,6 +191,12 @@ def check():
     require((ROOT / "extras/vscode/xen-theme-1.0.0.vsix").is_file(), "Missing VS Code VSIX package")
     for theme in vscode_pkg["contributes"]["themes"]:
         json.loads((ROOT / "extras/vscode/xen-theme" / theme["path"]).read_text())
+    yakuake_fix = ROOT / "extras/kwin/yakuake-fullscreen-fix"
+    fix_meta = json.loads((yakuake_fix / "metadata.json").read_text())
+    require(fix_meta["KPlugin"]["Id"] == yakuake_fix.name and fix_meta["KPackageStructure"] == "KWin/Script"
+            and authors(fix_meta) == [AUTHOR], "Invalid Yakuake fix metadata")
+    require((yakuake_fix / "contents" / fix_meta["X-Plasma-MainScript"]).is_file() and (yakuake_fix / "LICENSE").is_file(),
+            "Incomplete Yakuake fix")
     require((ROOT / "extras/README.md").is_file(), "Missing extras/README.md")
 
     count = 0
@@ -193,13 +233,14 @@ def check():
             require(theme["Icon Theme"]["Name"] == ("Xen" if name == "Xen" else "Xen Dark"), "Incorrect icon name")
             for directory in theme["Icon Theme"]["Directories"].split(","):
                 require((target / name / directory).is_dir(), f"Missing icon directory: {directory}")
-            for size in (16, 22, 32, 48, 64, 96):
-                require((target / name / f"places/{size}/start-here-xen.svg").is_file(),
-                        f"Missing launcher icon: {name}/places/{size}/start-here-xen.svg")
+            for size in (16, 22, 24, 32, 48, 64, 96):
+                for icon in ("xen-logo", "xen-logo-symbolic", "start-here-xen", "start-here-xen-symbolic"):
+                    require((target / name / f"places/{size}/{icon}.svg").is_file(),
+                            f"Missing icon: {name}/places/{size}/{icon}.svg")
     source = json.loads((ROOT / "sources.json").read_text())
     for path, expected in source["archives"].items():
         require(hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == expected, f"Archive checksum changed: {path}")
-    print(f"Validated both Xen variants, Splash Screen, Plymouth, Kate, Yakuake, Extras, {count} SVG sources, internal links, contrast and licenses.")
+    print(f"Validated both Xen variants, Splash Screen, Plymouth, Limine, Kate, Yakuake, Extras, {count} SVG sources, internal links, contrast and licenses.")
 
 
 def contrast_ratio(foreground, background):

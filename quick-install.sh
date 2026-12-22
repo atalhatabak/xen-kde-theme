@@ -21,7 +21,7 @@ Usage: quick-install.sh [options]
                 Default: follow the current light or dark appearance
   --no-apply    Install and configure without switching the Global Theme
   --no-deps     Do not install Kvantum with the system package manager
-  --ref REF     Install a tag or branch, for example v1.0 (default: latest default branch)
+  --ref REF     Install a tag or branch, for example v1.1 (default: latest default branch)
   -h, --help    Show this help
 EOF
 }

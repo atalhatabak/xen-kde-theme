@@ -16,6 +16,43 @@ var shellConfig = ConfigFile("plasmashellrc");
 shellConfig.group = "PlasmaViews";
 const maximumAspectRatio = 21 / 9;
 
+// Return the launcher of the first installed application, or the fallback.
+function launcher(names, fallback) {
+    for (var n = 0; n < names.length; n++) {
+        if (applicationExists(names[n])) {
+            return ["applications:" + names[n]];
+        }
+    }
+    return fallback ? [fallback] : [];
+}
+
+const launchers = [].concat(
+    launcher(["brave-origin.desktop"], "preferred://browser"),
+    launcher(["org.kde.dolphin.desktop"], "preferred://filemanager"),
+    launcher(["com.microsoft.VSCode.desktop", "code.desktop", "visual-studio-code.desktop", "code-oss.desktop", "codium.desktop"]),
+    launcher(["obsidian.desktop", "md.obsidian.Obsidian.desktop"])
+);
+
+// Background tools that stay in the popup of the system tray, even while they ask for attention.
+// Command -> the name the tool gives its tray icon.
+const backgroundTools = { "syncthingtray": "Syncthing Tray", "cachy-update": "Cachy-Update" };
+const hiddenTrayItems = Object.keys(backgroundTools).filter(function (command) {
+    return applicationExists(command);
+}).map(function (command) {
+    return backgroundTools[command];
+});
+
+function hideTrayItems(widget, items) {
+    // Older Plasma 6 versions keep the settings of the system tray in a containment of its own.
+    var containment = widget.readConfig("SystrayContainmentId");
+    var tray = containment ? desktopById(containment) : widget;
+    if (tray && items.length > 0) {
+        tray.currentConfigGroup = ["General"];
+        tray.writeConfig("hiddenItems", items);
+        tray.reloadConfig();
+    }
+}
+
 // Create an identical 33px always-translucent floating bottom panel on every connected screen
 for (var s = 0; s < screenCount; s++) {
     var panel = new Panel;
@@ -56,24 +93,26 @@ for (var s = 0; s < screenCount; s++) {
     tasks.currentConfigGroup = ["General"];
     tasks.writeConfig("wheelEnabled", "AllTask");
     tasks.writeConfig("showOnlyCurrentScreen", true);
-    tasks.writeConfig("launchers", [
-        "applications:brave-origin.desktop",
-        "applications:org.kde.dolphin.desktop",
-        "applications:com.microsoft.VSCode.desktop",
-        "applications:obsidian.desktop"
-    ]);
+    tasks.writeConfig("launchers", launchers);
 
+    // Right section: network speed, system tray, clock, peek at desktop.
+    // Netspeed is a required dependency, like Modern Clock below.
+    panel.addWidget("org.kde.netspeedWidget");
     panel.addWidget("org.kde.plasma.marginsseparator");
-
-    // Right section: system tray, clock, peek at desktop
-    panel.addWidget("org.kde.plasma.systemtray");
+    hideTrayItems(panel.addWidget("org.kde.plasma.systemtray"), hiddenTrayItems);
     panel.addWidget("org.kde.plasma.digitalclock");
     panel.addWidget("org.kde.plasma.showdesktop");
 }
 
 // Mirror wallpaper plugin & desktop widgets across all screens and all activities
-var allDesktops = desktops();
-var hasModernClock = knownWidgetTypes.indexOf("com.github.prayag2.modernclock") !== -1;
+// desktops() returns only the desktops that already exist: those of the current activity.
+var allDesktops = [];
+activities().forEach(function (activity) {
+    allDesktops = allDesktops.concat(desktopsForActivity(activity));
+});
+if (allDesktops.length === 0) {
+    allDesktops = desktops();
+}
 
 for (var i = 0; i < allDesktops.length; i++) {
     var desktop = allDesktops[i];
@@ -86,14 +125,14 @@ for (var i = 0; i < allDesktops.length; i++) {
         geo = screenGeometry(0);
     }
 
-    var sysmon = desktop.addWidget("org.kde.plasma.systemmonitor.cpu", 1, 1, 400, 270);
+    var sysmon = desktop.addWidget("org.kde.plasma.systemmonitor.cpu", 16, 16, 400, 272);
     sysmon.currentConfigGroup = ["Appearance"];
     sysmon.writeConfig("showTitle", false);
     sysmon.writeConfig("chartFace", "org.kde.ksysguard.piechart");
     sysmon.currentConfigGroup = ["Sensors"];
     sysmon.writeConfig("totalSensors", '["os/system/uptime"]');
     sysmon.writeConfig("highPrioritySensorIds", '["cpu/all/usage","memory/physical/usedPercent"]');
-    sysmon.writeConfig("lowPrioritySensorIds", '["gpu/all/usage","gpu/all/usedPercent","disk/all/read","disk/all/write","network/all/download","network/all/upload"]');
+    sysmon.writeConfig("lowPrioritySensorIds", '["gpu/all/usage","gpu/all/usedPercent","disk/all/read","disk/all/write","network/all/download","network/all/upload","cpu/all/averageTemperature","gpu/gpu0/temperature"]');
     sysmon.currentConfigGroup = ["SensorLabels"];
     sysmon.writeConfig("cpu/all/usage", "CPU Usage");
     sysmon.writeConfig("memory/physical/usedPercent", "Memory Usage");
@@ -103,31 +142,26 @@ for (var i = 0; i < allDesktops.length; i++) {
     sysmon.writeConfig("disk/all/write", "Write");
     sysmon.writeConfig("network/all/download", "Download");
     sysmon.writeConfig("network/all/upload", "Upload");
+    sysmon.writeConfig("cpu/all/averageTemperature", "CPU Temp");
+    sysmon.writeConfig("gpu/gpu0/temperature", "GPU Temp");
     sysmon.reloadConfig();
 
-    if (hasModernClock) {
-        var clockW = 600;
-        var clockH = 180;
-        var clockX = Math.round((geo.width - clockW) / 2);
-        var modernClock = desktop.addWidget("com.github.prayag2.modernclock", clockX, 0, clockW, clockH);
-        modernClock.currentConfigGroup = ["Appearance"];
-        modernClock.writeConfig("use_24_hour_format", true);
-        modernClock.writeConfig("day_font_color", "#252b33");
-        modernClock.writeConfig("date_font_color", "#252b33");
-        modernClock.writeConfig("time_font_color", "#252b33");
-    } else {
-        var fallbackW = 320;
-        var fallbackH = 120;
-        var fallbackClock = desktop.addWidget(
-            "org.kde.plasma.digitalclock",
-            Math.round((geo.width - fallbackW) / 2),
-            0,
-            fallbackW,
-            fallbackH
-        );
-        fallbackClock.currentConfigGroup = ["Appearance"];
-        fallbackClock.writeConfig("showDate", true);
-        fallbackClock.writeConfig("showSeconds", false);
-        fallbackClock.writeConfig("autoFontAndSize", true);
-    }
+    // Modern Clock is a required dependency: install.sh bundles it and the KDE Store pulls it
+    var clockW = 640;
+    var clockH = 176;
+    var clockX = Math.round((geo.width - clockW) / 2);
+    var modernClock = desktop.addWidget("com.github.prayag2.modernclock", clockX, 0, clockW, clockH);
+    modernClock.currentConfigGroup = ["Appearance"];
+    modernClock.writeConfig("use_24_hour_format", true);
+    modernClock.writeConfig("day_font_color", "#252b33");
+    modernClock.writeConfig("date_font_color", "#252b33");
+    modernClock.writeConfig("time_font_color", "#252b33");
+
+    // Plasma does not save the positions given to addWidget() on a desktop that is not visible,
+    // such as one of another activity, so write them here. Positions follow its 16 px grid.
+    var positions = "Applet-" + sysmon.id + ":16,16,400,272,0;"
+        + "Applet-" + modernClock.id + ":" + Math.round(clockX / 16) * 16 + ",0," + clockW + "," + clockH + ",0;";
+    desktop.currentConfigGroup = [];
+    desktop.writeConfig("ItemGeometries-" + geo.width + "x" + geo.height, positions);
+    desktop.writeConfig("ItemGeometriesHorizontal", positions);
 }

@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "yakuake-fullscreen-fix",
+        "Name": "Yakuake Fullscreen Fix",
+        "Description": "Restores Yakuake's normal size after leaving full screen",
+        "Category": "Window Management",
+        "License": "GPL-3.0-or-later",
+        "Version": "1.0",
+        "Website": "https://github.com/atalhatabak/xen-kde-theme",
+        "Authors": [
+            {
+                "Name": "atalhatabak"
+            }
+        ]
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

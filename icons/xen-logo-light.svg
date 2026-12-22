@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+<!-- SPDX-FileCopyrightText: 2026 atalhatabak -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<defs>
+<linearGradient id="xen-back" gradientUnits="userSpaceOnUse" x1="79" y1="8" x2="17" y2="88"><stop offset="0" stop-color="#566a7f"/><stop offset="0.42" stop-color="#8495a7"/><stop offset="0.58" stop-color="#8495a7"/><stop offset="1" stop-color="#566a7f"/></linearGradient>
+<linearGradient id="xen-front" gradientUnits="userSpaceOnUse" x1="17" y1="8" x2="79" y2="88"><stop offset="0" stop-color="#1d232b"/><stop offset="1" stop-color="#4a5a6b"/></linearGradient>
+</defs>
+<path fill="url(#xen-back)" d="M65.22 10.29Q67 8 69.9 8L88.1 8Q91 8 89.22 10.29L30.78 85.71Q29 88 26.1 88L7.9 88Q5 88 6.78 85.71Z"/>
+<path fill="url(#xen-front)" d="M6.78 10.29Q5 8 7.9 8L26.1 8Q29 8 30.78 10.29L89.22 85.71Q91 88 88.1 88L69.9 88Q67 88 65.22 85.71Z"/>
+</svg>

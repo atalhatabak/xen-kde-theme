@@ -5,7 +5,7 @@
         "Name": "Xen",
         "Description": "A translucent light theme for KDE Plasma 6 with neutral slate tones",
         "Category": "Global Themes",
-        "Version": "1.0",
+        "Version": "1.1",
         "License": "GPL-3.0-or-later",
         "Website": "https://github.com/atalhatabak/xen-kde-theme",
         "BugReportUrl": "https://github.com/atalhatabak/xen-kde-theme/issues",
@@ -20,7 +20,8 @@
         "kns://colorschemes.knsrc/api.kde-look.org/2383679",
         "kns://aurorae.knsrc/api.kde-look.org/2383680",
         "kns://icons.knsrc/api.kde-look.org/2383681",
-        "kns://plasmoids.knsrc/api.kde-look.org/1779868"
+        "kns://plasmoids.knsrc/api.kde-look.org/2135653",
+        "kns://plasmoids.knsrc/api.kde-look.org/2136505"
     ],
     "X-Plasma-APIVersion": "2"
 }

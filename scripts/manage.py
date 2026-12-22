@@ -12,13 +12,17 @@ import sys
 import tarfile
 import tempfile
 import time
+import xml.etree.ElementTree as ET
+
+import boot_menu
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0"
+VERSION = "1.1"
 COMPONENTS = {
     "color-schemes": "color-schemes",
     "plasma/look-and-feel": "plasma/look-and-feel",
     "plasma/desktoptheme": "plasma/desktoptheme",
+    "plasma/plasmoids": "plasma/plasmoids",
     "aurorae": "aurorae/themes",
     "konsole": "konsole",
     "kate": "org.kde.syntax-highlighting/themes",
@@ -30,8 +34,19 @@ SETTINGS = [
     ("kdeglobals", "KDE", "DefaultDarkLookAndFeel", "org.xen.dark.desktop"),
     ("kwinrc", "Plugins", "blurEnabled", "true"),
     ("Kvantum/kvantum.kvconfig", "General", "theme", "Xen"),
+    ("kcminputrc", "Keyboard", "NumLock", "0"),  # 0 turns NumLock on at Plasma startup
 ]
+# Personal preferences: written only while unset, never over an existing choice.
+UNSET_ONLY = {("kcminputrc", "Keyboard", "NumLock")}
 PLYMOUTH_TARGET = Path("/usr/share/plymouth/themes/xen")
+# The login screen runs as its own user and cannot read wallpapers inside a home directory.
+LOGIN_TARGET = Path("/usr/share/xen-theme/North")
+# Files in /etc/plasmalogin.conf.d lose to the distribution's own defaults, so use the
+# main file, as System Settings does.
+LOGIN_CONFIG = Path("/etc/plasmalogin.conf")
+DISPLAY_MANAGER = Path("/etc/systemd/system/display-manager.service")
+BETTER_BLUR = "kwin/effects/plugins/better_blur_dx.so"
+NOT_APPLICABLE = 3  # Exit status for a part that this computer does not use.
 
 
 def xdg(variable, fallback):
@@ -63,16 +78,32 @@ def contained(path, base):
         raise ValueError(f"Refusing a path outside {base}: {path}")
 
 
-def aurorae_plugin():
-    """Prefer the SVG provider used by the decoration picker on recent Plasma."""
+def has_qt_plugin(pattern):
+    """Look for a Qt 6 plugin file, such as styles/libkvantum.so, in the usual plugin roots."""
     roots = [Path(p) for p in os.environ.get("QT_PLUGIN_PATH", "").split(os.pathsep) if p]
-    for library in [Path("/usr/lib"), Path("/usr/lib64"), Path("/usr/local/lib")]:
+    for library in [Path("/usr/lib"), Path("/usr/lib64"), Path("/usr/local/lib"), Path("/usr/local/lib64")]:
         roots += [library / "qt6/plugins"]
         roots += list(library.glob("*-linux-gnu/qt6/plugins"))
-    for root in roots:
-        if list(root.glob("org.kde.kdecoration*/org.kde.kwin.aurorae.v2.so")):
-            return "org.kde.kwin.aurorae.v2"
-    return "org.kde.kwin.aurorae"
+    return any(list(root.glob(pattern)) for root in roots)
+
+
+def aurorae_plugin():
+    """Prefer the SVG provider used by the decoration picker on recent Plasma."""
+    v2 = has_qt_plugin("org.kde.kdecoration*/org.kde.kwin.aurorae.v2.so")
+    return "org.kde.kwin.aurorae.v2" if v2 else "org.kde.kwin.aurorae"
+
+
+def keeps_own_widget(target, recorded):
+    """Leave a working Plasma 6 widget alone unless it is the copy Xen installed.
+
+    Plasma 5 packages share the same ID but cannot load in Plasma 6, so those are replaced.
+    """
+    try:
+        metadata = json.loads((target / "metadata.json").read_text())
+    except (OSError, ValueError):
+        return False
+    return (str(metadata.get("X-Plasma-API-Minimum-Version", "")).startswith("6")
+            and digest(target) != recorded)
 
 
 def assemble(share, config):
@@ -100,9 +131,14 @@ def assemble(share, config):
     return paths
 
 
-def install(share, config):
+def install(share, config, extra=()):
+    """Install every component; extra adds (source, path below share) pairs."""
     stamp = time.strftime("%Y%m%d-%H%M%S") + f"-{time.time_ns() % 1000000:06d}"
     manifest = {"version": VERSION, "share": str(share), "config": str(config), "entries": []}
+    path = share / "xen-theme/install-manifest.json"
+    recorded = {}
+    if path.exists():
+        recorded = {(e["area"], e["path"]): e["sha256"] for e in json.loads(path.read_text())["entries"]}
     with tempfile.TemporaryDirectory(prefix="xen-install-") as tmp:
         stage = Path(tmp)
         plans = []
@@ -113,7 +149,12 @@ def install(share, config):
             target = base / relative
             contained(target, base)
             plans.append((source, target, area, str(relative)))
+        plans += [(source, share / relative, "share", relative) for source, relative in extra]
         for source, target, area, relative in plans:
+            if (relative.startswith("plasma/plasmoids/")
+                    and keeps_own_widget(target, recorded.get((area, relative)))):
+                print(f"Kept your existing widget: {target}")
+                continue
             content_hash = digest(source)
             entry = {"area": area, "path": relative, "sha256": content_hash}
             if target.exists() or target.is_symlink():
@@ -127,44 +168,153 @@ def install(share, config):
                 print(f"Backup: {backup}")
             copy(source, target)
             manifest["entries"].append(entry)
-    path = share / "xen-theme/install-manifest.json"
+        # Keep tracking extras from an earlier full setup, so uninstall still removes them.
+        handled = {(area, relative) for _, _, area, relative in plans}
+        manifest["entries"] += [{"area": area, "path": relative, "sha256": sha} for (area, relative), sha
+                                in recorded.items() if (area, relative) not in handled]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(manifest, indent=2) + "\n")
     print(f"Installed Xen and Xen Dark in {share}")
     print(f"Installed paired Kvantum assets in {config / 'Kvantum/Xen'}")
 
 
-def configure(config, state):
+def read_registry(path):
+    """Read one KDE Store registry, the list from which Plasma knows what is installed."""
+    if not path.exists() or not path.read_text().strip():
+        return ET.Element("hotnewstuffregistry")
+    root = ET.parse(path).getroot()
+    if root.tag != "hotnewstuffregistry":
+        raise ValueError(f"Unexpected content in {path}")
+    return root
+
+
+def write_registry(path, root):
+    ET.indent(root, " ")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE khotnewstuff3>\n'
+                    + ET.tostring(root, encoding="unicode") + "\n")
+
+
+def register_store(share):
+    """Tell Plasma's Get New windows that the store versions of these components are installed.
+
+    They do not look at the theme folders. Without this, every component is offered as if it
+    were missing, and Yakuake installs a second copy of the skins.
+    """
+    manifest = json.loads((share / "xen-theme/install-manifest.json").read_text())
+    managed = {e["path"] for e in manifest["entries"] if e["area"] == "share"}
+    registries = {}
+    for identifier, item in json.loads((ROOT / "store.json").read_text()).items():
+        if managed.issuperset(item["files"]):
+            registries.setdefault(item["registry"], {})[identifier] = item
+    for name, items in registries.items():
+        path = share / "knewstuff3" / f"{name}.knsregistry"
+        try:
+            root = read_registry(path)
+        except (ValueError, ET.ParseError) as error:
+            print(f"Skipped the KDE Store registry {path}: {error}")
+            continue
+        for stuff in list(root):
+            if item := items.get(stuff.findtext("id")):
+                files = {Path((f.text or "").removesuffix("*")) for f in stuff.findall("installedfile")}
+                if any(f.exists() for f in files - {share / relative for relative in item["files"]}):
+                    del items[stuff.findtext("id")]  # A separate copy from the store, as Yakuake makes.
+                else:
+                    root.remove(stuff)
+        if not items:
+            continue
+        for identifier, item in items.items():
+            page = f"https://store.kde.org/p/{identifier}"
+            stuff = ET.SubElement(root, "stuff", category=item["category"])
+            values = [("name", item["name"]), ("providerid", "api.kde-look.org"), ("author", item["author"]),
+                      ("homepage", page), ("version", item["version"])]
+            for relative in item["files"]:
+                target = share / relative
+                # The store marks a KPackage with "/" and an unpacked folder with "/*".
+                suffix = "" if target.is_file() else "/" if relative.startswith("plasma/") else "/*"
+                values.append(("installedfile", f"{target}{suffix}"))
+            values += [("id", identifier), ("releasedate", item["date"]), ("preview", item["preview"]),
+                       ("payload", page), ("status", "installed")]
+            for key, value in values:
+                ET.SubElement(stuff, key).text = value
+        write_registry(path, root)
+
+
+def unregister_store(share, removed):
+    """Forget store entries whose files were all removed by uninstall."""
+    for path in (share / "knewstuff3").glob("*.knsregistry"):
+        if path.is_symlink():
+            continue  # An alias of another registry in the same folder.
+        try:
+            root = read_registry(path)
+        except (ValueError, ET.ParseError):
+            continue
+        gone = [stuff for stuff in root if (files := stuff.findall("installedfile"))
+                and all(Path((f.text or "").removesuffix("*")) in removed for f in files)]
+        for stuff in gone:
+            root.remove(stuff)
+        if gone:
+            write_registry(path, root)
+
+
+def kconfig(path, group, key):
+    """Build kreadconfig6/kwriteconfig6 arguments; nested groups are given as a list."""
+    groups = [group] if isinstance(group, str) else group
+    return ["--file", str(path), *(arg for name in groups for arg in ("--group", name)), "--key", key]
+
+
+def read_setting(path, group, key, default=""):
+    return subprocess.check_output(["kreadconfig6", *kconfig(path, group, key), "--default", default],
+                                   text=True).rstrip("\n")
+
+
+def write_settings(config, state, settings):
+    """Write settings and record the previous values for restore-settings."""
     for command in ("kwriteconfig6", "kreadconfig6"):
         if not shutil.which(command):
             raise RuntimeError(f"{command} is required to configure Plasma 6.")
-    if not (config / "Kvantum/Xen/Xen.kvconfig").is_file():
-        raise RuntimeError("Install Xen before configuring it.")
     record = state / "settings.json"
     previous = json.loads(record.read_text()) if record.exists() else []
-    known = {(r["file"], r["group"], r["key"]) for r in previous}
+    known = {(r["file"], str(r["group"]), r["key"]): r for r in previous}
     state.mkdir(parents=True, exist_ok=True)
-    for filename, group, key, value in SETTINGS:
+    for filename, group, key, value in settings:
         path = config / filename
-        if (filename, group, key) not in known:
-            sentinel = "__XEN_UNSET_9B765B__"
-            old = subprocess.check_output(["kreadconfig6", "--file", str(path), "--group", group,
-                                           "--key", key, "--default", sentinel], text=True).rstrip("\n")
+        sentinel = "__XEN_UNSET_9B765B__"
+        old = read_setting(path, group, key, sentinel)
+        if (filename, str(group), key) in UNSET_ONLY and old != sentinel:
+            continue
+        entry = known.get((filename, str(group), key))
+        if entry is None:
             previous.append({"file": filename, "group": group, "key": key,
                              "old": None if old == sentinel else old, "set": value})
-            record.write_text(json.dumps(previous, indent=2) + "\n")
+        else:
+            entry["set"] = value
+        record.write_text(json.dumps(previous, indent=2) + "\n")
         path.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["kwriteconfig6", "--notify", "--file", str(path), "--group", group,
-                        "--key", key, value], check=True)
-    if shutil.which("qdbus6"):
-        result = subprocess.run(["qdbus6", "org.kde.KWin", "/KWin", "reconfigure"],
-                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        if result.returncode:
-            print("KWin is not reachable; the blur setting will take effect at the next session start.")
-    print("Registered the native light/dark pair and Kvantum; enabled KWin blur.")
+        subprocess.run(["kwriteconfig6", "--notify", *kconfig(path, group, key), value], check=True)
 
 
-def apply(config, variant):
+def reconfigure_kwin():
+    return bool(shutil.which("qdbus6")) and subprocess.run(
+        ["qdbus6", "org.kde.KWin", "/KWin", "reconfigure"],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+
+
+def configure(config, state):
+    if not (config / "Kvantum/Xen/Xen.kvconfig").is_file():
+        raise RuntimeError("Install Xen before configuring it.")
+    settings, blur = SETTINGS, "enabled KWin blur"
+    if has_qt_plugin(BETTER_BLUR) and shutil.which("kreadconfig6") \
+            and read_setting(config / "kwinrc", "Plugins", "better_blur_dxEnabled") == "true":
+        # Running KWin's own blur next to Better Blur DX blurs every window twice.
+        settings, blur = [s for s in SETTINGS if s[2] != "blurEnabled"], "kept Better Blur DX"
+    write_settings(config, state, settings)
+    if not reconfigure_kwin():
+        print("KWin is not reachable; the blur setting will take effect at the next session start.")
+    print(f"Registered the native light/dark pair and Kvantum; {blur}; enabled NumLock at startup if it was unset.")
+
+
+def apply(config, variant, reset_layout=False):
     """Apply Xen or Xen Dark; "auto" keeps the current light or dark appearance."""
     tool = shutil.which("plasma-apply-lookandfeel")
     if not tool:
@@ -176,10 +326,13 @@ def apply(config, variant):
     # Plasma 6.6+ disables scheduled light/dark switching on --apply unless asked to keep it.
     if "--keep-auto" in subprocess.run([tool, "--help"], capture_output=True, text=True).stdout:
         command.append("--keep-auto")
+    if reset_layout:
+        command.append("--resetLayout")
     if subprocess.run(command).returncode:
         print(f"Could not apply {name} now. Select it in System Settings > Colors & Themes > Global Theme.")
-        return
+        return False
     print(f"Applied {name}. Restart open applications to load the Kvantum style.")
+    return True
 
 
 def is_dark(config):
@@ -199,7 +352,7 @@ def restore_settings(config, state):
         print("No Xen settings backup found.")
         return
     for item in json.loads(record.read_text()):
-        common = ["--file", str(config / item["file"]), "--group", item["group"], "--key", item["key"]]
+        common = kconfig(config / item["file"], item["group"], item["key"])
         current = subprocess.check_output(["kreadconfig6", *common], text=True).rstrip("\n")
         if current != item["set"]:
             print(f"Kept modified setting: {item['file']} / {item['key']}")
@@ -217,20 +370,24 @@ def uninstall(share, config):
     manifest = json.loads(path.read_text())
     if manifest["share"] != str(share) or manifest["config"] != str(config):
         raise RuntimeError("The installation paths do not match the manifest.")
-    kept = []
+    kept, removed = [], set()
     for entry in manifest["entries"]:
         base = share if entry["area"] == "share" else config
         target = base / entry["path"]
         contained(target, base)
         if not target.exists() and not target.is_symlink():
+            removed.add(target)
             continue
         if digest(target) != entry["sha256"]:
             print(f"Kept edited component: {target}")
             kept.append(entry)
-        elif target.is_dir() and not target.is_symlink():
+            continue
+        removed.add(target)
+        if target.is_dir() and not target.is_symlink():
             shutil.rmtree(target)
         else:
             target.unlink()
+    unregister_store(share, removed)
     if kept:
         manifest["entries"] = kept
         path.write_text(json.dumps(manifest, indent=2) + "\n")
@@ -277,17 +434,55 @@ def uninstall_plymouth():
         print("Xen Plymouth theme is not installed.")
 
 
+def uses_plasma_login():
+    """Another login manager can be the active one even when Plasma Login Manager is installed."""
+    return Path("/usr/bin/plasmalogin").exists() and os.path.basename(os.path.realpath(DISPLAY_MANAGER)) == "plasmalogin.service"
+
+
+def install_login(variant):
+    """Show the Xen wallpaper on the Plasma Login Manager screen."""
+    if os.geteuid() != 0:
+        raise RuntimeError("Changing the login screen requires root: sudo python3 scripts/manage.py install-login")
+    if not uses_plasma_login():
+        raise boot_menu.NotApplicable("This computer does not use Plasma Login Manager. "
+                                      "Other login managers, such as SDDM, are not supported.")
+    image = f"contents/images{'_dark' if variant != 'light' else ''}/5120x2880.png"
+    if not (ROOT / "wallpapers/North" / image).is_file():
+        raise RuntimeError("Missing wallpapers/North in the repository.")
+    copy_system_tree(ROOT / "wallpapers/North", LOGIN_TARGET)
+    os.chmod(LOGIN_TARGET.parent, 0o755)
+    write_settings(LOGIN_CONFIG.parent, LOGIN_TARGET.parent, [
+        (LOGIN_CONFIG.name, "Greeter", "WallpaperPluginId", "org.kde.image"),
+        (LOGIN_CONFIG.name, ["Greeter", "Wallpaper", "org.kde.image", "General"], "Image", (LOGIN_TARGET / image).as_uri()),
+    ])
+    os.chmod(LOGIN_CONFIG, 0o644)
+    print(f"The login screen now uses {LOGIN_TARGET / image}")
+
+
+def uninstall_login():
+    if os.geteuid() != 0:
+        raise RuntimeError("Changing the login screen requires root: sudo python3 scripts/manage.py uninstall-login")
+    restore_settings(LOGIN_CONFIG.parent, LOGIN_TARGET.parent)
+    if LOGIN_TARGET.parent.exists():
+        shutil.rmtree(LOGIN_TARGET.parent)
+    print("Removed the Xen login wallpaper.")
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Manage Xen and Xen Dark KDE Plasma 6 theme components and integration settings.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""actions:
   install              Install all user-level Xen components (use --configure / --apply)
-  configure            Register Light/Dark pair, Kvantum theme, and KWin blur
+  configure            Register Light/Dark pair, Kvantum theme, KWin blur, NumLock
   restore-settings     Restore settings written by Xen (keeps personal edits)
   uninstall            Remove unmodified Xen files tracked by install-manifest.json
   install-plymouth     Install Xen boot splash in /usr/share/plymouth/themes/xen (root)
   uninstall-plymouth   Remove Xen boot splash from /usr/share/plymouth/themes/xen (root)
+  install-login        Use the Xen wallpaper on the Plasma Login Manager screen (root)
+  uninstall-login      Return to the previous login wallpaper (root)
+  install-limine       Give the Limine boot menu the Xen look, keeping its entries (root)
+  uninstall-limine     Return to the previous look of the boot menu (root)
 
 examples:
   python3 scripts/manage.py install --configure --apply=dark
@@ -296,19 +491,34 @@ examples:
   python3 scripts/manage.py restore-settings && python3 scripts/manage.py uninstall""",
     )
     parser.add_argument("action", choices=["install", "configure", "restore-settings", "uninstall",
-                                           "install-plymouth", "uninstall-plymouth"])
+                                           "install-plymouth", "uninstall-plymouth", "install-login", "uninstall-login",
+                                           "install-limine", "uninstall-limine"])
     parser.add_argument("--prefix", type=Path, help="Stage under PREFIX/share and PREFIX/config without changing session settings")
     parser.add_argument("--configure", action="store_true", help="Also register the light/dark pair, Kvantum and blur")
     parser.add_argument("--apply", nargs="?", const="auto", choices=["auto", "light", "dark"],
                         help="Also configure Plasma and apply Xen (light) or Xen Dark; auto follows the current appearance")
     parser.add_argument("--apply-plymouth", action="store_true",
                         help="With install-plymouth, set xen as the default Plymouth theme and rebuild initramfs")
+    parser.add_argument("--variant", choices=["dark", "light"], default="dark",
+                        help="With install-login and install-limine, choose the dark (default) or light look")
     args = parser.parse_args()
     if args.action == "install-plymouth":
         install_plymouth(apply_theme=args.apply_plymouth)
         return
     if args.action == "uninstall-plymouth":
         uninstall_plymouth()
+        return
+    if args.action == "install-login":
+        install_login(args.variant)
+        return
+    if args.action == "uninstall-login":
+        uninstall_login()
+        return
+    if args.action == "install-limine":
+        boot_menu.install(args.variant)
+        return
+    if args.action == "uninstall-limine":
+        boot_menu.uninstall()
         return
     if args.prefix and (args.configure or args.apply or args.action in {"configure", "restore-settings"}):
         parser.error("Configuration cannot be combined with --prefix.")
@@ -320,6 +530,8 @@ examples:
     state = xdg("XDG_STATE_HOME", ".local/state") / "xen-theme"
     if args.action == "install":
         install(share, config)
+        if not args.prefix:
+            register_store(share)
         if args.configure:
             configure(config, state)
         elif not args.prefix:
@@ -340,6 +552,9 @@ examples:
 if __name__ == "__main__":
     try:
         main()
+    except boot_menu.NotApplicable as reason:
+        print(f"Not changed: {reason}", file=sys.stderr)
+        sys.exit(NOT_APPLICABLE)
     except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError, tarfile.TarError) as error:
         print(f"Error: {error}", file=sys.stderr)
         sys.exit(1)

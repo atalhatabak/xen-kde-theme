@@ -1,6 +1,6 @@
-# Xen Extras (Third-Party App Themes)
+# Xen Extras (Third-Party App Themes and Fixes)
 
-Optional companion themes that match the **Xen** (light) and **Xen Dark** KDE Plasma 6 palette. These are **not** applied automatically by `./install.sh` so your third-party applications remain untouched unless you choose to install them.
+Optional companion themes that match the **Xen** (light) and **Xen Dark** KDE Plasma 6 palette. `./install.sh` does **not** apply them, so your third-party applications remain untouched unless you install them yourself or run `./install.sh --full`.
 
 ---
 
@@ -42,6 +42,32 @@ code --install-extension extras/vscode/xen-theme-1.0.0.vsix
 *(For VSCodium, run `codium --install-extension extras/vscode/xen-theme-1.0.0.vsix`.)*
 
 Then open the Command Palette (`Ctrl+Shift+P`) → **Preferences: Color Theme** → choose **Xen Dark** or **Xen Light**.
+
+---
+
+## Yakuake Fullscreen Fix (KWin script, Wayland)
+
+`extras/kwin/yakuake-fullscreen-fix/` works around a Yakuake bug that is not related to Xen: if you hide Yakuake while it is full screen, show it again and then leave full screen, the terminal shrinks but the window stays full height, with an empty (black or blurred) area below it. The script remembers Yakuake's normal size and restores it. See [KDE bug 458293](https://bugs.kde.org/show_bug.cgi?id=458293) for a closely related report.
+
+It relies on Yakuake's option to remember full screen mode (`RememberFullscreen=true` in `~/.config/yakuakerc`) being on.
+
+### Install
+
+```sh
+kpackagetool6 --type KWin/Script --install extras/kwin/yakuake-fullscreen-fix
+kwriteconfig6 --file kwinrc --group Plugins --key yakuake-fullscreen-fixEnabled true
+qdbus6 org.kde.KWin /KWin reconfigure
+```
+
+If the empty area is already visible, quit and restart Yakuake once.
+
+### Remove
+
+```sh
+kwriteconfig6 --file kwinrc --group Plugins --key yakuake-fullscreen-fixEnabled --delete
+kpackagetool6 --type KWin/Script --remove yakuake-fullscreen-fix
+qdbus6 org.kde.KWin /KWin reconfigure
+```
 
 ---
 

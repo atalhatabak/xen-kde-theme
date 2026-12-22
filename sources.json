@@ -20,7 +20,7 @@
       "url": "https://invent.kde.org/frameworks/breeze-icons",
       "revision": "v6.30.0 (CachyOS breeze-icons 6.30.0-1.1 installed SVG sources)",
       "license": "LGPL-3.0-or-later",
-      "changes": "Mapped blue accents to muted slate shades and dark neutral colors to the Xen palette; renamed theme metadata, retained SVG collections and aliases."
+      "changes": "Mapped blue accents to muted slate shades and dark neutral colors to the Xen palette; renamed theme metadata, retained SVG collections and aliases; added the original Xen logo (GPL-3.0-or-later)."
     },
     {
       "name": "Manjaro Breath artwork",
@@ -28,9 +28,23 @@
       "revision": "Bamboo and North wallpaper packages",
       "license": "CC-BY-SA-4.0",
       "changes": "Included unmodified as optional wallpapers; original author Andrey Koshelev and CC-BY-SA-4.0 license texts are retained in each wallpaper directory."
+    },
+    {
+      "name": "Modern Clock (Plasma widget)",
+      "url": "https://github.com/prayag2/kde_modernclock",
+      "revision": "5c86f0f23d2646be7e9872fc5e769bdce259af92 (1.0.0, KDE Store 2135653)",
+      "license": "GPL-3.0",
+      "changes": "Included unmodified, with the upstream LICENSE file added to the package directory; bundles the Anurati and Poppins (OFL-1.1) fonts shipped by upstream."
+    },
+    {
+      "name": "Netspeed Widget (Plasma widget)",
+      "url": "https://github.com/dfaust/plasma-applet-netspeed-widget",
+      "revision": "5f54d7515c8770a7e81f1edd6bab429ff0f5db21 (3.1, KDE Store 2136505)",
+      "license": "GPL-2.0-or-later",
+      "changes": "Included unmodified, with the upstream LICENSE file added to the package directory."
     }
   ],
   "archives": {
-    "icons/Xen-Icons.tar.xz": "9a84acf237eb96278154f2e2c9d180a3e8f18adef99123e49a7bd21811be0e8a"
+    "icons/Xen-Icons.tar.xz": "f3d7dea463477fe07b3dd4066a0b760dac4b8914ff1394e05e55c7246839d330"
   }
 }

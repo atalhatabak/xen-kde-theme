@@ -19,6 +19,12 @@ What it installs (for the current user, no root required):
   - Registers native Light/Dark switching, selects Kvantum family, enables KWin Blur
 
 Options:
+  --full[=dark|light]     Set up everything on this computer (default: dark):
+                          Kvantum, all themes, the desktop layout, Konsole,
+                          Yakuake, lock screen, login screen, boot splash,
+                          Limine boot menu, VS Code and Obsidian. Replaces your panels and
+                          desktop widgets, and asks for your sudo password.
+  --yes                   With --full, do not ask for confirmation
   --apply                 Apply Xen or Xen Dark matching your current appearance
   --apply=light           Apply Xen (Light) immediately
   --apply=dark            Apply Xen Dark immediately
@@ -27,6 +33,7 @@ Options:
   -h, --help              Show this help message and exit
 
 Examples:
+  ./install.sh --full               Install and apply everything (Xen Dark)
   ./install.sh                      Install & register defaults (keep current theme)
   ./install.sh --apply              Install & apply Xen or Xen Dark automatically
   ./install.sh --apply=dark         Install & switch to Xen Dark
@@ -41,7 +48,16 @@ Optional components & maintenance (via scripts/manage.py):
   python3 scripts/manage.py uninstall
       Restore Xen-managed settings and remove unmodified installed files
 
-  See extras/README.md for optional Obsidian and VS Code themes.
+  sudo python3 scripts/manage.py install-login
+      Use the Xen wallpaper on the Plasma Login Manager screen
+      (undo with uninstall-login)
+
+  sudo python3 scripts/manage.py install-limine
+      Give the Limine boot menu the Xen look without changing its entries
+      (undo with uninstall-limine)
+
+  See extras/README.md for optional Obsidian and VS Code themes and the
+  Yakuake fullscreen fix (KWin script).
 EOF
 }
 
@@ -50,6 +66,7 @@ EOF
 configure=--configure
 for argument in "$@"; do
     case "$argument" in
+        --full|--full=*) exec python3 "$(dirname "$0")/scripts/full_setup.py" "$@" ;;
         -h|--help) usage; exit 0 ;;
         --prefix|--prefix=*) configure= ;;
         --configure) configure= ;;

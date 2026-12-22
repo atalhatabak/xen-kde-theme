@@ -5,23 +5,26 @@ ModuleName=two-step
 
 [two-step]
 Font=Sans 12
-TitleFont=Sans 24
+TitleFont=Sans 18
 MonospaceFont=Monospace 11
 ImageDir=/usr/share/plymouth/themes/xen
 DialogHorizontalAlignment=.5
-DialogVerticalAlignment=.382
+DialogVerticalAlignment=.7
 TitleHorizontalAlignment=.5
-TitleVerticalAlignment=.382
+TitleVerticalAlignment=.8
 HorizontalAlignment=.5
-VerticalAlignment=.68
+VerticalAlignment=.5
 WatermarkHorizontalAlignment=.5
-WatermarkVerticalAlignment=.44
+WatermarkVerticalAlignment=.5
 Transition=none
 TransitionDuration=0.0
 BackgroundStartColor=0x11151b
-BackgroundEndColor=0x1e2632
+BackgroundEndColor=0x181e27
+ProgressBarVerticalAlignment=.62
+ProgressBarWidth=160
+ProgressBarHeight=2
 ProgressBarBackgroundColor=0x2b323c
-ProgressBarForegroundColor=0x94a6b8
+ProgressBarForegroundColor=0xdbe5ee
 MessageBelowAnimation=true
 
 [boot-up]
@@ -40,6 +43,7 @@ UseFirmwareBackground=false
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
+UseAnimation=false
 Title=Installing Updates...
 SubTitle=Do not turn off your computer
 
@@ -47,6 +51,7 @@ SubTitle=Do not turn off your computer
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
+UseAnimation=false
 Title=Upgrading System...
 SubTitle=Do not turn off your computer
 
@@ -54,6 +59,7 @@ SubTitle=Do not turn off your computer
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
+UseAnimation=false
 Title=Upgrading Firmware...
 SubTitle=Do not turn off your computer
 
@@ -61,5 +67,6 @@ SubTitle=Do not turn off your computer
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
+UseAnimation=false
 Title=Resetting System...
 SubTitle=Do not turn off your computer
