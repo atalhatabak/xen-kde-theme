@@ -114,6 +114,12 @@ def check():
                 f"Missing author or upstream credit: plasma/desktoptheme/{name}")
         require((ROOT / "plasma/desktoptheme" / name / "LICENSE.md").is_file(),
                 f"Missing notice: plasma/desktoptheme/{name}/LICENSE.md")
+        # Without these, a top panel takes its icon spacing from the 16px corners and the icons shrink.
+        tasks = (ROOT / "plasma/desktoptheme" / name / "widgets/tasks.svg").read_text()
+        for state in ("normal", "minimized", "focus", "attention"):
+            for side in ("top", "bottom", "left", "right"):
+                require(f'id="north-{state}-hint-{side}-margin"' in tasks,
+                        f"Missing top panel icon margin in {name} tasks.svg: {state} {side}")
 
         for header in ["Colors:Header", "Colors:Header][Inactive"]:
             require(colors[header]["BackgroundNormal"] == colors["Colors:Window"]["BackgroundNormal"],

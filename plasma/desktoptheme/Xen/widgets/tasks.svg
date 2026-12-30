@@ -134,6 +134,119 @@
      width="4"
      height="3"
      fill="#ff00ff" />
+  <!-- Icon spacing on a top panel. Without these, Plasma uses the 16px corner size and icons shrink. -->
+  <rect
+     id="north-normal-hint-top-margin"
+     x="-70"
+     y="0"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-normal-hint-bottom-margin"
+     x="-60"
+     y="0"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-normal-hint-left-margin"
+     x="-50"
+     y="0"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-normal-hint-right-margin"
+     x="-40"
+     y="0"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-minimized-hint-top-margin"
+     x="-70"
+     y="10"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-minimized-hint-bottom-margin"
+     x="-60"
+     y="10"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-minimized-hint-left-margin"
+     x="-50"
+     y="10"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-minimized-hint-right-margin"
+     x="-40"
+     y="10"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-focus-hint-top-margin"
+     x="-70"
+     y="20"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-focus-hint-bottom-margin"
+     x="-60"
+     y="20"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-focus-hint-left-margin"
+     x="-50"
+     y="20"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-focus-hint-right-margin"
+     x="-40"
+     y="20"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-attention-hint-top-margin"
+     x="-70"
+     y="30"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-attention-hint-bottom-margin"
+     x="-60"
+     y="30"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-attention-hint-left-margin"
+     x="-50"
+     y="30"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
+  <rect
+     id="north-attention-hint-right-margin"
+     x="-40"
+     y="30"
+     width="8"
+     height="8"
+     fill="#ff00ff" />
   <g
      id="g22864"
      class="ColorScheme-Highlight"
