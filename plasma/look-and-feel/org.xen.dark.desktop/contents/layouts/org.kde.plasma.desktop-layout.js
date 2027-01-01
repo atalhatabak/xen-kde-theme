@@ -173,9 +173,17 @@ for (var i = 0; i < allDesktops.length; i++) {
     if (desktop.screen === 0 && knownWidgetTypes.indexOf("org.kde.plasma.notes") >= 0) {
         var noteW = Math.min(448, cells((geo.width - 48) / 2));
         var noteH = Math.min(448, cells(geo.height - 64 - 352));
-        [16, cells(geo.width - 16 - noteW)].forEach(function (noteX) {
+        [16, cells(geo.width - 16 - noteW)].forEach(function (noteX, right) {
+            // A note shows the file in ~/.local/share/plasma_notes named by its noteId. The name has to
+            // be new every time: when a layout is applied again, Plasma trashes the files of the old
+            // notes, and a new note with the same name would be empty after the next login.
+            var noteId = "xen-" + (right ? "right" : "left") + "-" + i + "-" + Date.now();
+            // A layout script can only write "key=value" files. The HTML comment hides the key.
+            ConfigFile(userDataPath("data", "plasma_notes/" + noteId))
+                .writeEntry("<!--", "--><b>XEN THEME</b><br>Click to edit this note.");
             var note = desktop.addWidget("org.kde.plasma.notes");
             note.currentConfigGroup = ["General"];
+            note.writeConfig("noteId", noteId);
             note.writeConfig("color", "translucent-light"); // Light text, for the dark foot of the wallpapers
             positions += "Applet-" + note.id + ":" + noteX + "," + cells(geo.height - 64 - noteH) + ","
                 + noteW + "," + noteH + ",0;";

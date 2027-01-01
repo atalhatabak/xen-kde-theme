@@ -4,7 +4,7 @@
 
 ### Added
 - Xen look for the SDDM login screen, used by Kubuntu and others (optional). `--full` sets it up where SDDM is active.
-- The desktop layout adds two sticky notes, one in each bottom corner of the primary screen. Remove them if you do not use them.
+- The desktop layout adds two sticky notes, one in each bottom corner of the primary screen, with a short starting text. Remove them if you do not use them.
 
 ### Changed
 - The desktop clock is white in both themes, so it stays readable after a light/dark switch.
