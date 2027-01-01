@@ -117,6 +117,9 @@ def check():
         require((ROOT / "plasma/desktoptheme" / name / "LICENSE.md").is_file(),
                 f"Missing notice: plasma/desktoptheme/{name}/LICENSE.md")
         # Without these, a top panel takes its icon spacing from the 16px corners and the icons shrink.
+        box = (ROOT / "plasma/desktoptheme" / name / "translucent/widgets/background.svg").read_text()
+        require('id="blurred-center"' in box and 'id="blurred-mask-center"' in box,
+                f"Desktop widgets are not blurred: {name}")
         tasks = (ROOT / "plasma/desktoptheme" / name / "widgets/tasks.svg").read_text()
         for state in ("normal", "minimized", "focus", "attention"):
             for side in ("top", "bottom", "left", "right"):

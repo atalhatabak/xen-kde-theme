@@ -9,6 +9,7 @@
 ### Changed
 - The desktop clock is white in both themes, so it stays readable after a light/dark switch.
 - The transparent sticky note with light text has a translucent dark card.
+- Desktop widgets with a box, such as the system monitor, blur the wallpaper behind them.
 
 ### Fixed
 - The system monitor on the desktop was empty until Plasma restarted after applying the desktop layout.

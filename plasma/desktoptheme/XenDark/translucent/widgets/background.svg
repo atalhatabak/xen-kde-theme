@@ -868,4 +868,27 @@
      style="fill:#00ff00;stroke-width:1"
      d="m 32.000054,54.000055 v 10.000059 h -4 V 54.000055 Z"
      id="shadow-hint-bottom-inset" />
+  <!-- Plasma blurs the wallpaper behind desktop widgets when these exist -->
+  <use id="blurred-topleft" xlink:href="#topleft" />
+  <use id="blurred-top" xlink:href="#top" />
+  <use id="blurred-topright" xlink:href="#topright" />
+  <use id="blurred-left" xlink:href="#left" />
+  <use id="blurred-center" xlink:href="#center" />
+  <use id="blurred-right" xlink:href="#right" />
+  <use id="blurred-bottomleft" xlink:href="#bottomleft" />
+  <use id="blurred-bottom" xlink:href="#bottom" />
+  <use id="blurred-bottomright" xlink:href="#bottomright" />
+  <use id="blurred-hint-top-margin" xlink:href="#hint-top-margin" />
+  <use id="blurred-hint-bottom-margin" xlink:href="#hint-bottom-margin" />
+  <use id="blurred-hint-left-margin" xlink:href="#hint-left-margin" />
+  <use id="blurred-hint-right-margin" xlink:href="#hint-right-margin" />
+  <use id="blurred-mask-topleft" xlink:href="#mask-topleft" />
+  <use id="blurred-mask-top" xlink:href="#mask-top" />
+  <use id="blurred-mask-topright" xlink:href="#mask-topright" />
+  <use id="blurred-mask-left" xlink:href="#mask-left" />
+  <use id="blurred-mask-center" xlink:href="#mask-center" />
+  <use id="blurred-mask-right" xlink:href="#mask-right" />
+  <use id="blurred-mask-bottomleft" xlink:href="#mask-bottomleft" />
+  <use id="blurred-mask-bottom" xlink:href="#mask-bottom" />
+  <use id="blurred-mask-bottomright" xlink:href="#mask-bottomright" />
 </svg>

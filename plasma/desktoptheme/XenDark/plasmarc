@@ -3,7 +3,7 @@ enabled=true
 
 [ContrastEffect]
 enabled=true
-contrast=0.15
+contrast=1.0
 intensity=1.0
 saturation=1.0
 
