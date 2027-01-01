@@ -298,7 +298,7 @@ Run `make package` to create:
 | `dist/Xen-Yakuake.tar.xz` | Both Yakuake skins | Yakuake Skins |
 | `dist/SHA256SUMS` | Release checksums | — |
 
-Each archive matches the format of the corresponding System Settings **Get New…** installer, so every component can be published and installed separately. Both Global Theme packages declare `X-KPackage-Dependencies` (`kns://...`) for the matching Plasma Style, Color Schemes, Aurorae window decorations, Icon Theme, `Modern Clock` and `Netspeed Widget` so KDE Store installs pull them automatically. Kvantum and Plymouth still require separate installation (or the quick installer / complete bundle). The North and Bamboo wallpapers are included only in the complete bundle.
+Each archive matches the format of the corresponding System Settings **Get New…** installer, so every component can be published and installed separately. Both Global Theme packages declare `X-KPackage-Dependencies` (`kns://...`) for the matching Plasma Style, Color Schemes, Aurorae window decorations, Icon Theme, Xen North wallpaper, `Modern Clock` and `Netspeed Widget` so KDE Store installs pull them automatically. Kvantum and Plymouth still require separate installation (or the quick installer / complete bundle). The North and Bamboo wallpapers are included only in the complete bundle.
 
 After uploading to the KDE Store, run `python3 scripts/update-store.py` and commit `store.json` before tagging the release. `install.sh` uses the versions and dates in that file to mark its components as installed in the **Get New…** windows; with outdated values, Plasma offers an update that is already installed.
 

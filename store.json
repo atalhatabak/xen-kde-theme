@@ -86,6 +86,18 @@
     "date": "2026-12-22",
     "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383681/xen.png"
   },
+  "2386060": {
+    "registry": "wallpaper",
+    "files": [
+      "wallpapers/XenNorth"
+    ],
+    "name": "Xen North",
+    "author": "atalhatabak",
+    "category": "299",
+    "version": "1.2",
+    "date": "2027-01-01",
+    "preview": ""
+  },
   "2383685": {
     "registry": "yakuake",
     "files": [

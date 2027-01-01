@@ -74,6 +74,9 @@ def check():
             require(f'.addWidget("{widget}"' in layout, f"The layout does not add {widget}: {global_id}")
         require('.addWidget("org.kde.plasma.systemmonitor.cpu")' in layout,
                 f"A system monitor added with a size stays empty until Plasma restarts: {global_id}")
+        wallpaper = next((key for key, item in store.items() if item["files"] == ["wallpapers/" + WALLPAPER]), None)
+        require(f"kns://wallpaper.knsrc/api.kde-look.org/{wallpaper}" in metadata["X-KPackage-Dependencies"],
+                f"The store dependencies do not include the default wallpaper: {global_id}")
         for dependency in metadata["X-KPackage-Dependencies"]:
             require(dependency.rsplit("/", 1)[1] in store, f"Store entry missing from store.json: {dependency}")
         require(any(item["files"] == [f"plasma/look-and-feel/{global_id}"] for item in store.values()),
