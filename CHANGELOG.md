@@ -14,6 +14,7 @@
 - `quick-install.sh` now runs `install.sh`. The options `--apply` and `--configure` of `install.sh` are gone; use `--yes` or `--update`.
 - Only `--full` installs packages. It no longer asks before it starts.
 - The download for `curl` no longer contains the screenshots.
+- The North and Bamboo wallpapers are JPEG files, 7 MB instead of 50 MB.
 - The desktop clock is white in both themes, so it stays readable after a light/dark switch.
 - The transparent sticky note with light text has a translucent dark card.
 - Desktop widgets with a box, such as the system monitor, blur the wallpaper behind them.
