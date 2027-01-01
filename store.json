@@ -7,8 +7,8 @@
     "name": "Xen Dark",
     "author": "atalhatabak",
     "category": "722",
-    "version": "1.1",
-    "date": "2026-12-22",
+    "version": "1.2",
+    "date": "2027-01-01",
     "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383687/xendark1.png"
   },
   "2383688": {
@@ -19,8 +19,8 @@
     "name": "Xen Light",
     "author": "atalhatabak",
     "category": "722",
-    "version": "1.1",
-    "date": "2026-12-22",
+    "version": "1.2",
+    "date": "2027-01-01",
     "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383688/xen1.png"
   },
   "2383678": {
@@ -28,11 +28,11 @@
     "files": [
       "plasma/desktoptheme/XenDark"
     ],
-    "name": "Xen Dark",
+    "name": "Xen Dark - Plasma Style",
     "author": "atalhatabak",
     "category": "104",
-    "version": "1.0",
-    "date": "2026-12-22",
+    "version": "1.2",
+    "date": "2027-01-01",
     "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383678/xendark1.png"
   },
   "2383677": {
@@ -40,11 +40,11 @@
     "files": [
       "plasma/desktoptheme/Xen"
     ],
-    "name": "Xen Light",
+    "name": "Xen Light - Plasma Style",
     "author": "atalhatabak",
     "category": "104",
-    "version": "1.0",
-    "date": "2026-12-22",
+    "version": "1.2",
+    "date": "2027-01-01",
     "preview": "https://images.pling.com/cache/770x540-4/img/00/00/86/67/60/2383677/xen1.png"
   },
   "2383679": {
