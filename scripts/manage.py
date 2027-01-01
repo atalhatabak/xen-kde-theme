@@ -18,6 +18,8 @@ import boot_menu
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = "1.1"
+WALLPAPER = "XenNorth"
+WALLPAPER_IMAGE = "2688x1512.jpg"
 COMPONENTS = {
     "color-schemes": "color-schemes",
     "plasma/look-and-feel": "plasma/look-and-feel",
@@ -40,7 +42,7 @@ SETTINGS = [
 UNSET_ONLY = {("kcminputrc", "Keyboard", "NumLock")}
 PLYMOUTH_TARGET = Path("/usr/share/plymouth/themes/xen")
 # The login screen runs as its own user and cannot read wallpapers inside a home directory.
-LOGIN_TARGET = Path("/usr/share/xen-theme/North")
+LOGIN_TARGET = Path("/usr/share/xen-theme/XenNorth")
 # Files in /etc/plasmalogin.conf.d lose to the distribution's own defaults, so use the
 # main file, as System Settings does.
 LOGIN_CONFIG = Path("/etc/plasmalogin.conf")
@@ -464,8 +466,8 @@ def install_sddm(wallpaper):
                                       "(the package sddm-theme-breeze on Debian and Ubuntu).")
     target = SDDM_THEMES / "xen"
     copy_system_tree(ROOT / "sddm/xen", target)
-    shutil.copyfile(wallpaper, target / "background.png")
-    os.chmod(target / "background.png", 0o644)
+    shutil.copyfile(wallpaper, target / "background.jpg")
+    os.chmod(target / "background.jpg", 0o644)
     config = sddm_config()
     created = [p for p in (config.parent, config) if not p.exists()]
     write_settings(Path("/etc"), LOGIN_TARGET.parent, [(str(config.relative_to("/etc")), "Theme", "Current", "xen")])
@@ -481,19 +483,23 @@ def install_login(variant):
     manager = login_manager()
     if not manager:
         raise boot_menu.NotApplicable("This computer uses neither Plasma Login Manager nor SDDM.")
-    image = f"contents/images{'_dark' if variant != 'light' else ''}/5120x2880.png"
-    if not (ROOT / "wallpapers/North" / image).is_file():
-        raise RuntimeError("Missing wallpapers/North in the repository.")
+    image = f"contents/images{'_dark' if variant != 'light' else ''}/{WALLPAPER_IMAGE}"
+    source = ROOT / "wallpapers" / WALLPAPER
+    if not (source / image).is_file():
+        raise RuntimeError(f"Missing {source / image}")
     if manager == "sddm":
-        install_sddm(ROOT / "wallpapers/North" / image)
+        install_sddm(source / image)
         return
-    copy_system_tree(ROOT / "wallpapers/North", LOGIN_TARGET)
+    copy_system_tree(source, LOGIN_TARGET)
     os.chmod(LOGIN_TARGET.parent, 0o755)
     write_settings(LOGIN_CONFIG.parent, LOGIN_TARGET.parent, [
         (LOGIN_CONFIG.name, "Greeter", "WallpaperPluginId", "org.kde.image"),
         (LOGIN_CONFIG.name, ["Greeter", "Wallpaper", "org.kde.image", "General"], "Image", (LOGIN_TARGET / image).as_uri()),
     ])
     os.chmod(LOGIN_CONFIG, 0o644)
+    old = LOGIN_TARGET.parent / "North"  # The copy that Xen 1.1 used
+    if old.is_dir():
+        shutil.rmtree(old)
     print(f"The login screen now uses {LOGIN_TARGET / image}")
 
 

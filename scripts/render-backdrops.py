@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the Xen Splash Screen backdrops: the North wallpaper, out of focus."""
+"""Generate the Xen Splash Screen backdrops: the Xen North wallpaper, out of focus."""
 # SPDX-FileCopyrightText: 2026 atalhatabak
 # SPDX-License-Identifier: GPL-3.0-or-later
 from pathlib import Path
@@ -12,7 +12,7 @@ SIZE = (1920, 1080)
 
 def render(package, images, tint, amount, vignette, gamma=1.0):
     """Blur the wallpaper and blend it towards the theme color, more strongly at the edges."""
-    image = Image.open(ROOT / f"wallpapers/North/contents/{images}/5120x2880.png").convert("RGB")
+    image = Image.open(ROOT / f"wallpapers/XenNorth/contents/{images}/2688x1512.jpg").convert("RGB")
     image = image.resize(SIZE, Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(20))
     pixels = numpy.asarray(image, dtype=numpy.float32)
     pixels = 255 * (pixels / 255) ** gamma  # Below 1 lifts the shadows.

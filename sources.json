@@ -27,7 +27,7 @@
       "url": "https://gitlab.manjaro.org/artwork/themes/breath",
       "revision": "Bamboo and North wallpaper packages",
       "license": "CC-BY-SA-4.0",
-      "changes": "Included unmodified as optional wallpapers; original author Andrey Koshelev and CC-BY-SA-4.0 license texts are retained in each wallpaper directory."
+      "changes": "Bamboo and North are included unmodified as optional wallpapers; Xen North is a version of North edited with Google Gemini under the same license; original author Andrey Koshelev and CC-BY-SA-4.0 license texts are retained in each wallpaper directory."
     },
     {
       "name": "Modern Clock (Plasma widget)",

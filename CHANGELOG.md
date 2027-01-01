@@ -10,6 +10,7 @@
 - The desktop layout adds two sticky notes, one in each bottom corner of the primary screen, with a short starting text. Remove them if you do not use them.
 
 ### Changed
+- New default wallpaper, Xen North, for the desktop, lock screen, login screen, splash screen and Limine boot menu. North and Bamboo remain available.
 - `quick-install.sh` now runs `install.sh`. The options `--apply` and `--configure` of `install.sh` are gone; use `--yes` or `--update`.
 - Only `--full` installs packages. It no longer asks before it starts.
 - The download for `curl` no longer contains the screenshots.

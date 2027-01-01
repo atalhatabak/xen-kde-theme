@@ -12,7 +12,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 
 import boot_menu
-from manage import SDDM_THEMES, VERSION
+from manage import SDDM_THEMES, VERSION, WALLPAPER, WALLPAPER_IMAGE
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -61,7 +61,7 @@ def check():
         require(defaults["kdeglobals][General"]["ColorScheme"] == name, "Broken color reference")
         require(defaults["kdeglobals][Icons"]["Theme"] == name, "Broken icon reference")
         require(defaults["plasmarc][Theme"]["name"] == name, "Broken Plasma style reference")
-        require(defaults["Wallpaper"]["Image"] == "North", "Broken default wallpaper reference")
+        require(defaults["Wallpaper"]["Image"] == WALLPAPER, "Broken default wallpaper reference")
         require(defaults["kwinrc][org.kde.kdecoration2"]["theme"] == "__aurorae__svg__" + name, "Broken decoration reference")
         require(defaults["kwinrc][org.kde.kdecoration2"]["BorderSize"] == "None", "Window borders must be disabled")
         require(defaults["kdeglobals][KDE"]["widgetStyle"] == ("kvantum-dark" if dark else "kvantum"), "Unpaired Kvantum style")
@@ -156,11 +156,14 @@ def check():
     for notice in ["AUTHORS", "LICENSE.md", "COPYING"]:
         require((ROOT / "components/kvantum/Xen" / notice).is_file(), f"Missing Kvantum notice: {notice}")
 
-    for wallpaper in ["Bamboo", "North"]:
+    for wallpaper in ["Bamboo", "North", WALLPAPER]:
         wdir = ROOT / "wallpapers" / wallpaper
         wmeta = json.loads((wdir / "metadata.json").read_text())
         require(wmeta["KPlugin"]["License"] == "CC-BY-SA-4.0", f"Wallpaper license must be CC-BY-SA-4.0: {wallpaper}")
         require((wdir / "LICENSE.md").is_file() and (wdir / "LICENSE").is_file(), f"Missing wallpaper license files: {wallpaper}")
+        images = [sorted(p.name for p in (wdir / "contents" / name).iterdir()) for name in ("images", "images_dark")]
+        require(images[0] == images[1] and images[0], f"Unpaired light and dark wallpapers: {wallpaper}")
+        require(wallpaper != WALLPAPER or images[0] == [WALLPAPER_IMAGE], "Unexpected size of the default wallpaper")
 
     plymouth = ROOT / "plymouth/xen"
     ply_cfg = read_ini(plymouth / "xen.plymouth")
@@ -175,7 +178,7 @@ def check():
     require(sddm_meta["Theme-Id"] == "xen" and sddm_meta["QtVersion"] == "6", "Invalid SDDM theme metadata")
     for name in [sddm_meta["MainScript"], sddm_meta["ConfigFile"], sddm_meta["Screenshot"], "LICENSE.md"]:
         require((sddm / name).is_file(), f"Missing SDDM theme file: {name}")
-    require(read_ini(sddm / "theme.conf")["General"]["background"] == str(SDDM_THEMES / "xen/background.png"),
+    require(read_ini(sddm / "theme.conf")["General"]["background"] == str(SDDM_THEMES / "xen/background.jpg"),
             "The SDDM theme does not use the wallpaper that install-login copies")
 
     for variant in ["dark", "light"]:

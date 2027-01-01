@@ -15,8 +15,8 @@ PLYMOUTH = runpy.run_path(str(ROOT / "scripts/render-plymouth.py"))
 
 
 def backdrop(images, tint, amount, vignette, center, gamma):
-    """The North wallpaper far out of focus, calmest in the middle where the menu is."""
-    image = Image.open(ROOT / f"wallpapers/North/contents/{images}/5120x2880.png").convert("RGB")
+    """The Xen North wallpaper far out of focus, calmest in the middle where the menu is."""
+    image = Image.open(ROOT / f"wallpapers/XenNorth/contents/{images}/2688x1512.jpg").convert("RGB")
     image = image.resize(SIZE, Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(46))
     pixels = 255 * (numpy.asarray(image, dtype=numpy.float32) / 255) ** gamma
     y, x = numpy.mgrid[-1:1:SIZE[1] * 1j, -1:1:SIZE[0] * 1j]

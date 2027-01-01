@@ -11,7 +11,7 @@ Theme=Xen
 name=Xen
 
 [Wallpaper]
-Image=North
+Image=XenNorth
 
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.kwin.aurorae.v2

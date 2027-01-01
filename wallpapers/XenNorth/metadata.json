@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Andrey Koshelev (original North wallpaper)"
+      },
+      {
+        "Name": "atalhatabak (edited version)"
+      }
+    ],
+    "Id": "XenNorth",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Xen North"
+  }
+}

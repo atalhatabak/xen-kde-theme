@@ -263,7 +263,7 @@ class Setup:
         write_settings(self.config, self.state, [
             ("kscreenlockerrc", "Greeter", "WallpaperPlugin", "org.kde.image"),
             ("kscreenlockerrc", ["Greeter", "Wallpaper", "org.kde.image", "General"], "Image",
-             (self.share / "wallpapers/North").as_uri() + "/"),
+             (self.share / "wallpapers" / manage.WALLPAPER).as_uri() + "/"),
         ])
 
     def vscode(self):
