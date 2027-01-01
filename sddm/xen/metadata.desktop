@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=Xen
+Description=Breeze login screen with the Xen wallpaper
+Author=atalhatabak
+Copyright=(c) 2026, atalhatabak
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/atalhatabak/xen-kde-theme
+Screenshot=preview.jpg
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=xen
+Theme-API=2.0
+QtVersion=6
