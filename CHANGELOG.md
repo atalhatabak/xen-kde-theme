@@ -5,6 +5,9 @@
 ### Added
 - Xen look for the SDDM login screen, used by Kubuntu and others (optional). `--full` sets it up where SDDM is active.
 
+### Changed
+- The desktop clock is white in both themes, so it stays readable after a light/dark switch.
+
 ### Fixed
 - The system monitor on the desktop was empty until Plasma restarted after applying the desktop layout.
 - Task manager icons were tiny on a panel at the top of the screen ([#1](https://github.com/atalhatabak/xen-kde-theme/issues/1)).

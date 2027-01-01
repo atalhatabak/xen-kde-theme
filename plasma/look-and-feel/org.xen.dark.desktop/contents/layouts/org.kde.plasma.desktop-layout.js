@@ -150,15 +150,13 @@ for (var i = 0; i < allDesktops.length; i++) {
     sysmon.writeConfig("gpu/gpu0/temperature", "GPU Temp");
     sysmon.reloadConfig();
 
-    // Modern Clock is a required dependency: install.sh bundles it and the KDE Store pulls it
+    // Modern Clock is a required dependency: install.sh bundles it and the KDE Store pulls it.
+    // It stays white, its default, because its colors cannot follow a light/dark switch.
     var clockW = 640;
     var clockX = Math.round((geo.width - clockW) / 32) * 16;
     var modernClock = desktop.addWidget("com.github.prayag2.modernclock");
     modernClock.currentConfigGroup = ["Appearance"];
     modernClock.writeConfig("use_24_hour_format", true);
-    modernClock.writeConfig("day_font_color", "#e7ebf0");
-    modernClock.writeConfig("date_font_color", "#e7ebf0");
-    modernClock.writeConfig("time_font_color", "#e7ebf0");
 
     var positions = "Applet-" + sysmon.id + ":16,16,400,272,0;"
         + "Applet-" + modernClock.id + ":" + clockX + ",0," + clockW + ",176,0;";
