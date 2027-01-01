@@ -17,7 +17,7 @@ import xml.etree.ElementTree as ET
 import boot_menu
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.1"
+VERSION = "1.2"
 WALLPAPER = "XenNorth"
 WALLPAPER_IMAGE = "2688x1512.jpg"
 COMPONENTS = {

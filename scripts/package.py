@@ -8,7 +8,7 @@ import shutil
 import subprocess
 import tarfile
 
-from manage import ROOT, VERSION
+from manage import ROOT, VERSION, WALLPAPER
 
 DIST = ROOT / "dist"
 LICENSES = (ROOT / "licenses", "licenses")
@@ -80,6 +80,8 @@ def main():
     build("Xen-Kate.tar.xz", [(p, p.name) for p in sorted((ROOT / "kate").glob("*.theme"))])
     build("Xen-Yakuake.tar.xz", [(ROOT / "yakuake/Xen", "Xen"), (ROOT / "yakuake/XenDark", "XenDark"), LICENSES])
     build("Xen-Kvantum.tar.xz", [(ROOT / "components/kvantum/Xen", "Xen"), LICENSES])
+    # One folder, so the store unpacks it as wallpapers/XenNorth, the name the Global Themes use.
+    build("Xen-Wallpaper.tar.xz", [(ROOT / "wallpapers" / WALLPAPER, WALLPAPER)])
     build("Xen-Plymouth.tar.xz", [(ROOT / "plymouth/xen", "xen"), LICENSES])
     icons = DIST / "Xen-Icons.tar.xz"
     shutil.copyfile(ROOT / "icons/Xen-Icons.tar.xz", icons)

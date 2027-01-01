@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2 — 2027-01-01
 
 ### Added
 - One installer, `install.sh`, also for use with `curl`. It checks the requirements, shows the command for what is missing and asks what to install. See `./install.sh --help`.

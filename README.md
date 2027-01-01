@@ -2,7 +2,7 @@
 
 **Xen KDE6 Global Theme** is a coordinated **Xen** (light) and **Xen Dark** theme family for KDE Plasma 6, maintained by **atalhatabak**. It features rounded surfaces, neutral charcoal and light colors with muted slate accents, translucent panels and Kvantum windows, matching splash and boot-splash themes, and native Plasma light/dark switching.
 
-Project version: **1.1** ([changelog](CHANGELOG.md))<br>
+Project version: **1.2** ([changelog](CHANGELOG.md))<br>
 Project author: **atalhatabak**
 
 | Xen | Xen Dark |
@@ -284,20 +284,21 @@ Run `make package` to create:
 
 | File | Contents | KDE Store category |
 | --- | --- | --- |
-| `dist/Xen-1.1.tar.xz` | Complete offline bundle: both variants, every component, installers and licenses | Additional file on the Global Theme pages; GitHub release |
+| `dist/Xen-1.2.tar.xz` | Complete offline bundle: both variants, every component, installers and licenses | Additional file on the Global Theme pages; GitHub release |
 | `dist/Xen-GlobalTheme.tar.xz`, `dist/XenDark-GlobalTheme.tar.xz` | Global Theme (look-and-feel + Splash Screen) packages | Global Themes (Plasma 6) |
 | `dist/Xen-PlasmaStyle.tar.xz`, `dist/XenDark-PlasmaStyle.tar.xz` | Plasma style packages | Plasma Themes |
 | `dist/Xen-Aurorae.tar.xz` | Both window decorations | Aurorae Themes |
 | `dist/Xen-ColorSchemes.tar.xz` | Both color schemes | Color Schemes |
 | `dist/Xen-Icons.tar.xz` | Both icon themes | Icons |
 | `dist/Xen-Kvantum.tar.xz` | Paired Xen and XenDark Kvantum artwork | Kvantum |
+| `dist/Xen-Wallpaper.tar.xz` | Xen North wallpaper, light and dark | KDE Wallpaper (other) |
 | `dist/Xen-Plymouth.tar.xz` | Xen boot splash theme | Plymouth Themes |
 | `dist/Xen-Konsole.tar.xz` | Both Konsole color schemes | Konsole Color Schemes |
 | `dist/Xen-Kate.tar.xz` | Both Kate / KWrite syntax themes | KSyntaxHighlighting Themes |
 | `dist/Xen-Yakuake.tar.xz` | Both Yakuake skins | Yakuake Skins |
 | `dist/SHA256SUMS` | Release checksums | — |
 
-Each archive matches the format of the corresponding System Settings **Get New…** installer, so every component can be published and installed separately. Both Global Theme packages declare `X-KPackage-Dependencies` (`kns://...`) for the matching Plasma Style, Color Schemes, Aurorae window decorations, Icon Theme, `Modern Clock` and `Netspeed Widget` so KDE Store installs pull them automatically. Kvantum and Plymouth still require separate installation (or the quick installer / complete bundle). Wallpapers are included only in the complete bundle.
+Each archive matches the format of the corresponding System Settings **Get New…** installer, so every component can be published and installed separately. Both Global Theme packages declare `X-KPackage-Dependencies` (`kns://...`) for the matching Plasma Style, Color Schemes, Aurorae window decorations, Icon Theme, `Modern Clock` and `Netspeed Widget` so KDE Store installs pull them automatically. Kvantum and Plymouth still require separate installation (or the quick installer / complete bundle). The North and Bamboo wallpapers are included only in the complete bundle.
 
 After uploading to the KDE Store, run `python3 scripts/update-store.py` and commit `store.json` before tagging the release. `install.sh` uses the versions and dates in that file to mark its components as installed in the **Get New…** windows; with outdated values, Plasma offers an update that is already installed.
 
