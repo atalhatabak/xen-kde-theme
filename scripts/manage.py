@@ -125,11 +125,12 @@ def assemble(share, config):
     with tarfile.open(ROOT / "icons/Xen-Icons.tar.xz") as archive:
         archive.extractall(share / "icons", filter="data")
     paths += [share / "icons/Xen", share / "icons/XenDark"]
-    # The installed copy of this script lets quick-install users restore settings
-    # and uninstall without keeping a checkout.
+    # The installed copy of this script, and the module it imports, restores settings and
+    # uninstalls without a checkout.
     for source, target in [(ROOT / "components/kvantum/Xen", config / "Kvantum/Xen"),
                            (ROOT / "licenses", share / "xen-theme/licenses"),
-                           (ROOT / "scripts/manage.py", share / "xen-theme/manage.py")]:
+                           (ROOT / "scripts/manage.py", share / "xen-theme/manage.py"),
+                           (ROOT / "scripts/boot_menu.py", share / "xen-theme/boot_menu.py")]:
         copy(source, target)
         paths.append(target)
     return paths

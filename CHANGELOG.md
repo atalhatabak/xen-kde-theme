@@ -32,6 +32,7 @@
 - Syncthing Tray and Cachy-Update stay in the system tray popup.
 
 ### Fixed
+- Removing Xen with the installed `manage.py` stopped with an error.
 - The clock and the system monitor appear on every screen and in every activity.
 - A clean install showed the default clock instead of Modern Clock.
 - The panel only shows launchers for installed applications.
