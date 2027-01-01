@@ -195,12 +195,19 @@ class Setup:
         """Window blur"""
         better = has_qt_plugin(BETTER_BLUR)
         if better:
-            write_settings(self.config, self.state, [
+            group = "Effect-better-blur-dx"
+            settings = [
                 ("kwinrc", "Plugins", "better_blur_dxEnabled", "true"),
                 ("kwinrc", "Plugins", "blurEnabled", "false"),
-                ("kwinrc", "Effect-better-blur-dx", "BlurMatching", "false"),
-                ("kwinrc", "Effect-better-blur-dx", "BlurNonMatching", "true"),
-            ])
+            ]
+            # Applications such as Dolphin ask for blur themselves. List those that cannot, unless the
+            # user chose to blur everything except the list.
+            if read_setting(self.config / "kwinrc", group, "BlurNonMatching") != "true":
+                classes = [c for c in read_setting(self.config / "kwinrc", group, "WindowClasses").splitlines() if c]
+                added = [c for c in self.translucent_apps().values() if c not in classes]
+                if added:
+                    settings.append(("kwinrc", group, "WindowClasses", "\n".join(classes + added)))
+            write_settings(self.config, self.state, settings)
         manage.configure(self.config, self.state)
         return "Better Blur DX" if better else "KWin's own blur"
 
@@ -329,7 +336,10 @@ class Setup:
         known = {entry["key"] for entry in json.loads(record.read_text())} if record.exists() else set()
         if has_qt_plugin(BETTER_BLUR) and "better_blur_dxEnabled" not in known:
             self.blur()
-            self.rules()
+            try:
+                self.rules()
+            except Skip:
+                pass  # None of the applications is installed.
             return "set up Better Blur DX"
         if known:
             return "already set up, your settings were kept"

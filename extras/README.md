@@ -79,8 +79,8 @@ Electron/Chromium apps (Obsidian, VS Code, etc.) do not natively request KWin ba
 2. Open **System Settings → Window Management → Desktop Effects**:
    - **Disable** KDE's built-in **Blur** (running both blur effects together causes rendering conflicts / double-blur).
    - **Enable** **Better Blur DX** and configure its **Force blur** tab:
-     - *Easiest:* choose **Blur all except matching** with an empty class list (opaque windows remain unaffected while all translucent KDE and Electron apps blur automatically).
-     - *Strict list:* choose **Blur only matching** and add `md.obsidian.Obsidian` (or `obsidian`) and `code`, plus `dolphin`, `konsole`, `yakuake` if needed.
+     - *Recommended:* choose **Blur only matching** and add the window class of each app on its own line, such as `md.obsidian.Obsidian` (or `obsidian`) and `com.microsoft.VSCode` (or `code`). KDE applications such as Dolphin ask for blur themselves and need no entry.
+     - *Everything:* choose **Blur all except matching** with an empty class list. All translucent windows are blurred.
    - *(Note: third-party KWin plugins must be rebuilt whenever KWin/Plasma is updated.)*
 3. Enable transparency in the apps:
    - **Obsidian:** turn on **Settings → Appearance → Translucent window** (text stays 100% opaque; optionally pair with a KWin Window Rule opacity around `80–85%`).

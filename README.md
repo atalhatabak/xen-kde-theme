@@ -82,7 +82,7 @@ At the end it asks separately about the parts that need `sudo`, and only lists t
 | Part | What changes |
 | --- | --- |
 | Desktop | Global Theme, and the panel, system monitor, clock and sticky notes on every screen and in every activity |
-| Blur | With Better Blur DX, sets it up and adds 85% opacity window rules for VS Code, VSCodium, Obsidian, Discord and Claude. Your own rules are kept. Otherwise turns on KWin's own blur |
+| Blur | With Better Blur DX, adds VS Code, VSCodium, Obsidian, Discord and Claude to its list, with 85% opacity window rules, if they are installed. Your own list and rules are kept. Otherwise turns on KWin's own blur |
 | Konsole, Yakuake | Xen profile and skin, and the [Yakuake fullscreen fix](#yakuake-fullscreen-fix) |
 | VS Code, Obsidian | Xen theme, in every known Obsidian vault |
 | Lock screen | Xen wallpaper |
@@ -228,8 +228,8 @@ Electron/Chromium applications do not natively request KWin background blur, so 
 2. **Switch the active blur effect** in **System Settings → Window Management → Desktop Effects**:
    - **Disable** KDE's built-in **Blur** (running both blur effects together causes conflicts/double-blur).
    - **Enable** **Better Blur DX** and open its settings (**Force blur** tab):
-     - *Easiest:* select **Blur all except matching** and leave the class list empty (opaque apps like browsers remain unaffected while all translucent KDE and Electron apps blur automatically).
-     - *Strict list:* select **Blur only matching** and add `md.obsidian.Obsidian` (or `obsidian`) and `code`, plus `dolphin`, `konsole`, `yakuake` if needed.
+     - *Recommended, and what the installer uses:* select **Blur only matching** and add the window class of each app on its own line, such as `md.obsidian.Obsidian` (or `obsidian`) and `com.microsoft.VSCode` (or `code`). KDE applications such as Dolphin ask for blur themselves and need no entry.
+     - *Everything:* select **Blur all except matching** and leave the class list empty. All translucent windows are blurred.
    - *(Note: third-party KWin C++ plugins must be rebuilt whenever KWin/Plasma receives a minor/major upgrade.)*
 3. **Enable window translucency in the apps:**
    - **Obsidian:** turn on **Settings → Appearance → Translucent window** (keeps text 100% sharp; optionally fine-tune with a KWin Window Rule opacity around `80–85%`).

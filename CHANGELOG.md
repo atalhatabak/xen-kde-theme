@@ -15,11 +15,13 @@
 - Only `--full` installs packages. It no longer asks before it starts.
 - The download for `curl` no longer contains the screenshots.
 - The North and Bamboo wallpapers are JPEG files, 7 MB instead of 50 MB.
+- Better Blur DX only blurs the applications on its list and those that ask for blur. If you chose to blur everything except the list, that stays.
 - The desktop clock is white in both themes, so it stays readable after a light/dark switch.
 - The transparent sticky note with light text has a translucent dark card.
 - Desktop widgets with a box, such as the system monitor, blur the wallpaper behind them.
 
 ### Fixed
+- Setting up Better Blur DX reversed the meaning of an existing application list.
 - Removing Xen with the installed `manage.py` stopped with an error.
 - The system monitor on the desktop was empty until Plasma restarted after applying the desktop layout.
 - The clock and the system monitor overlapped on screens narrower than 1472 px.
