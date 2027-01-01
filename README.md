@@ -22,6 +22,7 @@ Project author: **atalhatabak**
 | Icons | Xen | Xen Dark | `icons/Xen-Icons.tar.xz` (complete SVG collections, including the [`xen-logo`](icons/README.md#xen-logo) launcher icon) |
 | Splash Screen | Xen | Xen Dark | `plasma/look-and-feel/*/contents/splash/` |
 | Boot Splash Screen | Xen (optional, root) | Xen (shared) | `plymouth/xen/` |
+| Login Screen | Xen wallpaper (optional, root) | Xen Dark wallpaper (optional, root) | `sddm/xen/` (SDDM) |
 | Limine Boot Menu | Xen (optional, root) | Xen Dark (optional, root) | `limine/` |
 | Application Style | Kvantum | Kvantum Dark | Paired Xen assets in `components/kvantum/Xen/` |
 | Konsole appearance | Xen | Xen Dark | `konsole/` |
@@ -116,7 +117,7 @@ Run it as your normal user inside a Plasma session. It lists what it will do, as
 | Packages | Installs Kvantum. On Arch-based distributions with `paru` or `yay`, also installs [Better Blur DX](https://github.com/xarblu/kwin-effects-better-blur-dx) from the AUR. On other distributions KWin's own Blur is turned on instead, and the summary links to Better Blur DX in case you want to install it yourself |
 | Desktop | Installs every theme, applies the Global Theme and **replaces your panels and desktop widgets** with the Xen layout, on every screen and in every activity |
 | Konsole, Yakuake | Selects the Xen profile and skin, and enables the [Yakuake fullscreen fix](#yakuake-fullscreen-fix) |
-| Lock screen, login screen | Uses the Xen wallpaper (the login screen only if Plasma Login Manager is the active login manager) |
+| Lock screen, login screen | Uses the Xen wallpaper (the login screen if Plasma Login Manager or SDDM is the active login manager) |
 | Boot splash | Installs and selects the Xen Plymouth theme if Plymouth is installed |
 | Boot menu | Gives the Limine boot menu the Xen look if Limine is installed. The menu entries stay as they are |
 | VS Code, Obsidian | Installs and selects the Xen theme, in every known Obsidian vault. With Better Blur DX, also adds 85% opacity window rules |
@@ -124,16 +125,21 @@ Run it as your normal user inside a Plasma session. It lists what it will do, as
 
 `sudo` asks for your password for packages, the login screen, the boot splash and the boot menu. The previous panel layout, desktop notes and the changed VS Code and Obsidian files are copied to `~/.local/state/xen-theme/backups/`. Log out and back in when it finishes.
 
-### Optional: Login screen wallpaper
+### Optional: Login screen
 
 The login screen appears before your session starts, so it has its own wallpaper. `--full` changes it for you; to change only this:
 
 ```sh
 sudo python3 scripts/manage.py install-login                   # or: --variant light
-sudo python3 scripts/manage.py uninstall-login                 # go back to the previous wallpaper
+sudo python3 scripts/manage.py uninstall-login                 # go back to the previous login screen
 ```
 
-This supports **Plasma Login Manager** (`plasmalogin`), not SDDM. The wallpaper is copied to `/usr/share/xen-theme/` because the login screen cannot read your home directory, and it is set in `/etc/plasmalogin.conf`, the same file System Settings uses.
+The script finds out which login manager is active:
+
+- **Plasma Login Manager** (`plasmalogin`): the wallpaper is copied to `/usr/share/xen-theme/`, because the login screen cannot read your home directory, and set in `/etc/plasmalogin.conf`, the same file System Settings uses.
+- **SDDM**: a theme named **Xen** is installed in `/usr/share/sddm/themes/xen/` and selected. It is KDE's own Breeze login screen with the Xen wallpaper, so it needs Breeze for SDDM (the package `sddm-theme-breeze` on Debian and Ubuntu). You can switch themes in System Settings → Login Screen (SDDM).
+
+Other login managers, such as GDM, are not changed.
 
 ### Optional: Boot Splash Screen (Plymouth)
 
