@@ -33,6 +33,7 @@ Project author: **atalhatabak**
 | Wallpaper | Xen North (default), North, Bamboo | Xen North Dark (default), North Dark, Bamboo Dark | `wallpapers/` |
 | Third-party Extras (optional) | Obsidian, VS Code | Obsidian, VS Code | `extras/` ([setup guide](extras/README.md)) |
 | Yakuake fullscreen fix (optional KWin script) | Shared | Shared | `extras/kwin/yakuake-fullscreen-fix/` ([what it does](#yakuake-fullscreen-fix)) |
+| Sticky tile size (optional KWin script) | Shared | Shared | `extras/kwin/sticky-tile-size/` ([what it does](#sticky-tile-size)) |
 
 Applying the Global Theme with default **Appearance** settings applies the Xen Light/Dark wallpaper (`Xen North`) and preserves your panels, widgets, desktop layout, titlebar button positions, pointers, system sounds, fonts, shortcuts and Konsole/Yakuake profiles.
 
@@ -248,6 +249,20 @@ qdbus6 org.kde.KWin /KWin reconfigure
 ```
 
 See [extras/README.md](extras/README.md) for additional details and packaging notes.
+
+### Sticky tile size
+
+KWin keeps tiles separately for each virtual desktop. If you tile a window that is shown on all desktops, it is tiled only on the desktop where you did it, and goes back to its old size on the others.
+
+`extras/kwin/sticky-tile-size/` is a small KWin script that keeps such a window at the same size and position on every desktop. It is not related to Xen, and the installer does not install it:
+
+```sh
+kpackagetool6 --type KWin/Script --install extras/kwin/sticky-tile-size
+kwriteconfig6 --file kwinrc --group Plugins --key sticky-tile-sizeEnabled true
+qdbus6 org.kde.KWin /KWin reconfigure
+```
+
+See [extras/README.md](extras/README.md#sticky-tile-size-kwin-script) for its limits and how to remove it.
 
 ---
 

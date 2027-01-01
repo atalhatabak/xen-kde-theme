@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- Sticky tile size, an optional KWin script that keeps a tiled window on all desktops at the same size on every virtual desktop. The installer does not install it. See `extras/README.md`.
+
 ## 1.2 — 2027-01-01
 
 ### Added

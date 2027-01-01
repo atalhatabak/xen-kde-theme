@@ -216,12 +216,13 @@ def check():
     require((ROOT / "extras/vscode/xen-theme-1.0.0.vsix").is_file(), "Missing VS Code VSIX package")
     for theme in vscode_pkg["contributes"]["themes"]:
         json.loads((ROOT / "extras/vscode/xen-theme" / theme["path"]).read_text())
-    yakuake_fix = ROOT / "extras/kwin/yakuake-fullscreen-fix"
-    fix_meta = json.loads((yakuake_fix / "metadata.json").read_text())
-    require(fix_meta["KPlugin"]["Id"] == yakuake_fix.name and fix_meta["KPackageStructure"] == "KWin/Script"
-            and authors(fix_meta) == [AUTHOR], "Invalid Yakuake fix metadata")
-    require((yakuake_fix / "contents" / fix_meta["X-Plasma-MainScript"]).is_file() and (yakuake_fix / "LICENSE").is_file(),
-            "Incomplete Yakuake fix")
+    for name in ["yakuake-fullscreen-fix", "sticky-tile-size"]:
+        script = ROOT / "extras/kwin" / name
+        meta = json.loads((script / "metadata.json").read_text())
+        require(meta["KPlugin"]["Id"] == name and meta["KPackageStructure"] == "KWin/Script"
+                and authors(meta) == [AUTHOR], f"Invalid KWin script metadata: {name}")
+        require((script / "contents" / meta["X-Plasma-MainScript"]).is_file() and (script / "LICENSE").is_file(),
+                f"Incomplete KWin script: {name}")
     require((ROOT / "extras/README.md").is_file(), "Missing extras/README.md")
 
     count = 0

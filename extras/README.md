@@ -71,6 +71,32 @@ qdbus6 org.kde.KWin /KWin reconfigure
 
 ---
 
+## Sticky Tile Size (KWin script)
+
+`extras/kwin/sticky-tile-size/` keeps a tiled window that is shown on all desktops at the same size and position on every virtual desktop. Without it, KWin tiles the window only on the desktop where you tiled it, and gives it its old size on the others. It is not related to Xen, and `./install.sh` does not install it. Tested with KWin 6.8.4.
+
+- The last place wins: if you move or tile the window on one desktop, it stays there on all of them.
+- Windows that are on a single desktop are not changed.
+- After you switch desktops and come back, a window that you take out of its tile may keep the size of the tile instead of its size before tiling.
+
+### Install
+
+```sh
+kpackagetool6 --type KWin/Script --install extras/kwin/sticky-tile-size
+kwriteconfig6 --file kwinrc --group Plugins --key sticky-tile-sizeEnabled true
+qdbus6 org.kde.KWin /KWin reconfigure
+```
+
+### Remove
+
+```sh
+kwriteconfig6 --file kwinrc --group Plugins --key sticky-tile-sizeEnabled --delete
+kpackagetool6 --type KWin/Script --remove sticky-tile-size
+qdbus6 org.kde.KWin /KWin reconfigure
+```
+
+---
+
 ## Optional: Frosted-Glass Blur on Electron Apps (Wayland)
 
 Electron/Chromium apps (Obsidian, VS Code, etc.) do not natively request KWin background blur, so KDE's built-in **Blur** effect will not blur them on its own. If you want translucent blurred backgrounds behind them under KDE Plasma 6:
