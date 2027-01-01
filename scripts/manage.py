@@ -44,6 +44,10 @@ LOGIN_TARGET = Path("/usr/share/xen-theme/North")
 # Files in /etc/plasmalogin.conf.d lose to the distribution's own defaults, so use the
 # main file, as System Settings does.
 LOGIN_CONFIG = Path("/etc/plasmalogin.conf")
+SDDM_THEMES = Path("/usr/share/sddm/themes")
+# The file System Settings writes, so the theme can also be changed there.
+SDDM_CONFIG = Path("/etc/sddm.conf.d/kde_settings.conf")
+SDDM_MAIN_CONFIG = Path("/etc/sddm.conf")
 DISPLAY_MANAGER = Path("/etc/systemd/system/display-manager.service")
 BETTER_BLUR = "kwin/effects/plugins/better_blur_dx.so"
 NOT_APPLICABLE = 3  # Exit status for a part that this computer does not use.
@@ -434,21 +438,54 @@ def uninstall_plymouth():
         print("Xen Plymouth theme is not installed.")
 
 
-def uses_plasma_login():
-    """Another login manager can be the active one even when Plasma Login Manager is installed."""
-    return Path("/usr/bin/plasmalogin").exists() and os.path.basename(os.path.realpath(DISPLAY_MANAGER)) == "plasmalogin.service"
+def login_manager():
+    """Return the active login manager if Xen supports it; others can be installed next to it."""
+    name = os.path.basename(os.path.realpath(DISPLAY_MANAGER)).removesuffix(".service")
+    return name if name in {"plasmalogin", "sddm"} and Path("/usr/bin", name).exists() else None
+
+
+def sddm_config():
+    """Return the file that decides the SDDM theme: SDDM reads them in order and the last one wins."""
+    folder = SDDM_CONFIG.parent
+    later = [p for p in folder.glob("*") if not p.name.startswith(".") and p.name.casefold() > SDDM_CONFIG.name]
+    unset = "__XEN_UNSET_9B765B__"
+    chosen = SDDM_CONFIG
+    for path in [*sorted(later, key=lambda p: p.name.casefold()), SDDM_MAIN_CONFIG]:
+        if path.is_file() and read_setting(path, "Theme", "Current", unset) != unset:
+            chosen = path
+    return chosen
+
+
+def install_sddm(wallpaper):
+    """Install the Xen SDDM theme, which is Breeze with the Xen wallpaper, and select it."""
+    if not (SDDM_THEMES / "breeze/Main.qml").is_file():
+        raise boot_menu.NotApplicable("The Xen login screen needs KDE's Breeze theme for SDDM "
+                                      "(the package sddm-theme-breeze on Debian and Ubuntu).")
+    target = SDDM_THEMES / "xen"
+    copy_system_tree(ROOT / "sddm/xen", target)
+    shutil.copyfile(wallpaper, target / "background.png")
+    os.chmod(target / "background.png", 0o644)
+    config = sddm_config()
+    created = [p for p in (config.parent, config) if not p.exists()]
+    write_settings(Path("/etc"), LOGIN_TARGET.parent, [(str(config.relative_to("/etc")), "Theme", "Current", "xen")])
+    for path in created:
+        os.chmod(path, 0o755 if path.is_dir() else 0o644)
+    print(f"SDDM now uses the login screen in {target} (set in {config})")
 
 
 def install_login(variant):
-    """Show the Xen wallpaper on the Plasma Login Manager screen."""
+    """Show the Xen wallpaper on the login screen of Plasma Login Manager or SDDM."""
     if os.geteuid() != 0:
         raise RuntimeError("Changing the login screen requires root: sudo python3 scripts/manage.py install-login")
-    if not uses_plasma_login():
-        raise boot_menu.NotApplicable("This computer does not use Plasma Login Manager. "
-                                      "Other login managers, such as SDDM, are not supported.")
+    manager = login_manager()
+    if not manager:
+        raise boot_menu.NotApplicable("This computer uses neither Plasma Login Manager nor SDDM.")
     image = f"contents/images{'_dark' if variant != 'light' else ''}/5120x2880.png"
     if not (ROOT / "wallpapers/North" / image).is_file():
         raise RuntimeError("Missing wallpapers/North in the repository.")
+    if manager == "sddm":
+        install_sddm(ROOT / "wallpapers/North" / image)
+        return
     copy_system_tree(ROOT / "wallpapers/North", LOGIN_TARGET)
     os.chmod(LOGIN_TARGET.parent, 0o755)
     write_settings(LOGIN_CONFIG.parent, LOGIN_TARGET.parent, [
@@ -463,9 +500,10 @@ def uninstall_login():
     if os.geteuid() != 0:
         raise RuntimeError("Changing the login screen requires root: sudo python3 scripts/manage.py uninstall-login")
     restore_settings(LOGIN_CONFIG.parent, LOGIN_TARGET.parent)
-    if LOGIN_TARGET.parent.exists():
-        shutil.rmtree(LOGIN_TARGET.parent)
-    print("Removed the Xen login wallpaper.")
+    for path in (SDDM_THEMES / "xen", LOGIN_TARGET.parent):
+        if path.exists():
+            shutil.rmtree(path)
+    print("Removed the Xen login screen.")
 
 
 def main():
@@ -479,8 +517,8 @@ def main():
   uninstall            Remove unmodified Xen files tracked by install-manifest.json
   install-plymouth     Install Xen boot splash in /usr/share/plymouth/themes/xen (root)
   uninstall-plymouth   Remove Xen boot splash from /usr/share/plymouth/themes/xen (root)
-  install-login        Use the Xen wallpaper on the Plasma Login Manager screen (root)
-  uninstall-login      Return to the previous login wallpaper (root)
+  install-login        Use the Xen wallpaper on the login screen: Plasma Login Manager or SDDM (root)
+  uninstall-login      Return to the previous login screen (root)
   install-limine       Give the Limine boot menu the Xen look, keeping its entries (root)
   uninstall-limine     Return to the previous look of the boot menu (root)
 

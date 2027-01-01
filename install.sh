@@ -49,7 +49,7 @@ Optional components & maintenance (via scripts/manage.py):
       Restore Xen-managed settings and remove unmodified installed files
 
   sudo python3 scripts/manage.py install-login
-      Use the Xen wallpaper on the Plasma Login Manager screen
+      Use the Xen wallpaper on the login screen (Plasma Login Manager or SDDM)
       (undo with uninstall-login)
 
   sudo python3 scripts/manage.py install-limine

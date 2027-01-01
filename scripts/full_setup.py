@@ -32,7 +32,7 @@ SUMMARY = """This applies every part of Xen ({title}) to this user and this comp
   - installs all themes and applies {title}
   - REPLACES your panels and desktop widgets with the Xen layout (the old layout is backed up)
   - sets up Konsole, Yakuake, the lock screen, VS Code and existing Obsidian vaults
-  - uses sudo for the boot splash, the login screen wallpaper and the look of the Limine boot menu
+  - uses sudo for the boot splash, the login screen and the look of the Limine boot menu
 
 Parts that this computer does not have are skipped and listed at the end.
 """
@@ -133,9 +133,9 @@ class Setup:
         subprocess.run([helper, "-S", "--needed", "kwin-effects-better-blur-dx"], check=True)
 
     def login(self):
-        """Login screen wallpaper"""
-        if not manage.uses_plasma_login():
-            raise Skip("this computer does not use Plasma Login Manager")
+        """Login screen"""
+        if not manage.login_manager():
+            raise Skip("this computer uses neither Plasma Login Manager nor SDDM")
         require_writable_system()
         self.root("install-login", "--variant", self.variant)
 
