@@ -83,7 +83,7 @@ At the end it asks separately about the parts that need `sudo`, and only lists t
 | --- | --- |
 | Desktop | Global Theme, and the panel, system monitor, clock and sticky notes on every screen and in every activity |
 | Blur | With Better Blur DX, adds VS Code, VSCodium, Obsidian, Discord and Claude to its list, with 85% opacity window rules, if they are installed. Your own list and rules are kept. Otherwise turns on KWin's own blur |
-| Konsole, Yakuake | Xen profile and skin, and the [Yakuake fullscreen fix](#yakuake-fullscreen-fix) |
+| Konsole, Yakuake | Xen profile and skin, the [Yakuake fullscreen fix](#yakuake-fullscreen-fix), and a window rule that shows Yakuake on every virtual desktop and activity. Without it, its shortcut on Wayland switches back to the desktop where you first opened it. Your own rule is kept |
 | VS Code, Obsidian | Xen theme, in every known Obsidian vault |
 | Lock screen | Xen wallpaper |
 | NumLock | On at startup, if you have not chosen a setting |

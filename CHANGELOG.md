@@ -6,6 +6,7 @@
 - One installer, `install.sh`, also for use with `curl`. It checks the requirements, shows the command for what is missing and asks what to install. See `./install.sh --help`.
 - Install without Kvantum with `--no-kvantum`.
 - With Better Blur DX, window rules for VSCodium, Discord and Claude, next to VS Code and Obsidian.
+- A window rule that opens Yakuake on the current virtual desktop and activity on Wayland.
 - Xen look for the SDDM login screen, used by Kubuntu and others (optional). The installer sets it up where SDDM is active.
 - The desktop layout adds two sticky notes, one in each bottom corner of the primary screen, with a short starting text. Remove them if you do not use them.
 

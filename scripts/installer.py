@@ -219,21 +219,22 @@ class Setup:
         if not found:
             raise Skip("none of these is installed: " + ", ".join(TRANSLUCENT))
         for name, window in found.items():
-            self.opacity_rule(name, window)
+            self.window_rule(f"Xen: translucent {name}", window, [
+                ("opacityactive", "85"), ("opacityactiverule", "2"),
+                ("opacityinactive", "85"), ("opacityinactiverule", "2")])
         return ", ".join(found)
 
     @staticmethod
     def translucent_apps():
         return {name: window for name, files in TRANSLUCENT.items() if (window := window_class(files))}
 
-    def opacity_rule(self, name, window_class):
+    def window_rule(self, description, window_class, settings):
         path = self.config / "kwinrulesrc"
-        if path.exists() and f"wmclass={window_class}\n" in path.read_text():
-            return  # Keep the user's own rule for this application.
+        lines = path.read_text().splitlines() if path.exists() else []
+        if any(line.startswith("wmclass=") and window_class in line.removeprefix("wmclass=").split() for line in lines):
+            return  # Keep the rule from an earlier run, or the user's own one.
         rule = str(uuid.uuid4())
-        for key, value in [("Description", f"Xen: translucent {name}"), ("wmclass", window_class), ("wmclassmatch", "1"),
-                           ("opacityactive", "85"), ("opacityactiverule", "2"),
-                           ("opacityinactive", "85"), ("opacityinactiverule", "2")]:
+        for key, value in [("Description", description), ("wmclass", window_class), ("wmclassmatch", "1"), *settings]:
             subprocess.run(["kwriteconfig6", *manage.kconfig(path, rule, key), value], check=True)
         # Plasma 6.8 finds rules by group. Older versions need this list; adding it next to
         # the newer "Order" key would make KWin delete every rule that is not listed.
@@ -263,6 +264,13 @@ class Setup:
         ]
         write_settings(self.config, self.state, settings + (konsole if "Konsole" in found else [])
                        + (yakuake if "Yakuake" in found else []))
+        if "Yakuake" in found:
+            # On Wayland, Yakuake cannot place itself on all virtual desktops and activities. Its shortcut
+            # would switch back to the desktop where it was first opened. 3 means "apply initially".
+            self.window_rule("Xen: Yakuake on all desktops and activities", "org.kde.yakuake", [
+                ("desktops", r"\0"), ("desktopsrule", "3"),
+                ("activity", "00000000-0000-0000-0000-000000000000"), ("activityrule", "3")])
+            manage.reconfigure_kwin()
         return " and ".join(found)
 
     def lock_screen(self):
