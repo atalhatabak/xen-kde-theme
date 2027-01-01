@@ -3,15 +3,22 @@
 ## Unreleased
 
 ### Added
-- Xen look for the SDDM login screen, used by Kubuntu and others (optional). `--full` sets it up where SDDM is active.
+- One installer, `install.sh`, also for use with `curl`. It checks the requirements, shows the command for what is missing and asks what to install. See `./install.sh --help`.
+- Install without Kvantum with `--no-kvantum`.
+- With Better Blur DX, window rules for VSCodium, Discord and Claude, next to VS Code and Obsidian.
+- Xen look for the SDDM login screen, used by Kubuntu and others (optional). The installer sets it up where SDDM is active.
 - The desktop layout adds two sticky notes, one in each bottom corner of the primary screen, with a short starting text. Remove them if you do not use them.
 
 ### Changed
+- `quick-install.sh` now runs `install.sh`. The options `--apply` and `--configure` of `install.sh` are gone; use `--yes` or `--update`.
+- Only `--full` installs packages. It no longer asks before it starts.
+- The download for `curl` no longer contains the screenshots.
 - The desktop clock is white in both themes, so it stays readable after a light/dark switch.
 - The transparent sticky note with light text has a translucent dark card.
 - Desktop widgets with a box, such as the system monitor, blur the wallpaper behind them.
 
 ### Fixed
+- Removing Xen with the installed `manage.py` stopped with an error.
 - The system monitor on the desktop was empty until Plasma restarted after applying the desktop layout.
 - The clock and the system monitor overlapped on screens narrower than 1472 px.
 - Task manager icons were tiny on a panel at the top of the screen ([#1](https://github.com/atalhatabak/xen-kde-theme/issues/1)).
@@ -32,7 +39,6 @@
 - Syncthing Tray and Cachy-Update stay in the system tray popup.
 
 ### Fixed
-- Removing Xen with the installed `manage.py` stopped with an error.
 - The clock and the system monitor appear on every screen and in every activity.
 - A clean install showed the default clock instead of Modern Clock.
 - The panel only shows launchers for installed applications.

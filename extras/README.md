@@ -1,6 +1,6 @@
 # Xen Extras (Third-Party App Themes and Fixes)
 
-Optional companion themes that match the **Xen** (light) and **Xen Dark** KDE Plasma 6 palette. `./install.sh` does **not** apply them, so your third-party applications remain untouched unless you install them yourself or run `./install.sh --full`.
+Optional companion themes that match the **Xen** (light) and **Xen Dark** KDE Plasma 6 palette. The recommended setup of `./install.sh` adds them if it finds the applications. To leave an application untouched, choose the parts yourself or use `./install.sh --update`.
 
 ---
 

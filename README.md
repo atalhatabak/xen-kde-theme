@@ -44,86 +44,74 @@ If you also check **Desktop and window layout** in Global Theme settings, Xen ap
 
 ### Requirements
 
-- **KDE Plasma 6**, KWin and the Aurorae window decoration engine.
-- **Qt 6 Kvantum** (required for translucent & blurred application windows — see [Kvantum & Blur Setup](#kvantum--blur-setup) below).
-- **Python 3.12+** for the offline installer and safe archive extraction.
-- **Plasma 6.6+** for native preferred light/dark theme pairing and scheduled switching; **6.7+** for the quick light/dark toggle in Brightness & Color. Earlier Plasma 6 versions can select **Xen** and **Xen Dark** manually.
+| | Needed for | If it is missing |
+| --- | --- | --- |
+| **KDE Plasma 6** | Everything | The installer stops |
+| **Python 3.12+** | The installer | The installer stops |
+| **Aurorae** | Title bars; part of most Plasma installations | The installer stops and shows the command to install it |
+| **Kvantum** (Qt 6) | Translucent application windows | The installer stops and shows the command to install it, or use `--no-kvantum` |
+| **Sticky Notes** widget, **ksystemstats** | Notes and system monitor on the desktop | The installer continues |
+| [**Better Blur DX**](https://github.com/xarblu/kwin-effects-better-blur-dx) | Blur behind applications such as VS Code, Obsidian and Discord | KWin's own blur is used |
 
-### Option A: Quick install (recommended)
+Plasma 6.6+ can switch between Xen and Xen Dark on a schedule, and 6.7+ has a quick toggle for it in Brightness & Color. In earlier versions select them yourself.
 
-Run this in a terminal as your normal desktop user (not root):
+### Install
+
+Run this in a terminal inside your Plasma session, as your normal user:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/atalhatabak/xen-kde-theme/HEAD/quick-install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/atalhatabak/xen-kde-theme/HEAD/install.sh | sh
 ```
 
-The quick installer downloads Xen from GitHub, installs the Qt 6 Kvantum engine via your package manager if it is missing (`pacman`, `apt`, `dnf` or `zypper`; `sudo` will prompt for your password), installs both Light and Dark variants (including the paired Kvantum theme), enables KWin Blur, registers native light/dark switching, and applies **Xen** or **Xen Dark** to match your current appearance. Restart open applications afterwards.
-
-Options can be passed after `sh -s --`:
+Or from a copy of the repository:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/atalhatabak/xen-kde-theme/HEAD/quick-install.sh | sh -s -- --dark
+git clone --depth 1 https://github.com/atalhatabak/xen-kde-theme.git
+cd xen-kde-theme
+./install.sh
+```
+
+The installer first checks the requirements. If something is missing, it changes nothing and shows the command for your distribution. Then it asks what to install:
+
+1. **Recommended:** everything in the table below that does not need root, with Xen Dark. This **replaces your panels and desktop widgets**.
+2. **Choose each part:** light or dark, the desktop layout and each application.
+3. **Only the files:** your desktop stays as it is. This is the default when Xen is already installed, so it is also how you update.
+
+At the end it asks separately about the parts that need `sudo`, and only lists those your computer has.
+
+| Part | What changes |
+| --- | --- |
+| Desktop | Global Theme, and the panel, system monitor, clock and sticky notes on every screen and in every activity |
+| Blur | With Better Blur DX, sets it up and adds 85% opacity window rules for VS Code, VSCodium, Obsidian, Discord and Claude. Your own rules are kept. Otherwise turns on KWin's own blur |
+| Konsole, Yakuake | Xen profile and skin, and the [Yakuake fullscreen fix](#yakuake-fullscreen-fix) |
+| VS Code, Obsidian | Xen theme, in every known Obsidian vault |
+| Lock screen | Xen wallpaper |
+| NumLock | On at startup, if you have not chosen a setting |
+| Login screen *(root)* | Xen look for Plasma Login Manager or SDDM, whichever is active |
+| Boot splash *(root)* | Xen theme for Plymouth |
+| Boot menu *(root)* | Xen look for Limine. The menu entries stay as they are |
+
+Parts your computer does not have are skipped, and the summary says why. The previous panel layout, desktop notes and changed application files are copied to `~/.local/state/xen-theme/backups/`. Log out and back in when it finishes.
+
+#### Options
+
+```sh
+./install.sh --full
+curl -fsSL https://raw.githubusercontent.com/atalhatabak/xen-kde-theme/HEAD/install.sh | sh -s -- --full
 ```
 
 | Option | Effect |
 | --- | --- |
-| `--light` / `--dark` | Apply Xen or Xen Dark instead of following the current appearance |
-| `--no-apply` | Install and configure without switching the current Global Theme |
-| `--no-deps` | Do not install Kvantum automatically |
-| `--ref v1.1` | Install a specific tag or branch |
+| `--full` | Everything in the table, without questions; only `sudo` asks for your password. The only mode that installs packages: Kvantum and the other missing requirements, and Better Blur DX on Arch-based distributions with `paru` or `yay` |
+| `--yes` | The recommended setup, without questions and without `sudo` |
+| `--system` | With `--yes`: also the parts that need root |
+| `--update` | Only update the Xen files |
+| `--light` | Use Xen (light) instead of Xen Dark |
+| `--no-kvantum` | Install without Kvantum. If you install Kvantum later, apply the Global Theme once more |
+| `--ref NAME` | With `curl`: install this tag or branch |
+| `--prefix DIR` | Only copy the files to a folder, for packagers |
 
-### Option B: Manual install
-
-1. Clone this repository (or download and extract `Xen-1.1.tar.xz` from [Releases](https://github.com/atalhatabak/xen-kde-theme/releases)):
-
-   ```sh
-   git clone https://github.com/atalhatabak/xen-kde-theme.git
-   cd xen-kde-theme
-   ```
-
-2. Install **Qt 6 Kvantum** if it is not already installed (see [Kvantum & Blur Setup](#kvantum--blur-setup)).
-3. Run the user installer (no root or network required):
-
-   ```sh
-   ./install.sh --apply        # install, configure and apply Xen or Xen Dark
-   ./install.sh                # install and configure; choose the Global Theme yourself
-   ```
-
-   `--apply` follows your current light or dark appearance; pass `--apply=light` or `--apply=dark` to pick explicitly. To install files without modifying any desktop settings, run `python3 scripts/manage.py install` (and `python3 scripts/manage.py configure` later).
-
-4. Apply the theme in **System Settings → Colors & Themes → Global Theme** (select **Xen** or **Xen Dark**; optionally check **Desktop and window layout** for the panel and desktop widgets), or via terminal:
-
-   ```sh
-   plasma-apply-lookandfeel -a org.xen.desktop
-   plasma-apply-lookandfeel -a org.xen.dark.desktop
-   ```
-
-5. Restart open Qt applications (such as Dolphin and Konsole) so translucent blurred surfaces are recreated cleanly.
-
-### Option C: Full setup (everything, one command)
-
-For a new computer, or to use all of Xen at once:
-
-```sh
-git clone https://github.com/atalhatabak/xen-kde-theme.git
-cd xen-kde-theme
-./install.sh --full          # Xen Dark; use --full=light for Xen
-```
-
-Run it as your normal user inside a Plasma session. It lists what it will do, asks once (`--yes` skips the question) and prints a summary at the end. Parts your computer does not have are skipped, and the summary says why. Nothing is installed or configured for a login manager, boot loader or application that you do not use.
-
-| Part | What `--full` does |
-| --- | --- |
-| Packages | Installs Kvantum. On Arch-based distributions with `paru` or `yay`, also installs [Better Blur DX](https://github.com/xarblu/kwin-effects-better-blur-dx) from the AUR. On other distributions KWin's own Blur is turned on instead, and the summary links to Better Blur DX in case you want to install it yourself |
-| Desktop | Installs every theme, applies the Global Theme and **replaces your panels and desktop widgets** with the Xen layout, on every screen and in every activity |
-| Konsole, Yakuake | Selects the Xen profile and skin, and enables the [Yakuake fullscreen fix](#yakuake-fullscreen-fix) |
-| Lock screen, login screen | Uses the Xen wallpaper (the login screen if Plasma Login Manager or SDDM is the active login manager) |
-| Boot splash | Installs and selects the Xen Plymouth theme if Plymouth is installed |
-| Boot menu | Gives the Limine boot menu the Xen look if Limine is installed. The menu entries stay as they are |
-| VS Code, Obsidian | Installs and selects the Xen theme, in every known Obsidian vault. With Better Blur DX, also adds 85% opacity window rules |
-| NumLock | Turns it on at Plasma startup if you have not chosen a setting |
-
-`sudo` asks for your password for packages, the login screen, the boot splash and the boot menu. The previous panel layout, desktop notes and the changed VS Code and Obsidian files are copied to `~/.local/state/xen-theme/backups/`. Log out and back in when it finishes.
+You can switch between **Xen** and **Xen Dark** at any time in **System Settings → Colors & Themes → Global Theme**.
 
 ### Optional: Login screen
 
@@ -174,18 +162,18 @@ Xen uses **Kvantum** to render translucent, frosted-glass Qt application windows
 
 ### 1. Install the Qt 6 Kvantum engine
 
-If you used `quick-install.sh`, Kvantum is already installed. Otherwise install it from your distribution's repositories:
+Install it from your distribution's repositories:
 
 | Distribution | Command |
 | --- | --- |
 | **Arch / CachyOS / EndeavourOS** | `sudo pacman -S kvantum` *(optional Qt 5: `kvantum-qt5`)* |
-| **Debian / Ubuntu / KDE neon** | `sudo apt install qt6-style-kvantum` *(optional Qt 5: `qt5-style-kvantum`)* |
+| **Debian / Ubuntu / KDE neon** | `sudo apt install qt-style-kvantum` *(`qt6-style-kvantum` in older releases)* |
 | **Fedora** | `sudo dnf install kvantum` |
 | **openSUSE** | `sudo zypper install kvantum-qt6` *(optional Qt 5: `kvantum-qt5`)* |
 
 ### 2. Install and select the Xen Kvantum theme
 
-- **With `quick-install.sh` or `./install.sh`:** Done automatically — the installer copies `components/kvantum/Xen/` to `~/.config/Kvantum/Xen/` and sets `theme=Xen` in `~/.config/Kvantum/kvantum.kvconfig`.
+- **With `install.sh`:** Done automatically — the installer copies `components/kvantum/Xen/` to `~/.config/Kvantum/Xen/` and sets `theme=Xen` in `~/.config/Kvantum/kvantum.kvconfig`.
 - **Manual / KDE Store install (`Xen-Kvantum.tar.xz`):**
   1. Copy `components/kvantum/Xen` to `~/.config/Kvantum/Xen` (or import the `Xen` folder in **Kvantum Manager → Install/Update Theme**).
   2. Open **Kvantum Manager → Change/Delete Theme**, select **Xen**, and click **Use this theme**.
@@ -207,7 +195,7 @@ If you used `quick-install.sh`, Kvantum is already installed. Otherwise install 
 
 ## Optional Extras: Obsidian & VS Code
 
-Companion themes matching Xen's exact Light and Dark palettes live in [`extras/`](extras/README.md). They are **completely optional**: `./install.sh` never installs or changes them unless you use `--full`.
+Companion themes matching Xen's exact Light and Dark palettes live in [`extras/`](extras/README.md). They are optional. The installer adds them in the recommended setup if it finds the applications, and asks about each one if you choose the parts yourself.
 
 ### Obsidian theme
 
@@ -251,7 +239,7 @@ Electron/Chromium applications do not natively request KWin background blur, so 
 
 On Wayland, Yakuake has a bug that is not related to Xen. If you hide Yakuake while it is full screen, open it again and then leave full screen, the terminal returns to half height but its window does not: an empty black or blurred area stays below the terminal.
 
-`extras/kwin/yakuake-fullscreen-fix/` is a small KWin script that remembers Yakuake's normal size and restores it when you leave full screen. It does not modify Yakuake, so updates do not remove it. `./install.sh --full` enables it; to install only this script:
+`extras/kwin/yakuake-fullscreen-fix/` is a small KWin script that remembers Yakuake's normal size and restores it when you leave full screen. It does not modify Yakuake, so updates do not remove it. The installer enables it together with the Xen look for Yakuake; to install only this script:
 
 ```sh
 kpackagetool6 --type KWin/Script --install extras/kwin/yakuake-fullscreen-fix
@@ -328,13 +316,13 @@ make check
 make package
 ```
 
-`--prefix` stages data in `PREFIX/share` and Kvantum artwork in `PREFIX/config`; it cannot be combined with configuration or `--apply`. It never applies the theme or registers it in your session.
+`--prefix` stages data in `PREFIX/share` and Kvantum artwork in `PREFIX/config`; it does not check the requirements. It never applies the theme or registers it in your session.
 
 `make check` validates component references, metadata and author credits, previews, all SVG sources, bundled icon links, normal-text palette contrast and license files.
 
 ## Updating and removing
 
-To update, run the quick installer or `./install.sh` again, close and reopen System Settings, then switch to the other Xen Global Theme and back. Restart Dolphin and other open Qt applications to recreate translucent surfaces with the new opacity. The existing light/dark pairing remains registered.
+To update, run the installer again and press Enter, or use `--update`. Then close and reopen System Settings, then switch to the other Xen Global Theme and back. Restart Dolphin and other open Qt applications to recreate translucent surfaces with the new opacity. The existing light/dark pairing remains registered.
 
 Re-run the installer after pulling changes. Changed pre-existing Xen components are backed up under `$XDG_DATA_HOME/xen-theme/backups/` (normally `~/.local/share/xen-theme/backups/`). Identical components are left alone. If you already have Modern Clock or Netspeed Widget, the installer keeps yours.
 
@@ -345,11 +333,19 @@ python3 ~/.local/share/xen-theme/manage.py restore-settings
 python3 ~/.local/share/xen-theme/manage.py uninstall
 ```
 
+If you changed the login screen, boot splash or boot menu, undo that **before** the last command:
+
+```sh
+sudo python3 ~/.local/share/xen-theme/manage.py uninstall-login
+sudo python3 ~/.local/share/xen-theme/manage.py uninstall-plymouth
+sudo python3 ~/.local/share/xen-theme/manage.py uninstall-limine
+```
+
 The installer keeps this copy of `manage.py` so removal works without a checkout; `python3 scripts/manage.py` works the same way from a checkout.
 
 The setup step also turns NumLock on at Plasma startup, but only if you have not chosen a NumLock setting yourself (System Settings → Keyboard). It does not affect the login screen.
 
-Configuration restoration only restores keys that still have the values written by Xen; subsequent personal changes are preserved. Uninstallation removes only components whose contents still match the installation manifest. Edited components and backups are kept. After `--full`, also run `sudo python3 scripts/manage.py uninstall-login` and `uninstall-plymouth` from a checkout; the VS Code and Obsidian theme choice, the two window rules and installed packages stay until you change them. Konsole profiles or a wallpaper that you selected manually should also be changed manually.
+Configuration restoration only restores keys that still have the values written by Xen; subsequent personal changes are preserved. Uninstallation removes only components whose contents still match the installation manifest. Edited components and backups are kept. The VS Code and Obsidian theme choice, the window rules named "Xen: translucent …" and installed packages stay until you change them. Konsole profiles or a wallpaper that you selected manually should also be changed manually.
 
 XDG data, configuration and state directories are respected. The installer writes only Xen component roots; it does not replace `kdeglobals`, `kwinrc`, the existing Kvantum configuration, or other themes wholesale.
 
