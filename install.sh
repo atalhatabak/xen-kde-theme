@@ -68,6 +68,16 @@ has_aurorae() { has_plugin 'org.kde.kdecoration*/org.kde.kwin.aurorae*.so'; }
 has_notes() { has_plugin plasma/applets/org.kde.plasma.notes.so || [ -d /usr/share/plasma/plasmoids/org.kde.plasma.notes ]; }
 has_sensors() { has ksystemstats || [ -e /usr/libexec/ksystemstats ]; }
 
+# Print the version of Plasma. Its session files contain it. Starting plasmashell loads the whole
+# shell, which fails on some computers, so that is only the second choice.
+plasma_version() {
+    for file in /usr/share/wayland-sessions/plasma.desktop /usr/share/xsessions/plasmax11.desktop; do
+        version=$(sed -n 's/^X-KDE-PluginInfo-Version=//p' "$file" 2>/dev/null) || :
+        if [ -n "$version" ]; then say "$version"; return; fi
+    done
+    QT_QPA_PLATFORM=offscreen plasmashell --version 2>/dev/null | sed 's/.* //'
+}
+
 # Set $install to the command that installs packages here, and $unattended to its options.
 find_package_manager() {
     install='' unattended=''
@@ -128,10 +138,12 @@ check_parts() {
 # Stop if something required is missing. Only --full installs packages.
 check_requirements() {
     say "Checking this computer"
-    plasma=$(QT_QPA_PLATFORM=offscreen plasmashell --version 2>/dev/null | sed 's/.* //')
+    has plasmashell || die "Xen needs KDE Plasma 6; found no Plasma. Nothing was changed."
+    plasma=$(plasma_version)
     case $plasma in
         6.*) say "  ✓ KDE Plasma $plasma" ;;
-        *) die "Xen needs KDE Plasma 6; found ${plasma:-no Plasma}. Nothing was changed." ;;
+        '') say "  ? KDE Plasma (could not read its version)" ;;  # The tools below only exist in Plasma 6.
+        *) die "Xen needs KDE Plasma 6; found $plasma. Nothing was changed." ;;
     esac
     for tool in kwriteconfig6 kreadconfig6 plasma-apply-lookandfeel; do
         has "$tool" || die "$tool was not found; it is a part of KDE Plasma 6. Nothing was changed."

@@ -6,6 +6,7 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -43,15 +44,21 @@ def distribution():
 
 
 def plasma_version():
-    """Return the version as numbers, such as (6, 8)."""
+    """Return the version as numbers, such as (6, 8), or None if it is unknown."""
+    for path in map(Path, ("/usr/share/wayland-sessions/plasma.desktop", "/usr/share/xsessions/plasmax11.desktop")):
+        text = path.read_text(errors="replace") if path.is_file() else ""
+        if version := re.search(r"^X-KDE-PluginInfo-Version=(\d+)\.(\d+)", text, re.M):
+            return int(version[1]), int(version[2])
+    # Starting plasmashell loads the whole shell, which fails on some computers.
     output = subprocess.run(["plasmashell", "--version"], capture_output=True, text=True,
                             env={**os.environ, "QT_QPA_PLATFORM": "offscreen"}).stdout
-    return tuple(int(part) for part in output.split()[-1].split(".")[:2])
+    version = re.search(r"(\d+)\.(\d+)", output)
+    return (int(version[1]), int(version[2])) if version else None
 
 
 def better_blur_help():
     """Explain how to install Better Blur DX on this distribution."""
-    if plasma_version() < (6, 5):
+    if (plasma_version() or (6, 5)) < (6, 5):
         return "Better Blur DX does not support this version of Plasma, so KWin's own blur is used."
     if "arch" in distribution():
         helper = "yay" if shutil.which("yay") and not shutil.which("paru") else "paru"
@@ -401,7 +408,7 @@ Better Blur DX is not installed (optional).
 KWin's own blur does not reach applications such as VS Code, Obsidian and Discord.
 Better Blur DX does. Xen sets it up if it is installed.
 {better_blur_help()}""")
-    if plasma_version() < (6, 5):
+    if (plasma_version() or (6, 5)) < (6, 5):
         return True
     return choose("Press Enter to continue without it, or q to stop here", {"": True, "q": False}, "")
 
