@@ -12,7 +12,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 
 import boot_menu
-from manage import VERSION
+from manage import SDDM_THEMES, VERSION
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -164,6 +164,14 @@ def check():
     require((plymouth / "watermark.png").is_file() and (plymouth / "preview.png").is_file() and (plymouth / "LICENSE.md").is_file(),
             "Incomplete Plymouth theme")
     require(len(list(plymouth.glob("throbber-*.png"))) == 60, "Plymouth needs 60 frames to play its 2-second loop smoothly")
+
+    sddm = ROOT / "sddm/xen"
+    sddm_meta = read_ini(sddm / "metadata.desktop")["SddmGreeterTheme"]
+    require(sddm_meta["Theme-Id"] == "xen" and sddm_meta["QtVersion"] == "6", "Invalid SDDM theme metadata")
+    for name in [sddm_meta["MainScript"], sddm_meta["ConfigFile"], sddm_meta["Screenshot"], "LICENSE.md"]:
+        require((sddm / name).is_file(), f"Missing SDDM theme file: {name}")
+    require(read_ini(sddm / "theme.conf")["General"]["background"] == str(SDDM_THEMES / "xen/background.png"),
+            "The SDDM theme does not use the wallpaper that install-login copies")
 
     for variant in ["dark", "light"]:
         options = dict(line.split(": ", 1) for line in (ROOT / f"limine/xen-{variant}.conf").read_text().splitlines()
