@@ -158,7 +158,9 @@ for (var i = 0; i < allDesktops.length; i++) {
     // Modern Clock is a required dependency: install.sh bundles it and the KDE Store pulls it.
     // It stays white, its default, because its colors cannot follow a light/dark switch.
     var clockW = 640;
-    var clockX = Math.round((geo.width - clockW) / 32) * 16;
+    // Centered, but right of the system monitor on a narrow screen: Plasma separates widgets that
+    // overlap, which can push the monitor off the screen.
+    var clockX = Math.max(416, Math.round((geo.width - clockW) / 32) * 16);
     var modernClock = desktop.addWidget("com.github.prayag2.modernclock");
     modernClock.currentConfigGroup = ["Appearance"];
     modernClock.writeConfig("use_24_hour_format", true);

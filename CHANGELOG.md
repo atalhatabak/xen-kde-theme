@@ -11,6 +11,7 @@
 
 ### Fixed
 - The system monitor on the desktop was empty until Plasma restarted after applying the desktop layout.
+- The clock and the system monitor overlapped on screens narrower than 1472 px.
 - Task manager icons were tiny on a panel at the top of the screen ([#1](https://github.com/atalhatabak/xen-kde-theme/issues/1)).
 
 ## 1.1 — 2026-12-23
