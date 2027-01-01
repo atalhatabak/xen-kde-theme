@@ -114,6 +114,10 @@ if (allDesktops.length === 0) {
     allDesktops = desktops();
 }
 
+// Add the widgets without a position and write the positions at the end instead. Given a size,
+// addWidget() draws a widget before it is ready, which leaves the system monitor empty until
+// Plasma restarts. It also does not save the position on a desktop that is not visible, such as
+// one of another activity.
 for (var i = 0; i < allDesktops.length; i++) {
     var desktop = allDesktops[i];
     desktop.wallpaperPlugin = "org.kde.image";
@@ -125,7 +129,7 @@ for (var i = 0; i < allDesktops.length; i++) {
         geo = screenGeometry(0);
     }
 
-    var sysmon = desktop.addWidget("org.kde.plasma.systemmonitor.cpu", 16, 16, 400, 272);
+    var sysmon = desktop.addWidget("org.kde.plasma.systemmonitor.cpu");
     sysmon.currentConfigGroup = ["Appearance"];
     sysmon.writeConfig("showTitle", false);
     sysmon.writeConfig("chartFace", "org.kde.ksysguard.piechart");
@@ -148,19 +152,17 @@ for (var i = 0; i < allDesktops.length; i++) {
 
     // Modern Clock is a required dependency: install.sh bundles it and the KDE Store pulls it
     var clockW = 640;
-    var clockH = 176;
-    var clockX = Math.round((geo.width - clockW) / 2);
-    var modernClock = desktop.addWidget("com.github.prayag2.modernclock", clockX, 0, clockW, clockH);
+    var clockX = Math.round((geo.width - clockW) / 32) * 16;
+    var modernClock = desktop.addWidget("com.github.prayag2.modernclock");
     modernClock.currentConfigGroup = ["Appearance"];
     modernClock.writeConfig("use_24_hour_format", true);
     modernClock.writeConfig("day_font_color", "#252b33");
     modernClock.writeConfig("date_font_color", "#252b33");
     modernClock.writeConfig("time_font_color", "#252b33");
 
-    // Plasma does not save the positions given to addWidget() on a desktop that is not visible,
-    // such as one of another activity, so write them here. Positions follow its 16 px grid.
     var positions = "Applet-" + sysmon.id + ":16,16,400,272,0;"
-        + "Applet-" + modernClock.id + ":" + Math.round(clockX / 16) * 16 + ",0," + clockW + "," + clockH + ",0;";
+        + "Applet-" + modernClock.id + ":" + clockX + ",0," + clockW + ",176,0;";
+
     desktop.currentConfigGroup = [];
     desktop.writeConfig("ItemGeometries-" + geo.width + "x" + geo.height, positions);
     desktop.writeConfig("ItemGeometriesHorizontal", positions);

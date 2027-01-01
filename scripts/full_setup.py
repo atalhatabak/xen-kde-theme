@@ -276,7 +276,8 @@ class Setup:
         if not manage.apply(self.config, self.variant, reset_layout=True):
             raise RuntimeError("the Global Theme was not applied; run this inside a Plasma session")
         manage.reconfigure_kwin()
-        # A system monitor added by a layout stays blank until Plasma Shell restarts.
+        # Start once from the saved layout, as every login does. The layout itself only avoids the
+        # blank system monitor on the tested Plasma 6.8; older versions may still need the restart.
         unit = ["systemctl", "--user"]
         if subprocess.run([*unit, "is-active", "--quiet", "plasma-plasmashell"], stderr=subprocess.DEVNULL).returncode == 0:
             time.sleep(5)  # Let Plasma Shell build and save the new layout first.

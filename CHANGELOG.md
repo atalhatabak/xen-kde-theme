@@ -6,6 +6,7 @@
 - Xen look for the SDDM login screen, used by Kubuntu and others (optional). `--full` sets it up where SDDM is active.
 
 ### Fixed
+- The system monitor on the desktop was empty until Plasma restarted after applying the desktop layout.
 - Task manager icons were tiny on a panel at the top of the screen ([#1](https://github.com/atalhatabak/xen-kde-theme/issues/1)).
 
 ## 1.1 — 2026-12-23
