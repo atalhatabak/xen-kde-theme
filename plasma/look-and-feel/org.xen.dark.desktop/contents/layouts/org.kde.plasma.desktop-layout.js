@@ -114,6 +114,11 @@ if (allDesktops.length === 0) {
     allDesktops = desktops();
 }
 
+// Round down to the 16 px grid of the desktop
+function cells(length) {
+    return Math.floor(length / 16) * 16;
+}
+
 // Add the widgets without a position and write the positions at the end instead. Given a size,
 // addWidget() draws a widget before it is ready, which leaves the system monitor empty until
 // Plasma restarts. It also does not save the position on a desktop that is not visible, such as
@@ -160,6 +165,20 @@ for (var i = 0; i < allDesktops.length; i++) {
 
     var positions = "Applet-" + sysmon.id + ":16,16,400,272,0;"
         + "Applet-" + modernClock.id + ":" + clockX + ",0," + clockW + ",176,0;";
+
+    // A sticky note in each bottom corner of the primary screen, below the system monitor and above
+    // the panel. The widget is part of kdeplasma-addons, which is not installed on every computer.
+    if (desktop.screen === 0 && knownWidgetTypes.indexOf("org.kde.plasma.notes") >= 0) {
+        var noteW = Math.min(448, cells((geo.width - 48) / 2));
+        var noteH = Math.min(448, cells(geo.height - 64 - 352));
+        [16, cells(geo.width - 16 - noteW)].forEach(function (noteX) {
+            var note = desktop.addWidget("org.kde.plasma.notes");
+            note.currentConfigGroup = ["General"];
+            note.writeConfig("color", "translucent-light"); // Light text, for the dark foot of the wallpapers
+            positions += "Applet-" + note.id + ":" + noteX + "," + cells(geo.height - 64 - noteH) + ","
+                + noteW + "," + noteH + ",0;";
+        });
+    }
 
     desktop.currentConfigGroup = [];
     desktop.writeConfig("ItemGeometries-" + geo.width + "x" + geo.height, positions);
